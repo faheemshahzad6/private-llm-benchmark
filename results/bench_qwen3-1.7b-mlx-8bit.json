@@ -16,26 +16,26 @@
     "--host",
     "127.0.0.1",
     "--port",
-    "56648",
+    "61610",
     "--chat-template-args",
     "{\"enable_thinking\": false}",
     "--log-level",
     "WARNING"
   ],
-  "started": "2026-12-08T22:13:42+00:00",
-  "gpu_busy_before_start_percent": 10.6,
+  "started": "2026-12-08T22:42:00+00:00",
+  "gpu_busy_before_start_percent": 0.0,
   "weights_gb": 1.828,
-  "warmup_s": 0.5961325830012356,
-  "loaded_footprint_gib": 2.384,
+  "warmup_s": 0.975217999999586,
+  "loaded_footprint_gib": 2.383,
   "memory": {
-    "peak_rss_gib": 2.203,
-    "peak_footprint_gib": 6.09,
-    "kernel_lifetime_peak_footprint_gib": 6.09
+    "peak_rss_gib": 2.206,
+    "peak_footprint_gib": 5.544,
+    "kernel_lifetime_peak_footprint_gib": 5.606
   },
   "power_during_timed_runs": {
-    "mean_watts": 91.4,
-    "samples": 59,
-    "window_s": 77.1
+    "mean_watts": 81.5,
+    "samples": 118,
+    "window_s": 139.2
   },
   "max_tokens": 256,
   "long_prompt_max_tokens": 32,
@@ -46,29 +46,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 15.170648375000383,
-          "output_tokens": 1997,
-          "aggregate_output_tps": 131.6357713023554,
+          "wall_s": 15.006878583000798,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 136.47075164051063,
           "ttft_s": {
             "n": 8,
-            "median": 0.05335012550040119,
-            "p90": 0.05543114539977978,
-            "min": 0.0475205000002461,
-            "max": 0.055996541001150035
+            "median": 0.0516340414988008,
+            "p90": 0.05219638369999302,
+            "min": 0.046200041000702186,
+            "max": 0.05269145800048136
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 135.78491241047095,
-            "p90": 137.72963850507676,
-            "min": 128.87783291171147,
-            "max": 138.01977524404847
+            "median": 139.38265401737823,
+            "p90": 141.19583385536615,
+            "min": 138.4018315106394,
+            "max": 141.3084791114913
           },
           "latency_s": {
             "n": 8,
-            "median": 1.9289410419996784,
-            "p90": 1.9972195497992289,
-            "min": 1.7225562919993536,
-            "max": 2.0346145410003373
+            "median": 1.8813760204993741,
+            "p90": 1.8892138707004051,
+            "min": 1.855806332998327,
+            "max": 1.8905034170002182
           },
           "token_sources": [
             "usage"
@@ -77,180 +77,8 @@
           "prompt_tokens": {
             "n": 8,
             "median": 45.0,
-            "p90": 47.6,
-            "min": 40,
-            "max": 49
-          },
-          "errors": [],
-          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When a metal is exposed to moisture and oxygen, it undergoes a chemical reaction that forms a layer"
-        },
-        {
-          "concurrency": 4,
-          "requests": 16,
-          "failed": 0,
-          "wall_s": 10.083641749999515,
-          "output_tokens": 4089,
-          "aggregate_output_tps": 405.5082579664432,
-          "ttft_s": {
-            "n": 16,
-            "median": 0.09682681300000695,
-            "p90": 0.6094967295002789,
-            "min": 0.09505050000007031,
-            "max": 0.6099563750012749
-          },
-          "decode_tps_per_request": {
-            "n": 16,
-            "median": 111.20578872548147,
-            "p90": 112.94663025143414,
-            "min": 108.92841743680486,
-            "max": 112.98583700564015
-          },
-          "latency_s": {
-            "n": 16,
-            "median": 2.3955990840004233,
-            "p90": 2.8670111459996406,
-            "min": 2.3180134579997684,
-            "max": 2.8672545419995004
-          },
-          "token_sources": [
-            "usage"
-          ],
-          "connect_retries": 0,
-          "prompt_tokens": {
-            "n": 16,
-            "median": 46.0,
-            "p90": 48.0,
-            "min": 39,
-            "max": 50
-          },
-          "errors": [],
-          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a chemical reaction with oxyge"
-        },
-        {
-          "concurrency": 8,
-          "requests": 16,
-          "failed": 0,
-          "wall_s": 5.578367250000156,
-          "output_tokens": 4036,
-          "aggregate_output_tps": 723.5091952757122,
-          "ttft_s": {
-            "n": 16,
-            "median": 0.15818043750005018,
-            "p90": 0.15951729200060072,
-            "min": 0.15584237499933806,
-            "max": 0.3477425419987412
-          },
-          "decode_tps_per_request": {
-            "n": 16,
-            "median": 97.20927210745816,
-            "p90": 97.2975667346482,
-            "min": 96.62039694069917,
-            "max": 97.4792296501436
-          },
-          "latency_s": {
-            "n": 16,
-            "median": 2.781624500000362,
-            "p90": 2.7972925624999334,
-            "min": 2.349403041000187,
-            "max": 2.9866903749989433
-          },
-          "token_sources": [
-            "usage"
-          ],
-          "connect_retries": 0,
-          "prompt_tokens": {
-            "n": 16,
-            "median": 46.0,
-            "p90": 47.0,
-            "min": 40,
-            "max": 48
-          },
-          "errors": [],
-          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a chemical reaction with oxyge"
-        }
-      ],
-      "long_prompt": {
-        "concurrency": 1,
-        "requests": 4,
-        "failed": 0,
-        "wall_s": 3.271025791000284,
-        "output_tokens": 128,
-        "aggregate_output_tps": 39.13145544500811,
-        "ttft_s": {
-          "n": 4,
-          "median": 0.5554273335001199,
-          "p90": 0.5600354954989598,
-          "min": 0.5516455839988339,
-          "max": 0.5618545829984214
-        },
-        "decode_tps_per_request": {
-          "n": 4,
-          "median": 119.16823217238289,
-          "p90": 119.33404858810059,
-          "min": 116.39445614085255,
-          "max": 119.3600186856845
-        },
-        "latency_s": {
-          "n": 4,
-          "median": 0.8152400415010561,
-          "p90": 0.8243860291995588,
-          "min": 0.8120119169998361,
-          "max": 0.8281902919989079
-        },
-        "token_sources": [
-          "usage"
-        ],
-        "connect_retries": 0,
-        "prompt_tokens": {
-          "n": 4,
-          "median": 1800.5,
-          "p90": 1808.2,
-          "min": 1791,
-          "max": 1810
-        },
-        "errors": [],
-        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **"
-      }
-    },
-    {
-      "levels": [
-        {
-          "concurrency": 1,
-          "requests": 8,
-          "failed": 0,
-          "wall_s": 23.379641499999707,
-          "output_tokens": 2008,
-          "aggregate_output_tps": 85.88668906664053,
-          "ttft_s": {
-            "n": 8,
-            "median": 0.061771291500008374,
-            "p90": 0.15446390899996912,
-            "min": 0.05665733400019235,
-            "max": 0.17399495900099282
-          },
-          "decode_tps_per_request": {
-            "n": 8,
-            "median": 109.63431661518479,
-            "p90": 133.7638394067016,
-            "min": 60.83709820176829,
-            "max": 135.95600184021185
-          },
-          "latency_s": {
-            "n": 8,
-            "median": 2.4717882919994736,
-            "p90": 4.31024434560004,
-            "min": 1.6434093339994433,
-            "max": 4.36551637500088
-          },
-          "token_sources": [
-            "usage"
-          ],
-          "connect_retries": 0,
-          "prompt_tokens": {
-            "n": 8,
-            "median": 45.5,
             "p90": 46.3,
-            "min": 43,
+            "min": 41,
             "max": 47
           },
           "errors": [],
@@ -260,29 +88,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 10.339480666998497,
-          "output_tokens": 4017,
-          "aggregate_output_tps": 388.5108091377781,
+          "wall_s": 9.758083916000032,
+          "output_tokens": 4015,
+          "aggregate_output_tps": 411.4537274491693,
           "ttft_s": {
             "n": 16,
-            "median": 0.19151781199980178,
-            "p90": 0.4360647710000194,
-            "min": 0.10261029200046323,
-            "max": 0.43658954199963773
+            "median": 0.2759200000000419,
+            "p90": 0.37231618749956397,
+            "min": 0.09340241599966248,
+            "max": 0.45856587500020396
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 110.2210632837459,
-            "p90": 115.04217283116128,
-            "min": 98.1980702250212,
-            "max": 117.58157296667535
+            "median": 117.44459506362062,
+            "p90": 121.28844906155922,
+            "min": 112.21790605010479,
+            "max": 122.07562794633671
           },
           "latency_s": {
             "n": 16,
-            "median": 2.575998791499842,
-            "p90": 2.7494744584992077,
-            "min": 2.039869374999398,
-            "max": 2.7499271249998856
+            "median": 2.374981562999892,
+            "p90": 2.5959293959995193,
+            "min": 1.9935676249988319,
+            "max": 2.644841875000566
           },
           "token_sources": [
             "usage"
@@ -290,9 +118,9 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 45.5,
+            "median": 46.0,
             "p90": 49.0,
-            "min": 40,
+            "min": 41,
             "max": 50
           },
           "errors": [],
@@ -302,29 +130,29 @@
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 5.826267708998785,
-          "output_tokens": 4028,
-          "aggregate_output_tps": 691.3516853643157,
+          "wall_s": 5.72058187499897,
+          "output_tokens": 4054,
+          "aggregate_output_tps": 708.6691683790873,
           "ttft_s": {
             "n": 16,
-            "median": 0.160381104001317,
-            "p90": 0.3290698755008634,
-            "min": 0.15317004200005613,
-            "max": 0.32945529199969315
+            "median": 0.22887018750043353,
+            "p90": 0.5256198750003023,
+            "min": 0.15325420800036227,
+            "max": 0.5259331249999377
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 95.47724081870692,
-            "p90": 97.31680439629662,
-            "min": 93.67706162776979,
-            "max": 97.33335241831456
+            "median": 101.34305053586999,
+            "p90": 101.8759849610821,
+            "min": 100.9397290856621,
+            "max": 103.60518539369458
           },
           "latency_s": {
             "n": 16,
-            "median": 2.8752845835006156,
-            "p90": 2.949090604499361,
-            "min": 2.4647015419996023,
-            "max": 2.950113708999197
+            "median": 2.738065708001159,
+            "p90": 3.039970292000362,
+            "min": 2.3347505840010854,
+            "max": 3.0402316669988068
           },
           "token_sources": [
             "usage"
@@ -333,8 +161,8 @@
           "prompt_tokens": {
             "n": 16,
             "median": 46.0,
-            "p90": 49.5,
-            "min": 40,
+            "p90": 49.0,
+            "min": 43,
             "max": 50
           },
           "errors": [],
@@ -345,29 +173,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 3.3702904999991006,
+        "wall_s": 3.1773612500001036,
         "output_tokens": 128,
-        "aggregate_output_tps": 37.97892199501324,
+        "aggregate_output_tps": 40.28500064322111,
         "ttft_s": {
           "n": 4,
-          "median": 0.5560848545001136,
-          "p90": 0.6297032212994964,
-          "min": 0.5542537080000329,
-          "max": 0.6606812089994492
+          "median": 0.5514420620002056,
+          "p90": 0.5561382498002786,
+          "min": 0.5454021660007129,
+          "max": 0.5567583749998448
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 118.33584459618507,
-          "p90": 123.9556158125286,
-          "min": 113.72667170141574,
-          "max": 125.90355651870262
+          "median": 127.12599490506432,
+          "p90": 128.92459404170347,
+          "min": 126.41217590295896,
+          "max": 129.65688638792435
         },
         "latency_s": {
           "n": 4,
-          "median": 0.818072729499363,
-          "p90": 0.899821658899964,
-          "min": 0.8004739170009998,
-          "max": 0.9332645840004261
+          "median": 0.7945016040011978,
+          "p90": 0.8000599287008299,
+          "min": 0.787285417000021,
+          "max": 0.8007835410007829
         },
         "token_sources": [
           "usage"
@@ -383,9 +211,525 @@
         "errors": [],
         "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **Step"
       }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 15.032232999999906,
+          "output_tokens": 2019,
+          "aggregate_output_tps": 134.31138274666264,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.053527104500062705,
+            "p90": 0.058283870599552756,
+            "min": 0.04795225000088976,
+            "max": 0.060173374999067164
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 138.193268484626,
+            "p90": 139.07333984903642,
+            "min": 133.00851437047174,
+            "max": 139.19156678834338
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.8968633125004999,
+            "p90": 1.9244502251001905,
+            "min": 1.6850068749990896,
+            "max": 1.9709669170006237
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 44.5,
+            "p90": 46.3,
+            "min": 41,
+            "max": 47
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a reaction called corrosion. T"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 10.136856541999805,
+          "output_tokens": 4014,
+          "aggregate_output_tps": 395.9807444614498,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.2887576249995618,
+            "p90": 0.6052334790001623,
+            "min": 0.09519158299917763,
+            "max": 0.6056446250004228
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 115.01171794870467,
+            "p90": 116.56939891889837,
+            "min": 110.26510867111652,
+            "max": 117.66294850585076
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.5048582920007902,
+            "p90": 2.843231541500245,
+            "min": 2.0418636670001433,
+            "max": 2.843743415998688
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.5,
+            "p90": 49.0,
+            "min": 42,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a chemical reaction with oxyge"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 5.343816582999352,
+          "output_tokens": 4056,
+          "aggregate_output_tps": 759.0080866367362,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.15708906200052297,
+            "p90": 0.1601739580000867,
+            "min": 0.15404995800054166,
+            "max": 0.16047262500069337
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 101.51127620523464,
+            "p90": 104.49017264873274,
+            "min": 98.33422190828276,
+            "max": 104.50557337438593
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.596424854500583,
+            "p90": 2.7469009374999587,
+            "min": 2.4480516250005167,
+            "max": 2.7473858749999636
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 42,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a chemical reaction with oxyge"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.302907375000359,
+        "output_tokens": 128,
+        "aggregate_output_tps": 38.75373586581007,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.5625727289998395,
+          "p90": 0.6054371162006646,
+          "min": 0.5536868750004942,
+          "max": 0.6229954160007765
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 123.37041467631008,
+          "p90": 128.27083603396704,
+          "min": 120.2558733091359,
+          "max": 129.08204585615678
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.8114287084999887,
+          "p90": 0.8620150580010886,
+          "min": 0.7989827080000396,
+          "max": 0.880779083001471
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1801.0,
+          "p90": 1808.5,
+          "min": 1789,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **Step"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 14.696589666998989,
+          "output_tokens": 1998,
+          "aggregate_output_tps": 135.94990710576104,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.054597270500380546,
+            "p90": 0.05904736689935817,
+            "min": 0.04620049999903131,
+            "max": 0.059074374999909196
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 138.79771024613126,
+            "p90": 141.71514009938156,
+            "min": 137.67426363529975,
+            "max": 143.27404222703694
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.878336249498716,
+            "p90": 1.8974191838999104,
+            "min": 1.6464925000000221,
+            "max": 1.9022030420001101
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.6,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When a metal is exposed to moisture and oxygen, it undergoes a chemical reaction that forms a layer"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 9.942756749998807,
+          "output_tokens": 4017,
+          "aggregate_output_tps": 404.01269999896977,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.17529883350107411,
+            "p90": 0.2532935834997261,
+            "min": 0.10123658299926319,
+            "max": 0.595045250000112
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 109.42731860997377,
+            "p90": 112.97100129455835,
+            "min": 108.56247688059467,
+            "max": 113.70104414605787
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.4784591665002154,
+            "p90": 2.5851187914995535,
+            "min": 1.9927551669989043,
+            "max": 2.926514832999601
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.5,
+            "p90": 49.0,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a reaction called corrosion. T"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 6.002961583999422,
+          "output_tokens": 4078,
+          "aggregate_output_tps": 679.3313505236639,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.19605795849929564,
+            "p90": 0.6310571875001187,
+            "min": 0.10569837499861023,
+            "max": 0.6311178750002
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 97.33986467565587,
+            "p90": 99.91474431623834,
+            "min": 97.22367935423246,
+            "max": 99.93555136692427
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.8175458959995012,
+            "p90": 3.183251000000382,
+            "min": 2.53476454200063,
+            "max": 3.1833501249984693
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 42,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction involving oxygen and water, a process known as oxidation. When iron, for example, is exposed to moisture and oxygen, it undergoes a chemical reaction th"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.7103098749994388,
+        "output_tokens": 128,
+        "aggregate_output_tps": 34.4984662500782,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.6677103954998529,
+          "p90": 0.6996780749994287,
+          "min": 0.6216102500002307,
+          "max": 0.7086944999991829
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 123.01248905704465,
+          "p90": 124.34308669704075,
+          "min": 106.50046474434063,
+          "max": 124.45327925380266
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.9321958959990297,
+          "p90": 0.9663591919990722,
+          "min": 0.8758357080005226,
+          "max": 0.9697182919990155
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.0,
+          "p90": 1807.8,
+          "min": 1792,
+          "max": 1809
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system, based on the scientific principles of immunology:\n\n---\n\n### **Step"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 15.940535542000362,
+          "output_tokens": 1977,
+          "aggregate_output_tps": 124.02343665248704,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.05471989549914724,
+            "p90": 0.06740020809993438,
+            "min": 0.05279833300119208,
+            "max": 0.08682725000107894
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 128.34410482231863,
+            "p90": 129.17004496382566,
+            "min": 121.87971255069911,
+            "max": 129.33231833597293
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 2.033477416500318,
+            "p90": 2.0943075910996414,
+            "min": 1.7397572910012968,
+            "max": 2.147636333000264
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 44.0,
+            "p90": 48.3,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When a metal is exposed to moisture and oxygen, it undergoes a chemical reaction that forms a layer"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 11.594714374999967,
+          "output_tokens": 4027,
+          "aggregate_output_tps": 347.3134283223783,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.46161108299929765,
+            "p90": 0.6071975415006818,
+            "min": 0.09532416700130852,
+            "max": 0.6077994169991143
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 104.79030561834219,
+            "p90": 108.26979466058265,
+            "min": 100.75810429279824,
+            "max": 108.28244649653905
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.835485792000327,
+            "p90": 3.079830395499812,
+            "min": 2.14545787499992,
+            "max": 3.1196347500008414
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.0,
+            "min": 39,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo a chemical reaction with oxygen and water. For example, iron and steel, which are commonly used in construction and manufacturing, are prone to r"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 5.968504291999125,
+          "output_tokens": 4025,
+          "aggregate_output_tps": 674.3733108134942,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.2002395620002062,
+            "p90": 0.20074066650067834,
+            "min": 0.15426741699957347,
+            "max": 0.5701052089989389
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 90.88603174450732,
+            "p90": 91.16378412724782,
+            "min": 90.61938660918469,
+            "max": 91.89195466829173
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.9832703120009683,
+            "p90": 2.999626687500495,
+            "min": 2.5838649579982302,
+            "max": 3.3827621250002267
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 41,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because of a chemical reaction with oxygen and water, a process known as oxidation. When iron, for example, is exposed to air and moisture, it undergoes a reaction called corrosion. T"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.846433540998987,
+        "output_tokens": 128,
+        "aggregate_output_tps": 33.277580032425604,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.7241823539998222,
+          "p90": 0.7335964666996005,
+          "min": 0.6883794579989626,
+          "max": 0.7369966669994028
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 127.91312811602236,
+          "p90": 128.44053082776233,
+          "min": 125.6859513515454,
+          "max": 128.61596258970638
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.9657604164995064,
+          "p90": 0.976038129200606,
+          "min": 0.9350259579987323,
+          "max": 0.9795725420008239
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1798.0,
+          "p90": 1807.9,
+          "min": 1789,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **Step"
+      }
     }
   ],
-  "stage_wall_s": 86.71577295799943,
+  "stage_wall_s": 148.44659554200007,
   "machine": {
     "chip": "Apple M3 Max",
     "memory_gib": 128,

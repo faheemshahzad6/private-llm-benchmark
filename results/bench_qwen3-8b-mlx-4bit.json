@@ -16,26 +16,26 @@
     "--host",
     "127.0.0.1",
     "--port",
-    "58067",
+    "62137",
     "--chat-template-args",
     "{\"enable_thinking\": false}",
     "--log-level",
     "WARNING"
   ],
-  "started": "2026-12-08T22:20:11+00:00",
-  "gpu_busy_before_start_percent": 41.6,
+  "started": "2026-12-08T22:53:49+00:00",
+  "gpu_busy_before_start_percent": 58.5,
   "weights_gb": 4.608,
-  "warmup_s": 2.3317024589996436,
-  "loaded_footprint_gib": 4.969,
+  "warmup_s": 3.1557004999995115,
+  "loaded_footprint_gib": 4.97,
   "memory": {
-    "peak_rss_gib": 4.771,
-    "peak_footprint_gib": 7.976,
-    "kernel_lifetime_peak_footprint_gib": 7.984
+    "peak_rss_gib": 4.792,
+    "peak_footprint_gib": 7.905,
+    "kernel_lifetime_peak_footprint_gib": 7.905
   },
   "power_during_timed_runs": {
-    "mean_watts": 85.6,
-    "samples": 238,
-    "window_s": 192.2
+    "mean_watts": 83.7,
+    "samples": 356,
+    "window_s": 387.3
   },
   "max_tokens": 256,
   "long_prompt_max_tokens": 32,
@@ -46,29 +46,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 37.742778666999584,
+          "wall_s": 36.81728912499966,
           "output_tokens": 2048,
-          "aggregate_output_tps": 54.26203560869963,
+          "aggregate_output_tps": 55.62604006630591,
           "ttft_s": {
             "n": 8,
-            "median": 0.19033427100021072,
-            "p90": 0.2081088044011267,
-            "min": 0.14898312500008615,
-            "max": 0.210597625000446
+            "median": 0.20688760399934836,
+            "p90": 0.22844016689941782,
+            "min": 0.14485299999978452,
+            "max": 0.24003274999995483
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 56.62336374321603,
-            "p90": 57.51107607690982,
-            "min": 54.56386134604231,
-            "max": 58.19275275317911
+            "median": 58.85611291766878,
+            "p90": 60.69293491140036,
+            "min": 49.06500696216765,
+            "max": 62.394552441727434
           },
           "latency_s": {
             "n": 8,
-            "median": 4.68916847950095,
-            "p90": 4.85045807919887,
-            "min": 4.585109499999817,
-            "max": 4.8840205409997
+            "median": 4.530272083500677,
+            "p90": 4.855686658700506,
+            "min": 4.31036716699964,
+            "max": 5.4031384579993755
           },
           "token_sources": [
             "usage"
@@ -76,10 +76,10 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 45.5,
-            "p90": 47.6,
-            "min": 42,
-            "max": 49
+            "median": 44.5,
+            "p90": 46.3,
+            "min": 41,
+            "max": 47
           },
           "errors": [],
           "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
@@ -88,29 +88,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 28.812402416000623,
+          "wall_s": 26.63165041600041,
           "output_tokens": 4096,
-          "aggregate_output_tps": 142.16100208725862,
+          "aggregate_output_tps": 153.80195879783346,
           "ttft_s": {
             "n": 16,
-            "median": 0.7373998544999267,
-            "p90": 0.8997926669990193,
-            "min": 0.19996720800008916,
-            "max": 0.9004532500002824
+            "median": 0.39108779200068966,
+            "p90": 0.4616277289997015,
+            "min": 0.3771669159996236,
+            "max": 0.46215112500067335
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 39.16685809858116,
-            "p90": 39.708644425875974,
-            "min": 38.828373869163606,
-            "max": 39.81400199173007
+            "median": 40.82513547985913,
+            "p90": 42.1808367933953,
+            "min": 39.4624039251178,
+            "max": 42.183962149743365
           },
           "latency_s": {
             "n": 16,
-            "median": 7.243956021000486,
-            "p90": 7.321743228999367,
-            "min": 6.604749124999216,
-            "max": 7.3224790829990525
+            "median": 6.662367333000475,
+            "p90": 6.839130062499862,
+            "min": 6.466008583000075,
+            "max": 6.839371250000113
           },
           "token_sources": [
             "usage"
@@ -118,41 +118,41 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 46.0,
-            "p90": 47.5,
-            "min": 40,
+            "median": 46.5,
+            "p90": 48.5,
+            "min": 41,
             "max": 49
           },
           "errors": [],
-          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. The process of rusting occurs when iron reacts with oxygen and water in the presence of moistu"
         },
         {
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 16.337092292000307,
+          "wall_s": 14.316257041000426,
           "output_tokens": 4096,
-          "aggregate_output_tps": 250.71780992543364,
+          "aggregate_output_tps": 286.1083024892217,
           "ttft_s": {
             "n": 16,
-            "median": 0.7158775210000385,
-            "p90": 0.995422187499571,
-            "min": 0.44055104199833295,
-            "max": 1.0193788340002357
+            "median": 0.6375223334998736,
+            "p90": 0.6533361869996952,
+            "min": 0.6223356659993442,
+            "max": 0.6539155000009487
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 34.451339293821704,
-            "p90": 35.363895728262264,
-            "min": 33.62826882099738,
-            "max": 35.44105167060976
+            "median": 39.11502542761832,
+            "p90": 39.24015505050065,
+            "min": 38.98778461106742,
+            "max": 39.24057510033517
           },
           "latency_s": {
             "n": 16,
-            "median": 8.114710729500075,
-            "p90": 8.206169562499781,
-            "min": 8.023112374999982,
-            "max": 8.214424916999633
+            "median": 7.15653066699997,
+            "p90": 7.193353562000084,
+            "min": 7.120764540999517,
+            "max": 7.1939345830014645
           },
           "token_sources": [
             "usage"
@@ -160,10 +160,10 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 46.0,
-            "p90": 48.5,
-            "min": 42,
-            "max": 49
+            "median": 45.5,
+            "p90": 49.5,
+            "min": 38,
+            "max": 50
           },
           "errors": [],
           "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
@@ -173,29 +173,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 14.710981416999857,
+        "wall_s": 13.47628479100058,
         "output_tokens": 128,
-        "aggregate_output_tps": 8.700983052842725,
+        "aggregate_output_tps": 9.498166741435888,
         "ttft_s": {
           "n": 4,
-          "median": 3.1353648539998176,
-          "p90": 3.1789612036996915,
-          "min": 2.9886698329992214,
-          "max": 3.1951597909992415
+          "median": 2.830986187500457,
+          "p90": 2.915995883799951,
+          "min": 2.7713073329996405,
+          "max": 2.93441358400014
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 56.10370862993803,
-          "p90": 57.968660050435645,
-          "min": 49.77965141677681,
-          "max": 58.71632387751425
+          "median": 58.889551357654824,
+          "p90": 59.32568477133295,
+          "min": 58.166889248785814,
+          "max": 59.339276224366515
         },
         "latency_s": {
           "n": 4,
-          "median": 3.687915541499933,
-          "p90": 3.7802917580997017,
-          "min": 3.5166320409989567,
-          "max": 3.817904207999163
+          "median": 3.353605354501269,
+          "p90": 3.443875983801081,
+          "min": 3.3042565830000967,
+          "max": 3.464462834001097
         },
         "token_sources": [
           "usage"
@@ -203,9 +203,9 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1799.5,
-          "p90": 1806.5,
-          "min": 1791,
+          "median": 1800.5,
+          "p90": 1806.8,
+          "min": 1792,
           "max": 1808
         },
         "errors": [],
@@ -218,29 +218,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 39.65016879200084,
+          "wall_s": 36.75320383300095,
           "output_tokens": 2048,
-          "aggregate_output_tps": 51.65173471879823,
+          "aggregate_output_tps": 55.723033270941315,
           "ttft_s": {
             "n": 8,
-            "median": 0.19930406199910067,
-            "p90": 0.22435842140039314,
-            "min": 0.14111745899936068,
-            "max": 0.22620429200105718
+            "median": 0.21317802099929395,
+            "p90": 0.23349385800083836,
+            "min": 0.154535958001361,
+            "max": 0.2461528330004512
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 52.793023007955966,
-            "p90": 59.551828642227264,
-            "min": 48.92091375539065,
-            "max": 59.687203354441976
+            "median": 58.71596774288811,
+            "p90": 60.15062406527464,
+            "min": 54.27135469455663,
+            "max": 60.33117616666038
           },
           "latency_s": {
             "n": 8,
-            "median": 5.053477312500036,
-            "p90": 5.378732537299766,
-            "min": 4.462811417000921,
-            "max": 5.397786040999563
+            "median": 4.56653591650047,
+            "p90": 4.813257691900617,
+            "min": 4.397197916998266,
+            "max": 4.853147250001712
           },
           "token_sources": [
             "usage"
@@ -248,10 +248,10 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 45.5,
-            "p90": 47.0,
+            "median": 44.5,
+            "p90": 46.6,
             "min": 42,
-            "max": 47
+            "max": 48
           },
           "errors": [],
           "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
@@ -260,29 +260,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 26.49819820799894,
+          "wall_s": 27.32865879200108,
           "output_tokens": 4096,
-          "aggregate_output_tps": 154.57654772782067,
+          "aggregate_output_tps": 149.8792908636582,
           "ttft_s": {
             "n": 16,
-            "median": 0.36993162450016825,
-            "p90": 0.899568854500103,
-            "min": 0.13166991700018116,
-            "max": 0.9021549579993007
+            "median": 0.3820278754992614,
+            "p90": 0.7958071880002535,
+            "min": 0.23170274999938556,
+            "max": 0.8142356669995934
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 41.69833190740302,
-            "p90": 42.108616057277914,
-            "min": 40.97981670151641,
-            "max": 42.11550445248038
+            "median": 41.00386726118925,
+            "p90": 41.92698535363391,
+            "min": 38.88909438597762,
+            "max": 41.93304542644582
           },
           "latency_s": {
             "n": 16,
-            "median": 6.496443520999492,
-            "p90": 6.954835125499812,
-            "min": 6.265923875000226,
-            "max": 6.957935250000446
+            "median": 6.5286435834996155,
+            "p90": 7.200142083499486,
+            "min": 6.449535916999594,
+            "max": 7.219944417000079
           },
           "token_sources": [
             "usage"
@@ -290,9 +290,9 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 47.0,
-            "p90": 48.5,
-            "min": 40,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 39,
             "max": 49
           },
           "errors": [],
@@ -302,29 +302,29 @@
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 14.042263709001418,
+          "wall_s": 15.519414209000388,
           "output_tokens": 4096,
-          "aggregate_output_tps": 291.6908615933746,
+          "aggregate_output_tps": 263.92748752234155,
           "ttft_s": {
             "n": 16,
-            "median": 0.6258823540001686,
-            "p90": 0.634213062499839,
-            "min": 0.6165911669995694,
-            "max": 0.6343257080006879
+            "median": 0.6902811460004159,
+            "p90": 0.7321459369995864,
+            "min": 0.6485781249994034,
+            "max": 0.7905369999989489
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 39.878187108293105,
-            "p90": 39.89037005320448,
-            "min": 39.86564911671551,
-            "max": 39.89301553671394
+            "median": 36.23481929664902,
+            "p90": 36.685434772501125,
+            "min": 35.68097514026337,
+            "max": 36.687843105525005
           },
           "latency_s": {
             "n": 16,
-            "median": 7.020662667000579,
-            "p90": 7.030070020500716,
-            "min": 7.008974791999208,
-            "max": 7.030570165999961
+            "median": 7.741871541499677,
+            "p90": 7.878388624500076,
+            "min": 7.599670666999373,
+            "max": 7.9103334579995135
           },
           "token_sources": [
             "usage"
@@ -332,8 +332,180 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 47.0,
-            "p90": 49.5,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 40,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 14.799302499999612,
+        "output_tokens": 128,
+        "aggregate_output_tps": 8.64905626464513,
+        "ttft_s": {
+          "n": 4,
+          "median": 3.1164418120006303,
+          "p90": 3.151353295400986,
+          "min": 3.016543083000215,
+          "max": 3.1551634580009704
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 51.82959351109902,
+          "p90": 52.75553513021305,
+          "min": 50.51535158768345,
+          "max": 53.11865773947775
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 3.721429041999727,
+          "p90": 3.739398112600611,
+          "min": 3.6155660420008644,
+          "max": 3.7396705000010115
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1799.5,
+          "p90": 1808.2,
+          "min": 1792,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens, such as viruses or bacteria, without causing"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 44.19239979200029,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 46.34281029406168,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.21740062500066415,
+            "p90": 0.2356445833003818,
+            "min": 0.1860724170001049,
+            "max": 0.23785658400083776
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 54.56425425652117,
+            "p90": 55.17643821568891,
+            "min": 36.95616668142603,
+            "max": 55.45720108579015
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 4.887480000000323,
+            "p90": 7.017033024999909,
+            "min": 4.7842128749998665,
+            "max": 7.134762874999069
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 44.0,
+            "p90": 47.3,
+            "min": 40,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 26.225212999999712,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 156.1855760713953,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.36291020900080184,
+            "p90": 0.40959487550026097,
+            "min": 0.34734458399907453,
+            "max": 0.41035058300076344
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 41.71876405385926,
+            "p90": 44.3803966541041,
+            "min": 37.92905288848845,
+            "max": 44.38331440624539
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 6.495775229500396,
+            "p90": 7.132488396001463,
+            "min": 6.0995035839987395,
+            "max": 7.132919917001345
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 40,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. The process of rusting occurs when iron reacts with oxygen and water in the presence of moistu"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 15.327949583999725,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 267.2242609850219,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.6413722080005755,
+            "p90": 0.652916646000449,
+            "min": 0.6293234169988864,
+            "max": 0.6531974159988749
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 36.315573002424756,
+            "p90": 36.403681493104614,
+            "min": 36.22881673115275,
+            "max": 36.40445174748254
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 7.663077082998825,
+            "p90": 7.668703729000299,
+            "min": 7.656844499999352,
+            "max": 7.669351165999615
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
             "min": 41,
             "max": 50
           },
@@ -345,29 +517,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 14.343899125000462,
+        "wall_s": 13.700112708998859,
         "output_tokens": 128,
-        "aggregate_output_tps": 8.923654501787768,
+        "aggregate_output_tps": 9.34298882927611,
         "ttft_s": {
           "n": 4,
-          "median": 3.0741809999990437,
-          "p90": 3.094826225099678,
-          "min": 2.931798584000717,
-          "max": 3.0998988749997807
+          "median": 2.8846083749986065,
+          "p90": 2.900249300098949,
+          "min": 2.87108120800076,
+          "max": 2.902951124999163
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 58.44475630209912,
-          "p90": 59.34231930271624,
-          "min": 53.38327252369163,
-          "max": 59.42871752802033
+          "median": 57.610363859258264,
+          "p90": 58.06974969182239,
+          "min": 56.65387592120348,
+          "max": 58.14595972864936
         },
         "latency_s": {
           "n": 4,
-          "median": 3.621935104500153,
-          "p90": 3.643266745699839,
-          "min": 3.4534319169997616,
-          "max": 3.6460782079993805
+          "median": 3.423844561999431,
+          "p90": 3.434092221199717,
+          "min": 3.416012124998815,
+          "max": 3.4360922089999804
         },
         "token_sources": [
           "usage"
@@ -375,9 +547,181 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1799.5,
+          "median": 1801.0,
+          "p90": 1807.8,
+          "min": 1789,
+          "max": 1809
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens, such as viruses or bacteria, without causing"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 38.190943292000156,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 53.62527927999605,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.19434539600024436,
+            "p90": 0.2171371287009606,
+            "min": 0.1765587499994581,
+            "max": 0.22167187500053842
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 56.023044589823684,
+            "p90": 57.55688578311793,
+            "min": 52.824886785103295,
+            "max": 57.649650863547556
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 4.742776062499615,
+            "p90": 4.943792762499106,
+            "min": 4.616192666000643,
+            "max": 5.013977999999042
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.5,
+            "p90": 48.3,
+            "min": 42,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 29.95772195900099,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 136.726016938325,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.40368572950046655,
+            "p90": 0.41807183350010746,
+            "min": 0.34478295799999614,
+            "max": 0.41868062499997905
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 37.14749677581895,
+            "p90": 37.463111470365284,
+            "min": 32.48433127166165,
+            "max": 37.466162220714956
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 7.276913792000414,
+            "p90": 8.194234083500305,
+            "min": 7.207009458999892,
+            "max": 8.194941167001161
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.0,
+            "p90": 48.5,
+            "min": 42,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. Rust occurs when iron reacts with oxygen and water in the presence of moisture, leading to the"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 19.56824258300003,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 209.3187460563481,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.7734578129993679,
+            "p90": 0.8417789999994056,
+            "min": 0.6974317079984758,
+            "max": 0.8435508749989822
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 28.59899335811223,
+            "p90": 31.45709118549131,
+            "min": 25.729215685400522,
+            "max": 31.46046980661514
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 9.780944937499953,
+            "p90": 10.74622187499881,
+            "min": 8.803976290999344,
+            "max": 10.754463167000722
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.5,
+            "min": 42,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rust is a common form of corrosion that affects iron and steel, but not all metals exhibit this behavior. The process of rusting occurs when iron reacts with oxygen and water in the presence of moistu"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 14.444965541999409,
+        "output_tokens": 128,
+        "aggregate_output_tps": 8.861218784346287,
+        "ttft_s": {
+          "n": 4,
+          "median": 3.0872309795004185,
+          "p90": 3.2584230919996116,
+          "min": 2.8062921249984356,
+          "max": 3.3024571669993747
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 59.11413499842993,
+          "p90": 62.679955659337175,
+          "min": 50.27134363129967,
+          "max": 62.875494098526424
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 3.6105130420010028,
+          "p90": 3.8379919045008135,
+          "min": 3.304494583999258,
+          "max": 3.9191106670004956
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.5,
           "p90": 1806.8,
-          "min": 1792,
+          "min": 1789,
           "max": 1808
         },
         "errors": [],
@@ -385,7 +729,7 @@
       }
     }
   ],
-  "stage_wall_s": 210.5458927920008,
+  "stage_wall_s": 403.8806286250001,
   "machine": {
     "chip": "Apple M3 Max",
     "memory_gib": 128,

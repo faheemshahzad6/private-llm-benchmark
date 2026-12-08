@@ -1,5 +1,5 @@
 {
-  "computed": "2026-12-08T22:29:35+00:00",
+  "computed": "2026-12-08T23:03:45+00:00",
   "assumptions": {
     "machine_price_usd": 5000.0,
     "years_of_life": 3.0,
@@ -17,145 +17,145 @@
     {
       "name": "qwen3-1.7b-llamacpp-q4km",
       "concurrency": 1,
-      "tokens_per_second": 132.6052752282828,
-      "power_watts": 95.8,
+      "tokens_per_second": 145.72246582818906,
+      "power_watts": 90.4,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 4.8427875278951005,
-        "8": 1.2558496859605877,
-        "24": 0.45875238775291827
+        "2": 4.403776516966451,
+        "8": 1.1397164624428744,
+        "24": 0.4143697836598572
       }
     },
     {
       "name": "qwen3-1.7b-llamacpp-q4km",
       "concurrency": 8,
-      "tokens_per_second": 655.3606405450041,
-      "power_watts": 95.8,
+      "tokens_per_second": 631.9693225066453,
+      "power_watts": 90.4,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 0.9798866963914445,
-        "8": 0.2541078651193737,
-        "24": 0.09282368039224685
+        "2": 1.0154435510623654,
+        "8": 0.26280119514885136,
+        "24": 0.09554733827918158
       }
     },
     {
       "name": "qwen3-1.7b-llamacpp-q8",
       "concurrency": 1,
-      "tokens_per_second": 106.40243871598736,
-      "power_watts": 79.1,
+      "tokens_per_second": 115.16780451771086,
+      "power_watts": 78.8,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 6.022300936657739,
-        "8": 1.5520379850154378,
-        "24": 0.5586462179838149
+        "2": 5.563729455686723,
+        "8": 1.4336960514003514,
+        "24": 0.515910850447824
       }
     },
     {
       "name": "qwen3-1.7b-llamacpp-q8",
       "concurrency": 8,
-      "tokens_per_second": 466.68929739710666,
-      "power_watts": 79.1,
+      "tokens_per_second": 615.8795987475371,
+      "power_watts": 78.8,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 1.3730494997761034,
-        "8": 0.35385561123115106,
-        "24": 0.12736808044338385
+        "2": 1.0404022273915607,
+        "8": 0.2680972497242504,
+        "24": 0.09647392135373696
       }
     },
     {
       "name": "qwen3-1.7b-mlx-4bit",
       "concurrency": 1,
-      "tokens_per_second": 186.20824083108408,
-      "power_watts": 85.1,
+      "tokens_per_second": 197.6156156518593,
+      "power_watts": 68.6,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 3.443926560284152,
-        "8": 0.8895450912709493,
-        "24": 0.3219047648235709
+        "2": 3.238167713776711,
+        "8": 0.8312380883648255,
+        "24": 0.29636483827329535
       }
     },
     {
       "name": "qwen3-1.7b-mlx-4bit",
       "concurrency": 8,
-      "tokens_per_second": 784.2629832450034,
-      "power_watts": 85.1,
+      "tokens_per_second": 829.7470964450752,
+      "power_watts": 68.6,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 0.817694472444099,
-        "8": 0.21120546312172883,
-        "24": 0.07643012771675765
+        "2": 0.7712139145572982,
+        "8": 0.19797071576298444,
+        "24": 0.07058333825313694
       }
     },
     {
       "name": "qwen3-1.7b-mlx-8bit",
       "concurrency": 1,
-      "tokens_per_second": 108.76123018449798,
-      "power_watts": 91.4,
+      "tokens_per_second": 135.13064492621186,
+      "power_watts": 81.5,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 5.901114811346053,
-        "8": 1.5278020145930054,
-        "24": 0.5559547264256616
+        "2": 4.74346516063747,
+        "8": 1.2235612926717985,
+        "24": 0.44136043312387163
       }
     },
     {
       "name": "qwen3-1.7b-mlx-8bit",
       "concurrency": 8,
-      "tokens_per_second": 707.430440320014,
-      "power_watts": 91.4,
+      "tokens_per_second": 694.0002594513755,
+      "power_watts": 81.5,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 0.9072446840874241,
-        "8": 0.23488616988310929,
-        "24": 0.08547316672659486
+        "2": 0.923612776238261,
+        "8": 0.238242888721966,
+        "24": 0.08593846927390045
       }
     },
     {
       "name": "qwen3-14b-mlx-4bit",
       "concurrency": 1,
-      "tokens_per_second": 31.962790520319544,
-      "power_watts": 90.7,
+      "tokens_per_second": 35.53232540878748,
+      "power_watts": 81.8,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 20.078164720963457,
-        "8": 5.196895845078285,
-        "24": 1.8899472059926927
+        "2": 18.040263308616158,
+        "8": 4.653948895351306,
+        "24": 1.6792123590702266
       }
     },
     {
       "name": "qwen3-14b-mlx-4bit",
       "concurrency": 8,
-      "tokens_per_second": 167.90100839717292,
-      "power_watts": 90.7,
+      "tokens_per_second": 177.69374461307467,
+      "power_watts": 81.8,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 3.8222175026521814,
-        "8": 0.9893168292308668,
-        "24": 0.35978334624835273
+        "2": 3.6074005178840314,
+        "8": 0.9306215418306967,
+        "24": 0.3357817693744
       }
     },
     {
       "name": "qwen3-8b-mlx-4bit",
       "concurrency": 1,
-      "tokens_per_second": 52.95688516374893,
-      "power_watts": 85.6,
+      "tokens_per_second": 54.62565967315098,
+      "power_watts": 83.7,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 12.110402094563524,
-        "8": 3.128626102910832,
-        "24": 1.1326758825435668
+        "2": 11.73753952834062,
+        "8": 3.030150315972834,
+        "24": 1.0951749354466593
       }
     },
     {
       "name": "qwen3-8b-mlx-4bit",
       "concurrency": 8,
-      "tokens_per_second": 271.2043357594041,
-      "power_watts": 85.6,
+      "tokens_per_second": 265.5758742536817,
+      "power_watts": 83.7,
       "power_source": "measured",
       "usd_per_million": {
-        "2": 2.364745280390993,
-        "8": 0.6109131433619095,
-        "24": 0.22117266846655756
+        "2": 2.4142661357214874,
+        "8": 0.6232642945597994,
+        "24": 0.22526388541275771
       }
     }
   ]

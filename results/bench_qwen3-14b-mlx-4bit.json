@@ -16,26 +16,26 @@
     "--host",
     "127.0.0.1",
     "--port",
-    "58729",
+    "63202",
     "--chat-template-args",
     "{\"enable_thinking\": false}",
     "--log-level",
     "WARNING"
   ],
-  "started": "2026-12-08T22:25:47+00:00",
-  "gpu_busy_before_start_percent": 32.5,
+  "started": "2026-12-08T23:03:44+00:00",
+  "gpu_busy_before_start_percent": 9.8,
   "weights_gb": 8.308,
-  "warmup_s": 3.5236462080010824,
-  "loaded_footprint_gib": 8.426,
+  "warmup_s": 2.7879735000005894,
+  "loaded_footprint_gib": 8.43,
   "memory": {
-    "peak_rss_gib": 8.243,
-    "peak_footprint_gib": 11.317,
-    "kernel_lifetime_peak_footprint_gib": 11.317
+    "peak_rss_gib": 8.25,
+    "peak_footprint_gib": 11.433,
+    "kernel_lifetime_peak_footprint_gib": 11.433
   },
   "power_during_timed_runs": {
-    "mean_watts": 90.7,
-    "samples": 297,
-    "window_s": 323.6
+    "mean_watts": 81.8,
+    "samples": 594,
+    "window_s": 583.4
   },
   "max_tokens": 256,
   "long_prompt_max_tokens": 32,
@@ -46,29 +46,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 63.7716204999997,
+          "wall_s": 55.56487195800037,
           "output_tokens": 2048,
-          "aggregate_output_tps": 32.11459868735827,
+          "aggregate_output_tps": 36.85781911902928,
           "ttft_s": {
             "n": 8,
-            "median": 0.3211259790004988,
-            "p90": 0.33347987879969876,
-            "min": 0.2416422500009503,
-            "max": 0.33349379199898976
+            "median": 0.30128179199982696,
+            "p90": 0.32078877490039304,
+            "min": 0.2908712500011461,
+            "max": 0.328988458000822
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 34.43129542887146,
-            "p90": 35.75670067180977,
-            "min": 27.222088606662965,
-            "max": 36.5773183188458
+            "median": 38.538038140039816,
+            "p90": 38.99850583726463,
+            "min": 37.292630123810774,
+            "max": 39.018359787149166
           },
           "latency_s": {
             "n": 8,
-            "median": 7.688484499500191,
-            "p90": 8.72769421250032,
-            "min": 7.2892666249990725,
-            "max": 9.68689274999997
+            "median": 6.92515020799965,
+            "p90": 7.061704837600701,
+            "min": 6.835679333000371,
+            "max": 7.155086791999565
           },
           "token_sources": [
             "usage"
@@ -76,41 +76,41 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 46.0,
-            "p90": 47.0,
-            "min": 41,
-            "max": 47
+            "median": 44.5,
+            "p90": 47.3,
+            "min": 43,
+            "max": 48
           },
           "errors": [],
-          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
         },
         {
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 48.81499391699981,
+          "wall_s": 39.53885304100004,
           "output_tokens": 4096,
-          "aggregate_output_tps": 83.90864509712802,
+          "aggregate_output_tps": 103.59430496763852,
           "ttft_s": {
             "n": 16,
-            "median": 0.6976043544991626,
-            "p90": 1.0307637289997729,
-            "min": 0.49832545800018124,
-            "max": 1.2737335840010928
+            "median": 0.5809988745004375,
+            "p90": 0.5969054375000269,
+            "min": 0.539059458000338,
+            "max": 0.5973133749994304
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 24.3329467236671,
-            "p90": 25.093672127380486,
-            "min": 17.73223922403839,
-            "max": 25.093899875075014
+            "median": 27.3156561807705,
+            "p90": 28.30853734775053,
+            "min": 26.69272981932039,
+            "max": 28.31048389145247
           },
           "latency_s": {
             "n": 16,
-            "median": 11.4262569170005,
-            "p90": 15.139787479000006,
-            "min": 10.785602666999694,
-            "max": 15.142180499999085
+            "median": 9.898285665999538,
+            "p90": 10.149738813000113,
+            "min": 9.591192625000986,
+            "max": 10.149918957999034
           },
           "token_sources": [
             "usage"
@@ -118,7 +118,7 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 16,
-            "median": 46.5,
+            "median": 46.0,
             "p90": 48.0,
             "min": 42,
             "max": 49
@@ -130,29 +130,29 @@
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 24.186043583000355,
+          "wall_s": 22.280050625000513,
           "output_tokens": 4096,
-          "aggregate_output_tps": 169.35386666048,
+          "aggregate_output_tps": 183.84159304395232,
           "ttft_s": {
             "n": 16,
-            "median": 1.1482352704997538,
-            "p90": 1.1509200210002746,
-            "min": 1.1461973749992467,
-            "max": 1.151623165998899
+            "median": 1.0233182500005569,
+            "p90": 1.056761229499898,
+            "min": 0.9897023339999578,
+            "max": 1.056935667000289
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 23.302706337670173,
-            "p90": 23.462442232878434,
-            "min": 23.146894690009546,
-            "max": 23.46301827948034
+            "median": 25.217331040906632,
+            "p90": 25.714011070930514,
+            "min": 24.721612826385304,
+            "max": 25.7146157905539
           },
           "latency_s": {
             "n": 16,
-            "median": 12.091138042000239,
-            "p90": 12.167233563000082,
-            "min": 12.015638750001017,
-            "max": 12.167623999999705
+            "median": 11.13975418749942,
+            "p90": 11.371212791999824,
+            "min": 10.906241708999005,
+            "max": 11.371377958999801
           },
           "token_sources": [
             "usage"
@@ -161,41 +161,41 @@
           "prompt_tokens": {
             "n": 16,
             "median": 46.5,
-            "p90": 49.0,
-            "min": 42,
-            "max": 49
+            "p90": 49.5,
+            "min": 41,
+            "max": 50
           },
           "errors": [],
-          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
         }
       ],
       "long_prompt": {
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 25.44694950000121,
+        "wall_s": 25.386877625000125,
         "output_tokens": 128,
-        "aggregate_output_tps": 5.030072465070672,
+        "aggregate_output_tps": 5.041974908877727,
         "ttft_s": {
           "n": 4,
-          "median": 5.339825500000188,
-          "p90": 5.538876812399576,
-          "min": 5.280162541001118,
-          "max": 5.620097999999416
+          "median": 5.276559895499304,
+          "p90": 5.439093220500581,
+          "min": 4.995545292000315,
+          "max": 5.4488440830009495
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 32.74777171823395,
-          "p90": 32.93374373313737,
-          "min": 30.016266889816144,
-          "max": 32.96053080425579
+          "median": 29.111152077874735,
+          "p90": 34.91019261129393,
+          "min": 23.325808878861135,
+          "max": 35.41792411244859
         },
         "latency_s": {
           "n": 4,
-          "median": 6.331318104000275,
-          "p90": 6.503139225000632,
-          "min": 6.220681374999913,
-          "max": 6.563171625000905
+          "median": 6.346926645999702,
+          "p90": 6.7490343582005154,
+          "min": 5.914731459000905,
+          "max": 6.777844083000673
         },
         "token_sources": [
           "usage"
@@ -203,10 +203,10 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1801.0,
-          "p90": 1806.0,
-          "min": 1792,
-          "max": 1806
+          "median": 1801.5,
+          "p90": 1807.4,
+          "min": 1790,
+          "max": 1808
         },
         "errors": [],
         "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
@@ -218,29 +218,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 64.38028154099993,
+          "wall_s": 58.35641050000049,
           "output_tokens": 2048,
-          "aggregate_output_tps": 31.810982353280824,
+          "aggregate_output_tps": 35.094687669317544,
           "ttft_s": {
             "n": 8,
-            "median": 0.34011500050019094,
-            "p90": 0.35818575789980966,
-            "min": 0.25057687499975145,
-            "max": 0.37987566599986167
+            "median": 0.317306416500287,
+            "p90": 0.33999308760012353,
+            "min": 0.30480279099901963,
+            "max": 0.3781555420009681
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 33.502507871672265,
-            "p90": 34.559222906759146,
-            "min": 30.290395504144236,
-            "max": 34.84135583383301
+            "median": 37.85801594092672,
+            "p90": 38.372504064533445,
+            "min": 29.354109162480043,
+            "max": 38.51214833866977
           },
           "latency_s": {
             "n": 8,
-            "median": 7.960615500000131,
-            "p90": 8.583470437500363,
-            "min": 7.655121665999104,
-            "max": 8.798385750000307
+            "median": 7.053026187500109,
+            "p90": 7.734387995599172,
+            "min": 6.926090124999973,
+            "max": 9.065184625000256
           },
           "token_sources": [
             "usage"
@@ -248,9 +248,9 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 45.5,
-            "p90": 49.0,
-            "min": 41,
+            "median": 45.0,
+            "p90": 48.3,
+            "min": 42,
             "max": 49
           },
           "errors": [],
@@ -260,71 +260,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 45.021677415999875,
+          "wall_s": 40.62038745800055,
           "output_tokens": 4096,
-          "aggregate_output_tps": 90.97839607691643,
+          "aggregate_output_tps": 100.83606426046673,
           "ttft_s": {
             "n": 16,
-            "median": 0.6343326045007416,
-            "p90": 0.7568013334994248,
-            "min": 0.6114559170000575,
-            "max": 0.9356752500007133
+            "median": 0.5736771245010459,
+            "p90": 0.5887125005001508,
+            "min": 0.5683796670000447,
+            "max": 0.5897860000004584
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 24.182523630581727,
-            "p90": 24.895858131777125,
-            "min": 23.473432005666034,
-            "max": 24.89824803926117
+            "median": 26.606172728317176,
+            "p90": 26.805922267518632,
+            "min": 26.468866728594097,
+            "max": 26.80779457922161
           },
           "latency_s": {
             "n": 16,
-            "median": 11.295920041500722,
-            "p90": 11.54411689599965,
-            "min": 10.875970749999397,
-            "max": 11.630737082999985
-          },
-          "token_sources": [
-            "usage"
-          ],
-          "connect_retries": 0,
-          "prompt_tokens": {
-            "n": 16,
-            "median": 46.0,
-            "p90": 49.0,
-            "min": 41,
-            "max": 50
-          },
-          "errors": [],
-          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
-        },
-        {
-          "concurrency": 8,
-          "requests": 16,
-          "failed": 0,
-          "wall_s": 24.608263875001285,
-          "output_tokens": 4096,
-          "aggregate_output_tps": 166.4481501338658,
-          "ttft_s": {
-            "n": 16,
-            "median": 1.1519418540001425,
-            "p90": 1.158126395999716,
-            "min": 1.1454712089998793,
-            "max": 1.1583102090007742
-          },
-          "decode_tps_per_request": {
-            "n": 16,
-            "median": 22.879209432726352,
-            "p90": 23.395177280336732,
-            "min": 22.363634042216884,
-            "max": 23.39591946879951
-          },
-          "latency_s": {
-            "n": 16,
-            "median": 12.303028291498777,
-            "p90": 12.560041687501325,
-            "min": 12.045141999999032,
-            "max": 12.560199833000297
+            "median": 10.155862333499499,
+            "p90": 10.206200729500779,
+            "min": 10.101493666999886,
+            "max": 10.206411583001682
           },
           "token_sources": [
             "usage"
@@ -334,6 +292,220 @@
             "n": 16,
             "median": 45.0,
             "p90": 48.5,
+            "min": 40,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 23.242305458001283,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 176.23036610552467,
+          "ttft_s": {
+            "n": 16,
+            "median": 1.0463677494999502,
+            "p90": 1.0908442290001403,
+            "min": 1.0109328329999698,
+            "max": 1.0946160000003147
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 24.13760100857597,
+            "p90": 24.582604158466395,
+            "min": 23.666565013140943,
+            "max": 24.58337486208177
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 11.620733749500687,
+            "p90": 11.785983354000564,
+            "min": 11.454268957999375,
+            "max": 11.78634570900067
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.0,
+            "min": 39,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 23.402953749999142,
+        "output_tokens": 128,
+        "aggregate_output_tps": 5.469395075824764,
+        "ttft_s": {
+          "n": 4,
+          "median": 4.954303625000648,
+          "p90": 5.041791779400046,
+          "min": 4.878797042001679,
+          "max": 5.050508667000031
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 35.61359405380486,
+          "p90": 36.482357600550145,
+          "min": 31.62808096394014,
+          "max": 36.74646047163206
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 5.839329666499907,
+          "p90": 5.979269516799832,
+          "min": 5.7224157090004155,
+          "max": 6.0015940419998515
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1799.5,
+          "p90": 1807.2,
+          "min": 1789,
+          "max": 1809
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 57.2389911249993,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 35.77980603340036,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.32039254199935385,
+            "p90": 0.3479494167997473,
+            "min": 0.24353350000092178,
+            "max": 0.3666860829998768
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 37.411141524479994,
+            "p90": 37.69365558355532,
+            "min": 36.42637413764969,
+            "max": 37.70896589815107
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 7.148846250500355,
+            "p90": 7.238795667099112,
+            "min": 7.030881041999237,
+            "max": 7.315592958999332
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 44.5,
+            "p90": 46.3,
+            "min": 42,
+            "max": 47
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 42.597437125001306,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 96.15601962109533,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.5875335000000632,
+            "p90": 0.6165098749997924,
+            "min": 0.5805129580003268,
+            "max": 0.6174719589998858
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 25.288670077487176,
+            "p90": 25.65213785953586,
+            "min": 25.20735116050537,
+            "max": 25.653305219165524
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 10.671128292000503,
+            "p90": 10.732572521000293,
+            "min": 10.521134542001164,
+            "max": 10.732756374998644
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.5,
+            "p90": 47.5,
+            "min": 39,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 23.117415582999456,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 177.18243569632403,
+          "ttft_s": {
+            "n": 16,
+            "median": 1.0498970415001168,
+            "p90": 1.0715209999998478,
+            "min": 1.0280529579995346,
+            "max": 1.0717120409990457
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 24.267232581719696,
+            "p90": 24.272634803673952,
+            "min": 24.262652248859098,
+            "max": 24.273295411249965
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 11.557453270999758,
+            "p90": 11.577781291499377,
+            "min": 11.53803337499994,
+            "max": 11.57821545799925
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
             "min": 41,
             "max": 49
           },
@@ -345,29 +517,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 27.28358975000083,
+        "wall_s": 23.68562566699984,
         "output_tokens": 128,
-        "aggregate_output_tps": 4.691464765922018,
+        "aggregate_output_tps": 5.404121546104516,
         "ttft_s": {
           "n": 4,
-          "median": 5.840974603999712,
-          "p90": 5.932536087300468,
-          "min": 5.793063707998954,
-          "max": 5.958823500001017
+          "median": 5.025413749999643,
+          "p90": 5.116938358899825,
+          "min": 4.917474374999074,
+          "max": 5.123578083999746
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 31.82884914765411,
-          "p90": 33.504256304579215,
-          "min": 31.329975130579193,
-          "max": 34.00930017222386
+          "median": 34.74079127563043,
+          "p90": 34.871897913141375,
+          "min": 33.69045977825114,
+          "max": 34.88517502439931
         },
         "latency_s": {
           "n": 4,
-          "median": 6.8063279375001,
-          "p90": 6.9128592250006475,
-          "min": 6.722265792001053,
-          "max": 6.948291250000693
+          "median": 5.9171795624997685,
+          "p90": 6.0063581376001824,
+          "min": 5.8376161659998616,
+          "max": 6.01333650000015
         },
         "token_sources": [
           "usage"
@@ -375,7 +547,7 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1800.0,
+          "median": 1800.5,
           "p90": 1806.8,
           "min": 1791,
           "max": 1808
@@ -383,9 +555,181 @@
         "errors": [],
         "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
       }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 58.04191608399924,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 35.284844784174595,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.329365187500116,
+            "p90": 0.3635122875997695,
+            "min": 0.3105247089988552,
+            "max": 0.3669137920005596
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 37.115147488502174,
+            "p90": 37.80194476736372,
+            "min": 35.4175404223094,
+            "max": 37.9237173720078
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 7.205476375000217,
+            "p90": 7.541644842000096,
+            "min": 7.034549083999082,
+            "max": 7.566736167000272
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.3,
+            "min": 43,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 42.95344695800122,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 95.3590524179576,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.6119074170010208,
+            "p90": 0.6601171040001645,
+            "min": 0.583230457999889,
+            "max": 0.6609058340000047
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 25.235916573211426,
+            "p90": 26.016589911652623,
+            "min": 24.345026500396873,
+            "max": 26.0186565501398
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 10.703108249999786,
+            "p90": 11.134346187500341,
+            "min": 10.41104975000053,
+            "max": 11.134815458999583
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 39,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 22.984757833000913,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 178.20505352982534,
+          "ttft_s": {
+            "n": 16,
+            "median": 1.0582958129998588,
+            "p90": 1.0969866665000154,
+            "min": 1.019645041998956,
+            "max": 1.0980427499998768
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 24.448139934245084,
+            "p90": 24.839681065002356,
+            "min": 24.057752190812014,
+            "max": 24.84018113606372
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 11.491597938000268,
+            "p90": 11.619975270500618,
+            "min": 11.362370667000505,
+            "max": 11.620277833999353
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 47.0,
+            "p90": 49.0,
+            "min": 40,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 24.316717333998895,
+        "output_tokens": 128,
+        "aggregate_output_tps": 5.263868401391264,
+        "ttft_s": {
+          "n": 4,
+          "median": 5.159955396000441,
+          "p90": 5.202283312700092,
+          "min": 5.133643249999295,
+          "max": 5.21102562499982
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 33.970583893249625,
+          "p90": 34.49700667720588,
+          "min": 33.29724195154806,
+          "max": 34.613914786653716
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 6.082977416499489,
+          "p90": 6.1156395999994855,
+          "min": 6.033619791998717,
+          "max": 6.116816874999131
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.5,
+          "p90": 1808.2,
+          "min": 1790,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
+      }
     }
   ],
-  "stage_wall_s": 335.9995739160004,
+  "stage_wall_s": 594.7814741670009,
   "machine": {
     "chip": "Apple M3 Max",
     "memory_gib": 128,

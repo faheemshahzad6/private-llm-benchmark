@@ -14,7 +14,7 @@
     "--host",
     "127.0.0.1",
     "--port",
-    "57089",
+    "61842",
     "-ngl",
     "999",
     "-c",
@@ -29,20 +29,20 @@
     "--chat-template-kwargs",
     "{\"enable_thinking\": false}"
   ],
-  "started": "2026-12-08T22:15:02+00:00",
-  "gpu_busy_before_start_percent": 11.6,
+  "started": "2026-12-08T22:44:23+00:00",
+  "gpu_busy_before_start_percent": 85.7,
   "weights_gb": 1.282,
-  "warmup_s": 0.611747999999352,
-  "loaded_footprint_gib": 3.207,
+  "warmup_s": 0.5185187079987372,
+  "loaded_footprint_gib": 3.202,
   "memory": {
-    "peak_rss_gib": 7.018,
-    "peak_footprint_gib": 7.117,
-    "kernel_lifetime_peak_footprint_gib": 7.117
+    "peak_rss_gib": 11.098,
+    "peak_footprint_gib": 11.2,
+    "kernel_lifetime_peak_footprint_gib": 11.2
   },
   "power_during_timed_runs": {
-    "mean_watts": 95.8,
-    "samples": 60,
-    "window_s": 73.5
+    "mean_watts": 90.4,
+    "samples": 119,
+    "window_s": 136.7
   },
   "max_tokens": 256,
   "long_prompt_max_tokens": 32,
@@ -53,29 +53,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 12.47647408299963,
-          "output_tokens": 1997,
-          "aggregate_output_tps": 160.0612470089687,
+          "wall_s": 13.023767874999976,
+          "output_tokens": 2028,
+          "aggregate_output_tps": 155.71530600548297,
           "ttft_s": {
             "n": 8,
-            "median": 0.03236154150090442,
-            "p90": 0.03386112480002339,
-            "min": 0.029416957999274018,
-            "max": 0.0344879160002165
+            "median": 0.0329124165000394,
+            "p90": 0.05016015799974411,
+            "min": 0.02991512500011595,
+            "max": 0.057612708000306156
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 167.62348086349357,
-            "p90": 169.566255943444,
-            "min": 139.99286722609895,
-            "max": 170.6404752481077
+            "median": 163.53786349419494,
+            "p90": 173.35963909475214,
+            "min": 142.26739405753213,
+            "max": 174.71913816760224
           },
           "latency_s": {
             "n": 8,
-            "median": 1.5478531670005395,
-            "p90": 1.687572841200381,
-            "min": 1.2520698750013253,
-            "max": 1.855113875000825
+            "median": 1.6061606039993421,
+            "p90": 1.7991810410998368,
+            "min": 1.375152499998876,
+            "max": 1.822314583001571
           },
           "token_sources": [
             "usage"
@@ -83,10 +83,10 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 44.5,
-            "p90": 48.3,
-            "min": 39,
-            "max": 49
+            "median": 45.0,
+            "p90": 48.0,
+            "min": 40,
+            "max": 48
           },
           "errors": [],
           "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
@@ -95,29 +95,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 9.385382374999608,
-          "output_tokens": 3895,
-          "aggregate_output_tps": 415.00706570840833,
+          "wall_s": 10.058510875000138,
+          "output_tokens": 3932,
+          "aggregate_output_tps": 390.9127353804194,
           "ttft_s": {
             "n": 16,
-            "median": 0.06989156249983353,
-            "p90": 0.0904636870000104,
-            "min": 0.042659333999836235,
-            "max": 0.09145529200031888
+            "median": 0.07707989549999184,
+            "p90": 0.09533358349926857,
+            "min": 0.04568495800049277,
+            "max": 0.09593891599979543
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 110.82739924893556,
-            "p90": 112.15100339336915,
-            "min": 107.07118953706527,
-            "max": 119.57878488379451
+            "median": 108.40468080152692,
+            "p90": 109.47616962051781,
+            "min": 93.96617834811305,
+            "max": 110.39182662165776
           },
           "latency_s": {
             "n": 16,
-            "median": 2.3655562704998374,
-            "p90": 2.4134157709995634,
-            "min": 1.457672917000309,
-            "max": 2.4455871669997578
+            "median": 2.437377791498875,
+            "p90": 2.7089855834992704,
+            "min": 1.5759600830006093,
+            "max": 2.7594273329996213
           },
           "token_sources": [
             "usage"
@@ -126,9 +126,9 @@
           "prompt_tokens": {
             "n": 16,
             "median": 46.0,
-            "p90": 49.0,
-            "min": 40,
-            "max": 50
+            "p90": 48.5,
+            "min": 42,
+            "max": 49
           },
           "errors": [],
           "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
@@ -137,29 +137,29 @@
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 6.016192000000956,
-          "output_tokens": 3894,
-          "aggregate_output_tps": 647.2532791505625,
+          "wall_s": 6.2536609590006265,
+          "output_tokens": 3915,
+          "aggregate_output_tps": 626.0332988415862,
           "ttft_s": {
             "n": 16,
-            "median": 0.1573089590010568,
-            "p90": 0.18561400049929944,
-            "min": 0.06306716699873505,
-            "max": 0.1881497499998659
+            "median": 0.1607021870004246,
+            "p90": 0.16530860399961966,
+            "min": 0.052495166000881,
+            "max": 0.16648233399973833
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 90.11204411293647,
-            "p90": 94.2641942568718,
-            "min": 81.48396467007362,
-            "max": 95.86928754031314
+            "median": 84.71391017204024,
+            "p90": 88.03538615846551,
+            "min": 82.61535147310487,
+            "max": 88.03984845669963
           },
           "latency_s": {
             "n": 16,
-            "median": 2.8644443544999376,
-            "p90": 3.1521405835001133,
-            "min": 1.93785837500036,
-            "max": 3.1925172499995824
+            "median": 3.096615749999728,
+            "p90": 3.1996111870003006,
+            "min": 1.8562115829990944,
+            "max": 3.200115084000572
           },
           "token_sources": [
             "usage"
@@ -169,8 +169,8 @@
             "n": 16,
             "median": 46.0,
             "p90": 48.0,
-            "min": 41,
-            "max": 48
+            "min": 43,
+            "max": 49
           },
           "errors": [],
           "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which con"
@@ -180,29 +180,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 4.578600959001051,
+        "wall_s": 3.92356424999889,
         "output_tokens": 128,
-        "aggregate_output_tps": 27.956137943920485,
+        "aggregate_output_tps": 32.62339848265164,
         "ttft_s": {
           "n": 4,
-          "median": 0.8950308129997211,
-          "p90": 0.908721116400011,
-          "min": 0.8894684579991008,
-          "max": 0.9130296660005115
+          "median": 0.741037854500064,
+          "p90": 0.7758653375003632,
+          "min": 0.7394282919995021,
+          "max": 0.7906621250003809
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 126.40564418701906,
-          "p90": 127.5860018252734,
-          "min": 122.8960654458675,
-          "max": 127.70103128830952
+          "median": 133.77746675267665,
+          "p90": 142.731730905351,
+          "min": 131.82516387436104,
+          "max": 145.9894975531928
         },
         "latency_s": {
           "n": 4,
-          "median": 1.1425308964999203,
-          "p90": 1.1551296663999893,
-          "min": 1.1329540409988113,
-          "max": 1.1600540409999667
+          "median": 0.9747099169999274,
+          "p90": 0.9948731670001507,
+          "min": 0.9707477499996457,
+          "max": 1.0030061670004216
         },
         "token_sources": [
           "usage"
@@ -210,9 +210,9 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1800.5,
-          "p90": 1808.5,
-          "min": 1790,
+          "median": 1799.5,
+          "p90": 1807.9,
+          "min": 1788,
           "max": 1810
         },
         "errors": [],
@@ -225,29 +225,29 @@
           "concurrency": 1,
           "requests": 8,
           "failed": 0,
-          "wall_s": 18.830367250000563,
-          "output_tokens": 1980,
-          "aggregate_output_tps": 105.1493034475969,
+          "wall_s": 13.800686000000496,
+          "output_tokens": 2027,
+          "aggregate_output_tps": 146.87675670614686,
           "ttft_s": {
             "n": 8,
-            "median": 0.044166104499709036,
-            "p90": 0.05742380859992408,
-            "min": 0.03278695800145215,
-            "max": 0.07691379100106133
+            "median": 0.031770395999956236,
+            "p90": 0.037541250201138604,
+            "min": 0.031032999999297317,
+            "max": 0.047326959000201896
           },
           "decode_tps_per_request": {
             "n": 8,
-            "median": 98.79343315505267,
-            "p90": 151.82891827831344,
-            "min": 81.83061285975447,
-            "max": 152.93532577799536
+            "median": 148.797265077122,
+            "p90": 153.26107953538522,
+            "min": 145.0623753992899,
+            "max": 154.08359671525406
           },
           "latency_s": {
             "n": 8,
-            "median": 2.6384798749995753,
-            "p90": 2.9500717125996743,
-            "min": 1.2705882919999567,
-            "max": 3.1652641669988952
+            "median": 1.7243389790000947,
+            "p90": 1.7890293627004212,
+            "min": 1.6465994999998657,
+            "max": 1.7895788339992578
           },
           "token_sources": [
             "usage"
@@ -255,9 +255,9 @@
           "connect_retries": 0,
           "prompt_tokens": {
             "n": 8,
-            "median": 45.5,
-            "p90": 48.3,
-            "min": 43,
+            "median": 45.0,
+            "p90": 47.6,
+            "min": 41,
             "max": 49
           },
           "errors": [],
@@ -267,29 +267,29 @@
           "concurrency": 4,
           "requests": 16,
           "failed": 0,
-          "wall_s": 12.445032042000093,
-          "output_tokens": 3888,
-          "aggregate_output_tps": 312.41381997881484,
+          "wall_s": 10.246927125001093,
+          "output_tokens": 3904,
+          "aggregate_output_tps": 380.99226747448773,
           "ttft_s": {
             "n": 16,
-            "median": 0.1236215210001319,
-            "p90": 0.21167006300038338,
-            "min": 0.04492995900000096,
-            "max": 0.21263325000109035
+            "median": 0.06598860399935802,
+            "p90": 0.12991970799976116,
+            "min": 0.04367849999835016,
+            "max": 0.1302437499998632
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 81.04062519490442,
-            "p90": 107.15888346487894,
-            "min": 70.07704627723167,
-            "max": 115.21427030400764
+            "median": 102.09470724981227,
+            "p90": 104.09183138691762,
+            "min": 98.91931137224937,
+            "max": 107.5137588761444
           },
           "latency_s": {
             "n": 16,
-            "median": 3.0405257500005973,
-            "p90": 3.75480602099924,
-            "min": 1.8399382080006035,
-            "max": 3.7556266669998877
+            "median": 2.536397124999894,
+            "p90": 2.637565854499371,
+            "min": 1.463338167000984,
+            "max": 2.65215604200057
           },
           "token_sources": [
             "usage"
@@ -299,8 +299,8 @@
             "n": 16,
             "median": 46.5,
             "p90": 48.5,
-            "min": 42,
-            "max": 50
+            "min": 40,
+            "max": 49
           },
           "errors": [],
           "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
@@ -309,29 +309,29 @@
           "concurrency": 8,
           "requests": 16,
           "failed": 0,
-          "wall_s": 5.965623042000516,
-          "output_tokens": 3958,
-          "aggregate_output_tps": 663.4680019394457,
+          "wall_s": 6.124033666999821,
+          "output_tokens": 3895,
+          "aggregate_output_tps": 636.0187111623392,
           "ttft_s": {
             "n": 16,
-            "median": 0.15075818749937753,
-            "p90": 0.16314485400016565,
-            "min": 0.05370658300125797,
-            "max": 0.16503983300026448
+            "median": 0.16163274999962596,
+            "p90": 0.17864795850073278,
+            "min": 0.048334875000364264,
+            "max": 0.17914045799989253
           },
           "decode_tps_per_request": {
             "n": 16,
-            "median": 90.28759051950368,
-            "p90": 92.06495771390492,
-            "min": 84.0286786677427,
-            "max": 93.18336874100544
+            "median": 86.77736405032408,
+            "p90": 89.94153733412618,
+            "min": 84.21593674386659,
+            "max": 89.94591338474832
           },
           "latency_s": {
             "n": 16,
-            "median": 2.9208564375003334,
-            "p90": 3.0446616460003497,
-            "min": 2.267554750000272,
-            "max": 3.0883847910008626
+            "median": 3.0292626255004507,
+            "p90": 3.141528167000615,
+            "min": 1.8408030000009603,
+            "max": 3.1421982500014565
           },
           "token_sources": [
             "usage"
@@ -341,6 +341,178 @@
             "n": 16,
             "median": 46.5,
             "p90": 48.5,
+            "min": 40,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.9836616669999785,
+        "output_tokens": 128,
+        "aggregate_output_tps": 32.13124273588084,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.7516102290001072,
+          "p90": 0.783670367000741,
+          "min": 0.6922549579994666,
+          "max": 0.7948880420008209
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 132.35084359144082,
+          "p90": 140.9837460983766,
+          "min": 102.02069527934967,
+          "max": 141.45992750727518
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 1.0111768335000306,
+          "p90": 1.0396646705006787,
+          "min": 0.911398291000296,
+          "max": 1.0495845830009785
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.5,
+          "p90": 1809.2,
+          "min": 1792,
+          "max": 1811
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the provided background notes (though the background notes are unrelated to"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 13.637958499999513,
+          "output_tokens": 1964,
+          "aggregate_output_tps": 144.00982375771784,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.0317904584999269,
+            "p90": 0.043171708300724275,
+            "min": 0.03065704199980246,
+            "max": 0.04329945900099119
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 148.82809744284867,
+            "p90": 150.91422596827485,
+            "min": 135.1482069451847,
+            "max": 151.17918065253986
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.7445304164994013,
+            "p90": 1.8318920794003133,
+            "min": 1.4115606670002308,
+            "max": 1.9151358750004874
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 45.5,
+            "p90": 48.3,
+            "min": 42,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 10.588149292001617,
+          "output_tokens": 3943,
+          "aggregate_output_tps": 372.397469213867,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.08726893800030666,
+            "p90": 0.13228631249967293,
+            "min": 0.043807875001220964,
+            "max": 0.13286137500108453
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 98.58326507650054,
+            "p90": 100.6947908024382,
+            "min": 97.70330657203995,
+            "max": 102.52129000334035
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.629610395999407,
+            "p90": 2.7184034370002337,
+            "min": 1.568851292000545,
+            "max": 2.7194727920013975
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.5,
+            "p90": 49.0,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 6.311314208000113,
+          "output_tokens": 3963,
+          "aggregate_output_tps": 627.9199338509513,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.1733590624999124,
+            "p90": 0.18600495850023435,
+            "min": 0.1541845829997328,
+            "max": 0.18626162500004284
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 85.88203842879,
+            "p90": 86.10863151799771,
+            "min": 84.96957972921138,
+            "max": 86.92460865496984
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 3.1238360419993114,
+            "p90": 3.186420832999829,
+            "min": 2.0729540419997647,
+            "max": 3.186777083999914
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
             "min": 42,
             "max": 49
           },
@@ -352,29 +524,29 @@
         "concurrency": 1,
         "requests": 4,
         "failed": 0,
-        "wall_s": 3.729781041998649,
+        "wall_s": 3.95255220800027,
         "output_tokens": 128,
-        "aggregate_output_tps": 34.31836844004377,
+        "aggregate_output_tps": 32.384138972514556,
         "ttft_s": {
           "n": 4,
-          "median": 0.7002473335005561,
-          "p90": 0.750397479500316,
-          "min": 0.6875035829998524,
-          "max": 0.7699201670002367
+          "median": 0.7552491460000965,
+          "p90": 0.7961287626992999,
+          "min": 0.7256892500008689,
+          "max": 0.8010047499992652
         },
         "decode_tps_per_request": {
           "n": 4,
-          "median": 142.01681034398035,
-          "p90": 143.4702405009564,
-          "min": 141.13653949972817,
-          "max": 144.02502318590106
+          "median": 137.6002173019374,
+          "p90": 145.1948177969139,
+          "min": 121.65851926104867,
+          "max": 147.889268073559
         },
         "latency_s": {
           "n": 4,
-          "median": 0.919334354500279,
-          "p90": 0.966624316900743,
-          "min": 0.9055435829995986,
-          "max": 0.9851605420008127
+          "median": 0.994210979500167,
+          "p90": 1.022295858099642,
+          "min": 0.9353631249996397,
+          "max": 1.0284564579997095
         },
         "token_sources": [
           "usage"
@@ -382,17 +554,189 @@
         "connect_retries": 0,
         "prompt_tokens": {
           "n": 4,
-          "median": 1798.5,
-          "p90": 1808.9,
-          "min": 1792,
-          "max": 1811
+          "median": 1799.5,
+          "p90": 1808.2,
+          "min": 1791,
+          "max": 1810
         },
         "errors": [],
-        "sample_output": "Certainly! Here's a **step-by-step explanation** of how vaccines train the immune system, based on the **background notes** provided (though the background notes"
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the information provided in the background notes (though the background notes"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 14.076403749999372,
+          "output_tokens": 2035,
+          "aggregate_output_tps": 144.56817495023122,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.03211362450019806,
+            "p90": 0.04385678360013116,
+            "min": 0.031231875000230502,
+            "max": 0.048595666001347126
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 146.7884045647519,
+            "p90": 150.41528189519346,
+            "min": 143.527430026689,
+            "max": 154.7629472299296
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.758670083000652,
+            "p90": 1.805885437500183,
+            "min": 1.6962768749999668,
+            "max": 1.8078957500001707
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.3,
+            "min": 41,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 10.409540790999017,
+          "output_tokens": 3944,
+          "aggregate_output_tps": 378.88318795103055,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.06896645800043189,
+            "p90": 0.09355493800012482,
+            "min": 0.04335954199996195,
+            "max": 0.09439029100030893
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 100.03745312058845,
+            "p90": 101.2615203463154,
+            "min": 97.27902153547024,
+            "max": 105.20484283945615
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.6049366875004125,
+            "p90": 2.6522736874994735,
+            "min": 1.8565891250000277,
+            "max": 2.690339082999344
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 40,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 6.166896665999957,
+          "output_tokens": 3975,
+          "aggregate_output_tps": 644.5705539247036,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.16533660400000372,
+            "p90": 0.17125289599971438,
+            "min": 0.05113579099997878,
+            "max": 0.17467862500052433
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 86.40243939436539,
+            "p90": 88.77722047361559,
+            "min": 84.44774924290046,
+            "max": 88.78578775269335
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 3.0527014374993087,
+            "p90": 3.1326646874995276,
+            "min": 2.277821625000797,
+            "max": 3.1334891250007786
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 40,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are prone to oxidation, a chemical reaction where they react with oxygen in the air. This process, known as corrosion, is particularly common in iron and steel, which are"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 4.028471334000642,
+        "output_tokens": 128,
+        "aggregate_output_tps": 31.773839103599688,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.7573079999992842,
+          "p90": 0.7864045836000514,
+          "min": 0.7390378750005766,
+          "max": 0.7969932089999929
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 125.50740557683721,
+          "p90": 135.39524786245394,
+          "min": 120.21372821947918,
+          "max": 137.75665508997253
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.9987622710004871,
+          "p90": 1.042913887400573,
+          "min": 0.977710000001025,
+          "max": 1.052917625000191
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.5,
+          "p90": 1808.5,
+          "min": 1791,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the information provided in the background notes (though the background notes"
       }
     }
   ],
-  "stage_wall_s": 80.59669649999887,
+  "stage_wall_s": 143.6436183329988,
   "machine": {
     "chip": "Apple M3 Max",
     "memory_gib": 128,

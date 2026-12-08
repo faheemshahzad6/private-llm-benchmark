@@ -24,8 +24,32 @@ def speed_table(results: Path) -> str:
     header = ["Model", "Server", "Weights", "Size on disk (GB)", "Memory loaded (GiB)",
               "Memory peak (GiB)", "Time to first token, 1 user (s)", "Tokens/s, 1 user",
               "Total tokens/s, 4 users", "Total tokens/s, 8 users", "Time to first token, 8 users (s)",
-              "Time to first token, long prompt (s)", "Gap between the 2 rounds"]
+              "Time to first token, long prompt (s)", "Largest spread between rounds"]
     return markdown_table(header, rows)
+
+
+def variations_table(results: Path) -> str:
+    rows = []
+    for path in sorted((results / "variations").glob("*/bench_*.json")):
+        v = read_json(path)
+        r = speed_row(v)
+        main = results / path.name
+        base = speed_row(read_json(main)) if main.exists() else None
+        for label, row in (("main run, default settings", base), (v.get("note") or path.parent.name, r)):
+            if row is None:
+                continue
+            rows.append([
+                f"{row['model']} {row['quant']} on {row['server']}", label, fmt(row["loaded_gib"], 2),
+                fmt(row["peak_gib"], 2), fmt(row["decode_c1"]), fmt(row["agg"][8]),
+                fmt(row["ttft_c8"], 3),
+            ])
+    header = ["Configuration", "Run", "Memory loaded (GiB)", "Memory peak (GiB)", "Tokens/s, 1 user",
+              "Total tokens/s, 8 users", "Time to first token, 8 users (s)"]
+    return markdown_table(header, rows) if rows else "No variation runs."
+
+
+def p_text(p: float) -> str:
+    return "p < 0.001" if p < 0.001 else f"p = {p:.3f}"
 
 
 def quality_table(results: Path) -> tuple[str, str]:
@@ -52,7 +76,7 @@ def quality_table(results: Path) -> tuple[str, str]:
             pairs.append(
                 f"- {res[low]['config']['server']}: {res[high]['config']['quant']} got {only_high} items "
                 f"right that {res[low]['config']['quant']} got wrong, and {only_low} the other way "
-                f"round (exact McNemar test p = {mcnemar_exact(only_high, only_low):.3f})."
+                f"round (exact McNemar test {p_text(mcnemar_exact(only_high, only_low))})."
             )
     return markdown_table(header, rows), "\n".join(pairs)
 
@@ -87,7 +111,9 @@ def headline(results: Path) -> str:
         lines.append(
             f"- {r['model']} {r['quant']} on {r['server']}: first token in {fmt(r['ttft_c1'], 2)} s and "
             f"{fmt(r['decode_c1'])} tokens/s for one user, {fmt(r['agg'][8])} tokens/s in total for "
-            f"8 users, {fmt(r['peak_gib'], 1)} GiB peak memory."
+            f"8 users, {fmt(r['peak_gib'], 1)} GiB peak memory"
+            + (" (most of it the server's default in-memory prompt cache, see below)."
+               if r["server"] == "llama-server" and r["peak_gib"] > 2 * r["loaded_gib"] else ".")
         )
     pairs = [(QUALITY_CONFIGS[0], QUALITY_CONFIGS[1]), (QUALITY_CONFIGS[2], QUALITY_CONFIGS[3])]
     for low, high in pairs:
@@ -106,7 +132,8 @@ def headline(results: Path) -> str:
         lines.append(
             f"- Cheapest measured output: {best['model']} {best['quant']} on {best['server']} with 8 users "
             f"costs {float(u['2']):.2f}, {float(u['8']):.2f} and {float(u['24']):.2f} USD per million "
-            f"output tokens at 2, 8 and 24 busy hours a day, under the assumptions below the cost table."
+            f"output tokens at 2, 8 and 24 busy hours a day, under the assumptions below the cost table; "
+            f"check its row in the quality table before choosing it."
         )
     return "\n".join(lines)
 
@@ -120,8 +147,9 @@ def run_conditions(results: Path) -> str:
             f"before timing the GPU was {last['gpu_utilisation_percent']:.0f}% busy, "
             f"{len(last['heavy_processes'])} other model or training process(es) were "
             f"above 30% CPU, and two calibration runs measured {a:.1f} and {b:.1f} tokens/s "
-            f"({last['spread']:.1%} apart). GPU use by other jobs just before each configuration "
-            f"started: {gpu_before(results)}.")
+            f"({last['spread']:.1%} apart). GPU utilisation read just before each configuration's "
+            f"server started (this can include the tail of the previous configuration): "
+            f"{gpu_before(results)}.")
 
 
 def gpu_before(results: Path) -> str:
@@ -144,6 +172,7 @@ def main() -> None:
         "speed-table": speed_table(results),
         "quality-table": q_table + "\n\n" + q_pairs,
         "cost-table": cost_table(results),
+        "variations-table": variations_table(results),
         "run-conditions": run_conditions(results) if (results / "idle_check.json").exists() else "",
     }
     if args.smoke:

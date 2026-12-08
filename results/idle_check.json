@@ -4,42 +4,65 @@
   "rule": "GPU under 20% busy before starting, no foreign model or training process above 30% CPU, two calibration runs within 5%",
   "attempts": [
     {
-      "at": "2026-12-08T22:01:25+00:00",
-      "gpu_utilisation_percent": 99.6,
-      "heavy_processes": [],
-      "calibrated": false
+      "at": "2026-12-08T22:31:02+00:00",
+      "gpu_utilisation_percent": 0.0,
+      "heavy_processes": [
+        {
+          "pid": 17818,
+          "cpu_percent": 214.9,
+          "cmd": "~/Projects/Coreferent/labs/demand-forecasting-model/.venv/bin/python scripts/run_lightgbm.py --n-jobs 4"
+        },
+        {
+          "pid": 18606,
+          "cpu_percent": 100.2,
+          "cmd": "~/Projects/Coreferent/labs/support-ticket-triage-model/.venv/bin/python scripts/train.py --model tfidf"
+        }
+      ],
+      "calibrated": true,
+      "calibration_decode_tps": [
+        206.86398041667212,
+        202.10284581888828
+      ],
+      "spread": 0.023015773882885775,
+      "loadavg_1m": 17.5068359375,
+      "loadavg_5m": 21.62158203125
     },
     {
-      "at": "2026-12-08T22:04:32+00:00",
-      "gpu_utilisation_percent": 96.8,
-      "heavy_processes": [],
-      "calibrated": false
+      "at": "2026-12-08T22:34:21+00:00",
+      "gpu_utilisation_percent": 15.4,
+      "heavy_processes": [
+        {
+          "pid": 21717,
+          "cpu_percent": 99.9,
+          "cmd": "~/Projects/Coreferent/labs/demand-forecasting-model/.venv/bin/python scripts/prepare_data.py"
+        },
+        {
+          "pid": 22032,
+          "cpu_percent": 103.5,
+          "cmd": "~/Projects/Coreferent/labs/anomaly-detection-for-transactions/.venv/bin/python scripts/baseline.py"
+        }
+      ],
+      "calibrated": true,
+      "calibration_decode_tps": [
+        195.43389240650657,
+        202.8864354509797
+      ],
+      "spread": 0.036732584058207084,
+      "loadavg_1m": 16.9697265625,
+      "loadavg_5m": 17.46337890625
     },
     {
-      "at": "2026-12-08T22:07:52+00:00",
-      "gpu_utilisation_percent": 5.1,
+      "at": "2026-12-08T22:37:40+00:00",
+      "gpu_utilisation_percent": 0.1,
       "heavy_processes": [],
       "calibrated": true,
       "calibration_decode_tps": [
-        187.87517662948625,
-        201.506779272302
+        207.56451494611042,
+        205.55225407134014
       ],
-      "spread": 0.06764835749965001,
-      "loadavg_1m": 19.625,
-      "loadavg_5m": 21.85791015625
-    },
-    {
-      "at": "2026-12-08T22:11:10+00:00",
-      "gpu_utilisation_percent": 0.5,
-      "heavy_processes": [],
-      "calibrated": true,
-      "calibration_decode_tps": [
-        193.93218186654315,
-        194.3933794571194
-      ],
-      "spread": 0.002372496387810347,
-      "loadavg_1m": 10.92236328125,
-      "loadavg_5m": 16.07666015625
+      "spread": 0.009694628560631939,
+      "loadavg_1m": 9.96533203125,
+      "loadavg_5m": 14.31005859375
     }
   ]
 }

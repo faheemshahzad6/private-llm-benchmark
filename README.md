@@ -13,15 +13,15 @@ that are printed beside every figure.
 <!-- headline:start -->
 Headline, measured on this laptop:
 
-- Qwen3-1.7B Q4_K_M on llama-server: first token in 0.04 s and 133.2 tokens/s for one user, 655.4 tokens/s in total for 8 users, 7.1 GiB peak memory.
-- Qwen3-1.7B Q8_0 on llama-server: first token in 0.04 s and 109.2 tokens/s for one user, 466.7 tokens/s in total for 8 users, 8.0 GiB peak memory.
-- Qwen3-1.7B 4-bit on mlx_lm.server: first token in 0.05 s and 192.0 tokens/s for one user, 784.3 tokens/s in total for 8 users, 5.0 GiB peak memory.
-- Qwen3-1.7B 8-bit on mlx_lm.server: first token in 0.06 s and 122.7 tokens/s for one user, 707.4 tokens/s in total for 8 users, 6.1 GiB peak memory.
-- Qwen3-14B 4-bit on mlx_lm.server: first token in 0.33 s and 34.0 tokens/s for one user, 167.9 tokens/s in total for 8 users, 11.3 GiB peak memory.
-- Qwen3-8B 4-bit on mlx_lm.server: first token in 0.19 s and 54.7 tokens/s for one user, 271.2 tokens/s in total for 8 users, 8.0 GiB peak memory.
-- Qwen3-1.7B on mlx_lm.server, 4-bit against 8-bit: 81.5% against 91.0% exact answers on 200 items, 192.0 against 122.7 tokens/s for one user, 4.96 against 6.09 GiB peak memory.
-- Qwen3-1.7B on llama-server, Q4_K_M against Q8_0: 90.5% against 89.5% exact answers on 200 items, 133.2 against 109.2 tokens/s for one user, 7.12 against 7.98 GiB peak memory.
-- Cheapest measured output: Qwen3-1.7B 4-bit on mlx_lm.server with 8 users costs 0.82, 0.21 and 0.08 USD per million output tokens at 2, 8 and 24 busy hours a day, under the assumptions below the cost table.
+- Qwen3-1.7B Q4_K_M on llama-server: first token in 0.03 s and 148.8 tokens/s for one user, 632.0 tokens/s in total for 8 users, 11.2 GiB peak memory (most of it the server's default in-memory prompt cache, see below).
+- Qwen3-1.7B Q8_0 on llama-server: first token in 0.03 s and 117.0 tokens/s for one user, 615.9 tokens/s in total for 8 users, 12.1 GiB peak memory (most of it the server's default in-memory prompt cache, see below).
+- Qwen3-1.7B 4-bit on mlx_lm.server: first token in 0.05 s and 204.6 tokens/s for one user, 829.7 tokens/s in total for 8 users, 5.3 GiB peak memory.
+- Qwen3-1.7B 8-bit on mlx_lm.server: first token in 0.05 s and 138.5 tokens/s for one user, 694.0 tokens/s in total for 8 users, 5.5 GiB peak memory.
+- Qwen3-14B 4-bit on mlx_lm.server: first token in 0.32 s and 37.6 tokens/s for one user, 177.7 tokens/s in total for 8 users, 11.4 GiB peak memory.
+- Qwen3-8B 4-bit on mlx_lm.server: first token in 0.21 s and 57.4 tokens/s for one user, 265.6 tokens/s in total for 8 users, 7.9 GiB peak memory.
+- Qwen3-1.7B on mlx_lm.server, 4-bit against 8-bit: 81.5% against 91.0% exact answers on 200 items, 204.6 against 138.5 tokens/s for one user, 5.27 against 5.54 GiB peak memory.
+- Qwen3-1.7B on llama-server, Q4_K_M against Q8_0: 90.5% against 89.5% exact answers on 200 items, 148.8 against 117.0 tokens/s for one user, 11.20 against 12.06 GiB peak memory.
+- Cheapest measured output: Qwen3-1.7B 4-bit on mlx_lm.server with 8 users costs 0.77, 0.20 and 0.07 USD per million output tokens at 2, 8 and 24 busy hours a day, under the assumptions below the cost table; check its row in the quality table before choosing it.
 <!-- headline:end -->
 
 ## Results
@@ -30,31 +30,55 @@ All numbers below come from `results/*.json` and are written into this file by
 `scripts/make_tables.py`. Machine: Apple M3 Max laptop with 128 GB of unified memory, macOS.
 
 <!-- run-conditions:start -->
-Machine state at the timed runs: quiet. Check made 4 time(s); before timing the GPU was 0% busy, 0 other model or training process(es) were above 30% CPU, and two calibration runs measured 193.9 and 194.4 tokens/s (0.2% apart). GPU use by other jobs just before each configuration started: qwen3-1.7b-llamacpp-q4km 12%, qwen3-1.7b-llamacpp-q8 11%, qwen3-1.7b-mlx-4bit 0%, qwen3-1.7b-mlx-8bit 11%, qwen3-14b-mlx-4bit 32%, qwen3-8b-mlx-4bit 42%.
+Machine state at the timed runs: quiet. Check made 3 time(s); before timing the GPU was 0% busy, 0 other model or training process(es) were above 30% CPU, and two calibration runs measured 207.6 and 205.6 tokens/s (1.0% apart). GPU utilisation read just before each configuration's server started (this can include the tail of the previous configuration): qwen3-1.7b-llamacpp-q4km 86%, qwen3-1.7b-llamacpp-q8 80%, qwen3-1.7b-mlx-4bit 8%, qwen3-1.7b-mlx-8bit 0%, qwen3-14b-mlx-4bit 10%, qwen3-8b-mlx-4bit 58%.
 <!-- run-conditions:end -->
 
 ### Speed and memory
 
-Each configuration was timed in two rounds. "1 user" sends 8 requests one after another; "4 users"
-and "8 users" send 16 requests with at most 4 or 8 in flight. Each request asks for up to 256 new
-tokens at temperature 0. "Tokens/s, 1 user" is the decode speed one user sees after the first
-token; "Total tokens/s" is all output tokens divided by the wall-clock time of the level, which is
-what the machine delivers to everyone together. The long prompt is about 1,800 input tokens with
-up to 32 new tokens, sent one at a time. Memory is the physical footprint of the server process
-(the figure Activity Monitor shows as "Memory"), once after loading and at its peak during the run.
-Figures are the median of the two rounds; the last column shows the largest difference between
-the two rounds in total tokens per second.
+Each configuration was timed in four rounds. "1 user" sends 8 requests one after another; "4
+users" and "8 users" send 16 requests with at most 4 or 8 in flight. Each request asks for up to
+256 new tokens at temperature 0. "Tokens/s, 1 user" is the decode speed one user sees after the
+first token; "Total tokens/s" is all output tokens divided by the wall-clock time of the level,
+which is what the machine delivers to everyone together. The long prompt is about 1,800 input
+tokens with up to 32 new tokens, sent one at a time. Memory is the physical footprint of the server
+process (the figure Activity Monitor shows as "Memory"), once after loading and at its peak during
+the run; the peak includes memory the server's allocator keeps for reuse after a burst of
+requests. Figures are the median of the four rounds; the last column shows the largest relative
+difference between the fastest and slowest round in total tokens per second at any of the three
+loads.
+
+A first run with two rounds per configuration showed differences of up to 38% between rounds, for
+example 168 against 99 tokens/s for one llama-server user, so we replaced it with this four-round
+run rather than choose between rounds. Its files are kept in `results/archive-two-rounds/`.
 
 <!-- speed-table:start -->
-| Model | Server | Weights | Size on disk (GB) | Memory loaded (GiB) | Memory peak (GiB) | Time to first token, 1 user (s) | Tokens/s, 1 user | Total tokens/s, 4 users | Total tokens/s, 8 users | Time to first token, 8 users (s) | Time to first token, long prompt (s) | Gap between the 2 rounds |
+| Model | Server | Weights | Size on disk (GB) | Memory loaded (GiB) | Memory peak (GiB) | Time to first token, 1 user (s) | Tokens/s, 1 user | Total tokens/s, 4 users | Total tokens/s, 8 users | Time to first token, 8 users (s) | Time to first token, long prompt (s) | Largest spread between rounds |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-1.7B | llama-server | Q4_K_M | 1.28 | 3.21 | 7.12 | 0.038 | 133.2 | 363.7 | 655.4 | 0.154 | 0.80 | 34% |
-| Qwen3-1.7B | llama-server | Q8_0 | 2.17 | 4.03 | 7.98 | 0.040 | 109.2 | 330.1 | 466.7 | 0.162 | 0.91 | 38% |
-| Qwen3-1.7B | mlx_lm.server | 4-bit | 0.97 | 1.58 | 4.96 | 0.049 | 192.0 | 471.2 | 784.3 | 0.239 | 0.60 | 4% |
-| Qwen3-1.7B | mlx_lm.server | 8-bit | 1.83 | 2.38 | 6.09 | 0.058 | 122.7 | 397.0 | 707.4 | 0.159 | 0.56 | 35% |
-| Qwen3-14B | mlx_lm.server | 4-bit | 8.31 | 8.43 | 11.32 | 0.331 | 34.0 | 87.4 | 167.9 | 1.150 | 5.59 | 8% |
-| Qwen3-8B | mlx_lm.server | 4-bit | 4.61 | 4.97 | 7.98 | 0.195 | 54.7 | 148.4 | 271.2 | 0.671 | 3.10 | 14% |
+| Qwen3-1.7B | llama-server | Q4_K_M | 1.28 | 3.20 | 11.20 | 0.032 | 148.8 | 379.9 | 632.0 | 0.163 | 0.75 | 8% |
+| Qwen3-1.7B | llama-server | Q8_0 | 2.17 | 4.02 | 12.06 | 0.034 | 117.0 | 364.3 | 615.9 | 0.156 | 0.71 | 11% |
+| Qwen3-1.7B | mlx_lm.server | 4-bit | 0.97 | 1.58 | 5.27 | 0.048 | 204.6 | 504.6 | 829.7 | 0.154 | 0.58 | 13% |
+| Qwen3-1.7B | mlx_lm.server | 8-bit | 1.83 | 2.38 | 5.54 | 0.054 | 138.5 | 400.0 | 694.0 | 0.198 | 0.62 | 16% |
+| Qwen3-14B | mlx_lm.server | 4-bit | 8.31 | 8.43 | 11.43 | 0.319 | 37.6 | 98.5 | 177.7 | 1.048 | 5.09 | 8% |
+| Qwen3-8B | mlx_lm.server | 4-bit | 4.61 | 4.97 | 7.91 | 0.210 | 57.4 | 151.8 | 265.6 | 0.666 | 2.99 | 27% |
 <!-- speed-table:end -->
+
+Why llama-server's peak memory is so much higher than its loaded memory: by default it keeps
+finished prompts' key-value state in ordinary memory, up to 8 GiB, so that a later request with the
+same opening can skip work. Our requests never repeat (each starts with a random id), so in this
+benchmark that cache only fills up. We ran the Q4_K_M build once more, all four rounds, with that
+cache switched off (`LLAMA_ARG_CACHE_RAM=0`):
+
+<!-- variations-table:start -->
+| Configuration | Run | Memory loaded (GiB) | Memory peak (GiB) | Tokens/s, 1 user | Total tokens/s, 8 users | Time to first token, 8 users (s) |
+|---|---|---|---|---|---|---|
+| Qwen3-1.7B Q4_K_M on llama-server | main run, default settings | 3.20 | 11.20 | 148.8 | 632.0 | 0.163 |
+| Qwen3-1.7B Q4_K_M on llama-server | llama-server with LLAMA_ARG_CACHE_RAM=0 (host-memory prompt cache disabled) | 3.19 | 3.25 | 166.9 | 737.2 | 0.108 |
+<!-- variations-table:end -->
+
+With the cache off, peak memory stays close to the loaded figure. This variation is a single run,
+so we do not read its speed figures as proof that the cache slows the server down. MLX LM also
+keeps up to 10 recent prompt caches by default, so its peak includes them too; we did not run MLX
+with its cache switched off.
 
 ### 4-bit against 8-bit
 
@@ -74,27 +98,36 @@ on the same task. The 95% interval is the Wilson score interval for 200 items.
 | Qwen3-14B | mlx_lm.server | 4-bit | 184 of 200 | 92.0% | 87.4% to 95.0% | 41/50 | 48/50 | 50/50 | 45/50 |
 | Qwen3-8B | mlx_lm.server | 4-bit | 182 of 200 | 91.0% | 86.2% to 94.2% | 50/50 | 32/50 | 50/50 | 50/50 |
 
-- mlx_lm.server: 8-bit got 23 items right that 4-bit got wrong, and 4 the other way round (exact McNemar test p = 0.000).
+- mlx_lm.server: 8-bit got 23 items right that 4-bit got wrong, and 4 the other way round (exact McNemar test p < 0.001).
 - llama-server: Q8_0 got 11 items right that Q4_K_M got wrong, and 13 the other way round (exact McNemar test p = 0.839).
 <!-- quality-table:end -->
+
+The two 4-bit formats are not the same thing. MLX's 4-bit here stores every weight matrix at 4 bits
+with a scale and an offset for each group of 64 weights. llama.cpp's Q4_K_M is a mixed format: in the file built
+here, the attention value and feed-forward output matrices of 14 of the 28 layers, and the output
+layer, are stored at 6 bits (Q6_K), and the rest at 4 bits. On this task the uniform 4-bit build lost exact answers
+against its 8-bit build, while Q4_K_M did not differ measurably from Q8_0, which suggests the
+format matters as much as the bit count. Most of the 1.7B model's misses are in plain three-number
+addition and subtraction; the 8B model's misses are in two-digit multiplication, which it answers
+with a bare number instead of working it out.
 
 ### Cost per million output tokens
 
 <!-- cost-table:start -->
 | Configuration | Load | Total tokens/s | Power, W | USD per million tokens at 2 busy hours/day | USD per million tokens at 8 busy hours/day | USD per million tokens at 24 busy hours/day |
 |---|---|---|---|---|---|---|
-| qwen3-1.7b-llamacpp-q4km | 1 user | 132.6 | 96 (measured) | 4.84 | 1.26 | 0.46 |
-| qwen3-1.7b-llamacpp-q4km | 8 users | 655.4 | 96 (measured) | 0.98 | 0.25 | 0.09 |
-| qwen3-1.7b-llamacpp-q8 | 1 user | 106.4 | 79 (measured) | 6.02 | 1.55 | 0.56 |
-| qwen3-1.7b-llamacpp-q8 | 8 users | 466.7 | 79 (measured) | 1.37 | 0.35 | 0.13 |
-| qwen3-1.7b-mlx-4bit | 1 user | 186.2 | 85 (measured) | 3.44 | 0.89 | 0.32 |
-| qwen3-1.7b-mlx-4bit | 8 users | 784.3 | 85 (measured) | 0.82 | 0.21 | 0.08 |
-| qwen3-1.7b-mlx-8bit | 1 user | 108.8 | 91 (measured) | 5.90 | 1.53 | 0.56 |
-| qwen3-1.7b-mlx-8bit | 8 users | 707.4 | 91 (measured) | 0.91 | 0.23 | 0.09 |
-| qwen3-14b-mlx-4bit | 1 user | 32.0 | 91 (measured) | 20.08 | 5.20 | 1.89 |
-| qwen3-14b-mlx-4bit | 8 users | 167.9 | 91 (measured) | 3.82 | 0.99 | 0.36 |
-| qwen3-8b-mlx-4bit | 1 user | 53.0 | 86 (measured) | 12.11 | 3.13 | 1.13 |
-| qwen3-8b-mlx-4bit | 8 users | 271.2 | 86 (measured) | 2.36 | 0.61 | 0.22 |
+| qwen3-1.7b-llamacpp-q4km | 1 user | 145.7 | 90 (measured) | 4.40 | 1.14 | 0.41 |
+| qwen3-1.7b-llamacpp-q4km | 8 users | 632.0 | 90 (measured) | 1.02 | 0.26 | 0.10 |
+| qwen3-1.7b-llamacpp-q8 | 1 user | 115.2 | 79 (measured) | 5.56 | 1.43 | 0.52 |
+| qwen3-1.7b-llamacpp-q8 | 8 users | 615.9 | 79 (measured) | 1.04 | 0.27 | 0.10 |
+| qwen3-1.7b-mlx-4bit | 1 user | 197.6 | 69 (measured) | 3.24 | 0.83 | 0.30 |
+| qwen3-1.7b-mlx-4bit | 8 users | 829.7 | 69 (measured) | 0.77 | 0.20 | 0.07 |
+| qwen3-1.7b-mlx-8bit | 1 user | 135.1 | 82 (measured) | 4.74 | 1.22 | 0.44 |
+| qwen3-1.7b-mlx-8bit | 8 users | 694.0 | 82 (measured) | 0.92 | 0.24 | 0.09 |
+| qwen3-14b-mlx-4bit | 1 user | 35.5 | 82 (measured) | 18.04 | 4.65 | 1.68 |
+| qwen3-14b-mlx-4bit | 8 users | 177.7 | 82 (measured) | 3.61 | 0.93 | 0.34 |
+| qwen3-8b-mlx-4bit | 1 user | 54.6 | 84 (measured) | 11.74 | 3.03 | 1.10 |
+| qwen3-8b-mlx-4bit | 8 users | 265.6 | 84 (measured) | 2.41 | 0.62 | 0.23 |
 
 Assumptions: machine price 5,000 USD written off over 3 years, electricity 0.30 USD per kWh, power is the measured mean draw of the whole machine during that configuration's timed runs (or 90 W when not measured), and every busy hour is spent generating.
 <!-- cost-table:end -->
@@ -121,8 +154,8 @@ uv sync
 uv run python scripts/make_data.py                          # prompts and 200 items, under 1 s
 uv run --group convert python scripts/convert_models.py    # builds the four Qwen3-1.7B quantisations, about 1 min after download
 uv run python scripts/check_idle.py                         # waits until the GPU is quiet, up to 60 min
-uv run python scripts/bench.py                              # speed and memory, about 25 min
-uv run python scripts/quality.py                            # 200 items x 6 builds, about 10 min
+uv run python scripts/bench.py                              # speed and memory, 4 rounds, about 26 min
+uv run python scripts/quality.py                            # 200 items x 6 builds, about 4 min
 uv run python scripts/cost.py                               # cost table, under 1 s
 uv run python scripts/make_tables.py                        # writes the tables into this README
 uv run pytest && uv run ruff check                          # tests and lint, a few seconds
@@ -189,7 +222,7 @@ token, and records how many retries happened.
 
 ## What this does not show
 
-- One laptop, one run of each configuration in two rounds, on a machine that other jobs were
+- One laptop, one run of each configuration in four rounds, on a machine that other jobs were
   sharing on the same day (see the run conditions above). Speeds on another machine, or on this
   one at another moment, will differ.
 - A small, synthetic workload: 8 to 16 short chat requests per level, about 45 input tokens each,

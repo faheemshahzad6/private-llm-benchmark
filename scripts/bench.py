@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import time
 
 import httpx
@@ -90,14 +91,18 @@ def bench_config(cfg, prompts: dict, rounds: int, max_tokens: int, long_tokens: 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*", help="config names to run (default: all)")
-    ap.add_argument("--rounds", type=int, default=2)
+    ap.add_argument("--rounds", type=int, default=4)
     ap.add_argument("--max-tokens", type=int, default=256)
     ap.add_argument("--long-max-tokens", type=int, default=32)
     ap.add_argument("--smoke", action="store_true", help="tiny run that proves the pipeline")
+    ap.add_argument("--out-dir", default=None, help="write results here instead of results/")
+    ap.add_argument("--note", default=None, help="free-text description stored with a variation run")
     args = ap.parse_args()
     prompts = read_json(DATA / "prompts.json")
     cfgs = [by_name(n) for n in args.only] if args.only else CONFIGS
     out_dir = RESULTS / "smoke" if args.smoke else RESULTS
+    if args.out_dir:
+        out_dir = RESULTS / args.out_dir
     rounds = 1 if args.smoke else args.rounds
     max_tokens = 32 if args.smoke else args.max_tokens
     for cfg in cfgs:
@@ -105,6 +110,8 @@ def main() -> None:
         res = bench_config(cfg, prompts, rounds, max_tokens, args.long_max_tokens, args.smoke)
         res["machine"] = machine_info()
         res["versions"] = package_versions()
+        res["note"] = args.note
+        res["llama_env"] = {k: v for k, v in os.environ.items() if k.startswith("LLAMA_ARG_")}
         write_json(out_dir / f"bench_{cfg.name}.json", res)
         print(f"  done in {res['stage_wall_s']:.0f} s", flush=True)
 
