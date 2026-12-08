@@ -1,0 +1,408 @@
+{
+  "config": {
+    "name": "qwen3-1.7b-llamacpp-q8",
+    "model": "Qwen/Qwen3-1.7B",
+    "quant": "Q8_0",
+    "server": "llama-server",
+    "repo": null,
+    "local": "qwen3-1.7b-q8_0.gguf"
+  },
+  "command": [
+    "llama-server",
+    "-m",
+    "./models/qwen3-1.7b-q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "57587",
+    "-ngl",
+    "999",
+    "-c",
+    "16384",
+    "-np",
+    "8",
+    "--kv-unified",
+    "--load-mode",
+    "none",
+    "--reasoning-budget",
+    "0",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\": false}"
+  ],
+  "started": "2026-12-08T22:16:40+00:00",
+  "gpu_busy_before_start_percent": 10.8,
+  "weights_gb": 2.165,
+  "warmup_s": 0.5824562500001775,
+  "loaded_footprint_gib": 4.025,
+  "memory": {
+    "peak_rss_gib": 7.876,
+    "peak_footprint_gib": 7.977,
+    "kernel_lifetime_peak_footprint_gib": 7.977
+  },
+  "power_during_timed_runs": {
+    "mean_watts": 79.1,
+    "samples": 59,
+    "window_s": 90.6
+  },
+  "max_tokens": 256,
+  "long_prompt_max_tokens": 32,
+  "rounds": [
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 18.058105375001105,
+          "output_tokens": 2021,
+          "aggregate_output_tps": 111.91650275769179,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.040439479000269785,
+            "p90": 0.045836870499624635,
+            "min": 0.03759145799995167,
+            "max": 0.05295333299909544
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 116.74570110111854,
+            "p90": 119.88418569342004,
+            "min": 99.81625651271152,
+            "max": 120.62105653395203
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 2.205537978999928,
+            "p90": 2.4230557000999395,
+            "min": 2.13256362500033,
+            "max": 2.592285541999445
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.3,
+            "min": 42,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 11.997375707998799,
+          "output_tokens": 4038,
+          "aggregate_output_tps": 336.57360561842,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.08624789599980431,
+            "p90": 0.10844141650068195,
+            "min": 0.05051916699994763,
+            "max": 0.10882383300122456
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 87.83832768242063,
+            "p90": 92.6289908670957,
+            "min": 82.69479640963355,
+            "max": 93.24562515753212
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.9114995414993246,
+            "p90": 3.169192542000019,
+            "min": 2.5344524169995566,
+            "max": 3.169665375000477
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 43,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 11.091119750000871,
+          "output_tokens": 3952,
+          "aggregate_output_tps": 356.3211009420117,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.15969987500011484,
+            "p90": 0.3873996034999436,
+            "min": 0.06332516699876578,
+            "max": 0.39142025000001013
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 46.119526675520675,
+            "p90": 55.62757980715128,
+            "min": 42.73696758170191,
+            "max": 55.628451247728805
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 5.1660378750002565,
+            "p90": 6.123498875499536,
+            "min": 4.085735374999786,
+            "max": 6.125943208000535
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
+            "min": 41,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 5.962100083999758,
+        "output_tokens": 128,
+        "aggregate_output_tps": 21.468945203303164,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.9406869165004537,
+          "p90": 1.4002399588005574,
+          "min": 0.8025468329997238,
+          "max": 1.5644065840006078
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 70.73348365471612,
+          "p90": 78.4638018851012,
+          "min": 68.44342349818604,
+          "max": 81.22632529402645
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 1.3546969375001936,
+          "p90": 1.8160487795006703,
+          "min": 1.2554756669997005,
+          "max": 1.9948550420012907
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.0,
+          "p90": 1808.9,
+          "min": 1789,
+          "max": 1811
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **Step"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 19.367940124999222,
+          "output_tokens": 1954,
+          "aggregate_output_tps": 100.88837467428294,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.039232437499777006,
+            "p90": 0.05137650890046643,
+            "min": 0.035870457999408245,
+            "max": 0.0567957919993205
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 101.62040743080988,
+            "p90": 116.41854566013959,
+            "min": 87.59207077786535,
+            "max": 120.77373102538897
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 2.3957337915007884,
+            "p90": 2.781643850198816,
+            "min": 1.881471499998952,
+            "max": 2.968018208999638
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.3,
+            "min": 42,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 12.298408083999675,
+          "output_tokens": 3979,
+          "aggregate_output_tps": 323.53780853773344,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.07897116650019598,
+            "p90": 0.08425952099969436,
+            "min": 0.045697999999902095,
+            "max": 0.09069354199891677
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 82.47652135634507,
+            "p90": 90.24607070769093,
+            "min": 80.9083450444806,
+            "max": 91.0521494256759
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 3.138644291499986,
+            "p90": 3.192933603999336,
+            "min": 2.5294786670001486,
+            "max": 3.1961663750007574
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
+            "min": 40,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 7.001035499999489,
+          "output_tokens": 4040,
+          "aggregate_output_tps": 577.0574938522016,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.16483206299926678,
+            "p90": 0.1846226254992871,
+            "min": 0.05469029199957731,
+            "max": 0.18494654099959007
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 75.00979278247956,
+            "p90": 79.72146276943371,
+            "min": 73.11808520761521,
+            "max": 79.74072798249777
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 3.3822350210002696,
+            "p90": 3.6383679999999003,
+            "min": 3.100350292001167,
+            "max": 3.6403630829991016
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.5,
+            "min": 40,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they are reactive and undergo oxidation, a process where they lose electrons and form new compounds. For example, iron, which is found in many common metals, reacts with oxyge"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 4.735894666999229,
+        "output_tokens": 128,
+        "aggregate_output_tps": 27.027628146363256,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.8743611455001883,
+          "p90": 0.9031866044004346,
+          "min": 0.8509185830007482,
+          "max": 0.9140412920005474
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 102.42133743487008,
+          "p90": 103.20406721234968,
+          "min": 98.00970459827982,
+          "max": 103.33732318788772
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 1.1845447500008959,
+          "p90": 1.2068748749996303,
+          "min": 1.150906999999279,
+          "max": 1.2153247499991267
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1799.5,
+          "p90": 1808.5,
+          "min": 1792,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed step-by-step explanation of how vaccines train the immune system, based on the biological mechanisms involved in immune response:\n\n---\n\n### **Step"
+      }
+    }
+  ],
+  "stage_wall_s": 97.67152299999907,
+  "machine": {
+    "chip": "Apple M3 Max",
+    "memory_gib": 128,
+    "macos": "27.2.1",
+    "python": "3.12.16"
+  },
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "httpx": "0.29.0",
+    "llama.cpp": "version: 1.1.1 (build 12977, commit 1579b0254)"
+  }
+}

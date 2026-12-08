@@ -1,0 +1,401 @@
+{
+  "config": {
+    "name": "qwen3-14b-mlx-4bit",
+    "model": "Qwen/Qwen3-14B",
+    "quant": "4-bit",
+    "server": "mlx_lm.server",
+    "repo": "mlx-community/Qwen3-14B-4bit",
+    "local": null
+  },
+  "command": [
+    "python",
+    "-m",
+    "mlx_lm.server",
+    "--model",
+    "~/.cache/huggingface/hub/models--mlx-community--Qwen3-14B-4bit/snapshots/a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "58729",
+    "--chat-template-args",
+    "{\"enable_thinking\": false}",
+    "--log-level",
+    "WARNING"
+  ],
+  "started": "2026-12-08T22:25:47+00:00",
+  "gpu_busy_before_start_percent": 32.5,
+  "weights_gb": 8.308,
+  "warmup_s": 3.5236462080010824,
+  "loaded_footprint_gib": 8.426,
+  "memory": {
+    "peak_rss_gib": 8.243,
+    "peak_footprint_gib": 11.317,
+    "kernel_lifetime_peak_footprint_gib": 11.317
+  },
+  "power_during_timed_runs": {
+    "mean_watts": 90.7,
+    "samples": 297,
+    "window_s": 323.6
+  },
+  "max_tokens": 256,
+  "long_prompt_max_tokens": 32,
+  "rounds": [
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 63.7716204999997,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 32.11459868735827,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.3211259790004988,
+            "p90": 0.33347987879969876,
+            "min": 0.2416422500009503,
+            "max": 0.33349379199898976
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 34.43129542887146,
+            "p90": 35.75670067180977,
+            "min": 27.222088606662965,
+            "max": 36.5773183188458
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 7.688484499500191,
+            "p90": 8.72769421250032,
+            "min": 7.2892666249990725,
+            "max": 9.68689274999997
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 46.0,
+            "p90": 47.0,
+            "min": 41,
+            "max": 47
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 48.81499391699981,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 83.90864509712802,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.6976043544991626,
+            "p90": 1.0307637289997729,
+            "min": 0.49832545800018124,
+            "max": 1.2737335840010928
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 24.3329467236671,
+            "p90": 25.093672127380486,
+            "min": 17.73223922403839,
+            "max": 25.093899875075014
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 11.4262569170005,
+            "p90": 15.139787479000006,
+            "min": 10.785602666999694,
+            "max": 15.142180499999085
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.0,
+            "min": 42,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 24.186043583000355,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 169.35386666048,
+          "ttft_s": {
+            "n": 16,
+            "median": 1.1482352704997538,
+            "p90": 1.1509200210002746,
+            "min": 1.1461973749992467,
+            "max": 1.151623165998899
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 23.302706337670173,
+            "p90": 23.462442232878434,
+            "min": 23.146894690009546,
+            "max": 23.46301827948034
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 12.091138042000239,
+            "p90": 12.167233563000082,
+            "min": 12.015638750001017,
+            "max": 12.167623999999705
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 49.0,
+            "min": 42,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 25.44694950000121,
+        "output_tokens": 128,
+        "aggregate_output_tps": 5.030072465070672,
+        "ttft_s": {
+          "n": 4,
+          "median": 5.339825500000188,
+          "p90": 5.538876812399576,
+          "min": 5.280162541001118,
+          "max": 5.620097999999416
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 32.74777171823395,
+          "p90": 32.93374373313737,
+          "min": 30.016266889816144,
+          "max": 32.96053080425579
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 6.331318104000275,
+          "p90": 6.503139225000632,
+          "min": 6.220681374999913,
+          "max": 6.563171625000905
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1801.0,
+          "p90": 1806.0,
+          "min": 1792,
+          "max": 1806
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 64.38028154099993,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 31.810982353280824,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.34011500050019094,
+            "p90": 0.35818575789980966,
+            "min": 0.25057687499975145,
+            "max": 0.37987566599986167
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 33.502507871672265,
+            "p90": 34.559222906759146,
+            "min": 30.290395504144236,
+            "max": 34.84135583383301
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 7.960615500000131,
+            "p90": 8.583470437500363,
+            "min": 7.655121665999104,
+            "max": 8.798385750000307
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 45.5,
+            "p90": 49.0,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 45.021677415999875,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 90.97839607691643,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.6343326045007416,
+            "p90": 0.7568013334994248,
+            "min": 0.6114559170000575,
+            "max": 0.9356752500007133
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 24.182523630581727,
+            "p90": 24.895858131777125,
+            "min": 23.473432005666034,
+            "max": 24.89824803926117
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 11.295920041500722,
+            "p90": 11.54411689599965,
+            "min": 10.875970749999397,
+            "max": 11.630737082999985
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 49.0,
+            "min": 41,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rusting is a form of corrosion that occurs when certain metals, particularly iron and steel, react with oxygen and water. This process, known as oxidation, results in the formation of iron oxide, comm"
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 24.608263875001285,
+          "output_tokens": 4096,
+          "aggregate_output_tps": 166.4481501338658,
+          "ttft_s": {
+            "n": 16,
+            "median": 1.1519418540001425,
+            "p90": 1.158126395999716,
+            "min": 1.1454712089998793,
+            "max": 1.1583102090007742
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 22.879209432726352,
+            "p90": 23.395177280336732,
+            "min": 22.363634042216884,
+            "max": 23.39591946879951
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 12.303028291498777,
+            "p90": 12.560041687501325,
+            "min": 12.045141999999032,
+            "max": 12.560199833000297
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 45.0,
+            "p90": 48.5,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Some metals rust because they undergo a chemical reaction called oxidation, which occurs when they are exposed to both oxygen and water. This process is particularly common in metals like iron and ste"
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 27.28358975000083,
+        "output_tokens": 128,
+        "aggregate_output_tps": 4.691464765922018,
+        "ttft_s": {
+          "n": 4,
+          "median": 5.840974603999712,
+          "p90": 5.932536087300468,
+          "min": 5.793063707998954,
+          "max": 5.958823500001017
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 31.82884914765411,
+          "p90": 33.504256304579215,
+          "min": 31.329975130579193,
+          "max": 34.00930017222386
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 6.8063279375001,
+          "p90": 6.9128592250006475,
+          "min": 6.722265792001053,
+          "max": 6.948291250000693
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1800.0,
+          "p90": 1806.8,
+          "min": 1791,
+          "max": 1808
+        },
+        "errors": [],
+        "sample_output": "Certainly! Here's a detailed, step-by-step explanation of how vaccines train the immune system to recognize and fight pathogens:\n\n---\n\n### **Step 1: Introduction"
+      }
+    }
+  ],
+  "stage_wall_s": 335.9995739160004,
+  "machine": {
+    "chip": "Apple M3 Max",
+    "memory_gib": 128,
+    "macos": "27.2.1",
+    "python": "3.12.16"
+  },
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "httpx": "0.29.0",
+    "llama.cpp": "version: 1.1.1 (build 12977, commit 1579b0254)"
+  }
+}

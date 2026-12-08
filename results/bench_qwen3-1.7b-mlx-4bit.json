@@ -1,0 +1,401 @@
+{
+  "config": {
+    "name": "qwen3-1.7b-mlx-4bit",
+    "model": "Qwen/Qwen3-1.7B",
+    "quant": "4-bit",
+    "server": "mlx_lm.server",
+    "repo": null,
+    "local": "qwen3-1.7b-mlx-4bit"
+  },
+  "command": [
+    "python",
+    "-m",
+    "mlx_lm.server",
+    "--model",
+    "./models/qwen3-1.7b-mlx-4bit",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "56376",
+    "--chat-template-args",
+    "{\"enable_thinking\": false}",
+    "--log-level",
+    "WARNING"
+  ],
+  "started": "2026-12-08T22:12:15+00:00",
+  "gpu_busy_before_start_percent": 0.4,
+  "weights_gb": 0.968,
+  "warmup_s": 0.4392844169997261,
+  "loaded_footprint_gib": 1.584,
+  "memory": {
+    "peak_rss_gib": 1.403,
+    "peak_footprint_gib": 4.963,
+    "kernel_lifetime_peak_footprint_gib": 4.963
+  },
+  "power_during_timed_runs": {
+    "mean_watts": 85.1,
+    "samples": 60,
+    "window_s": 54.5
+  },
+  "max_tokens": 256,
+  "long_prompt_max_tokens": 32,
+  "rounds": [
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 10.786303458000475,
+          "output_tokens": 2048,
+          "aggregate_output_tps": 189.87042298359836,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.04596558350021951,
+            "p90": 0.047754862400142886,
+            "min": 0.04238012499990873,
+            "max": 0.050209208000524086
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 196.30706994003467,
+            "p90": 205.1119565922306,
+            "min": 183.7466150548931,
+            "max": 207.8731904019704
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.3454980209999121,
+            "p90": 1.4104095876007705,
+            "min": 1.2725439160003589,
+            "max": 1.434483667000677
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 45.5,
+            "p90": 47.0,
+            "min": 40,
+            "max": 47
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 8.27790666600049,
+          "output_tokens": 3976,
+          "aggregate_output_tps": 480.3146689646144,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.0999345420004829,
+            "p90": 0.5947952085007273,
+            "min": 0.08930112499911047,
+            "max": 0.5953347080012463
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 133.90027321753223,
+            "p90": 144.5042896369943,
+            "min": 131.42653869816488,
+            "max": 150.55616847908863
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 1.9395427290000953,
+            "p90": 2.408290771000793,
+            "min": 1.5292545840002276,
+            "max": 2.5132704580009886
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.5,
+            "p90": 48.5,
+            "min": 41,
+            "max": 50
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 4.7830418330013345,
+          "output_tokens": 3817,
+          "aggregate_output_tps": 798.0277265534288,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.26080308350083214,
+            "p90": 0.3866937289994894,
+            "min": 0.15003408399934415,
+            "max": 0.5780059579992667
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 120.47002486646038,
+            "p90": 121.79307958547088,
+            "min": 117.71783437009206,
+            "max": 122.355939643721
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.316646103500716,
+            "p90": 2.493574729500324,
+            "min": 1.1970212090000132,
+            "max": 2.672310040999946
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
+            "min": 42,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.044447250000303,
+        "output_tokens": 128,
+        "aggregate_output_tps": 42.043756875730814,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.5643182295007136,
+          "p90": 0.5735588875004396,
+          "min": 0.5566220839991729,
+          "max": 0.5758847500001139
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 156.73500190773655,
+          "p90": 163.90714931652067,
+          "min": 154.37468603782577,
+          "max": 166.23443479231523
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.7621287289994143,
+          "p90": 0.7741286122995007,
+          "min": 0.7431057089997921,
+          "max": 0.7766948749995208
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1799.5,
+          "p90": 1806.4,
+          "min": 1790,
+          "max": 1807
+        },
+        "errors": [],
+        "sample_output": "Certainly! Vaccines are a powerful tool in preventing and controlling infectious diseases. They work by training the immune system to recognize and fight off specific pathogens (like viruses"
+      }
+    },
+    {
+      "levels": [
+        {
+          "concurrency": 1,
+          "requests": 8,
+          "failed": 0,
+          "wall_s": 11.087612708000961,
+          "output_tokens": 2024,
+          "aggregate_output_tps": 182.54605867856984,
+          "ttft_s": {
+            "n": 8,
+            "median": 0.051377041500018095,
+            "p90": 0.05859598759980145,
+            "min": 0.04934841700014658,
+            "max": 0.0633442920006928
+          },
+          "decode_tps_per_request": {
+            "n": 8,
+            "median": 187.60890670626026,
+            "p90": 198.4302842346777,
+            "min": 175.4622470156052,
+            "max": 199.47759477619516
+          },
+          "latency_s": {
+            "n": 8,
+            "median": 1.409384187500109,
+            "p90": 1.4560693410994645,
+            "min": 1.2073732080007176,
+            "max": 1.5096255829994334
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 8,
+            "median": 45.5,
+            "p90": 47.3,
+            "min": 40,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        },
+        {
+          "concurrency": 4,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 8.32599958299943,
+          "output_tokens": 3847,
+          "aggregate_output_tps": 462.04662415009676,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.09737772950029466,
+            "p90": 0.572685791999902,
+            "min": 0.09174658399933833,
+            "max": 0.5734459169998445
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 133.6656674345453,
+            "p90": 137.6240718015713,
+            "min": 130.12428423492773,
+            "max": 147.53227322715648
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 1.9852482295009395,
+            "p90": 2.220575375000408,
+            "min": 1.228595167000094,
+            "max": 2.301362166999752
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.0,
+            "min": 40,
+            "max": 48
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        },
+        {
+          "concurrency": 8,
+          "requests": 16,
+          "failed": 0,
+          "wall_s": 4.890342124999734,
+          "output_tokens": 3768,
+          "aggregate_output_tps": 770.4982399365781,
+          "ttft_s": {
+            "n": 16,
+            "median": 0.21628010400036146,
+            "p90": 0.2943335415011461,
+            "min": 0.15221166599985736,
+            "max": 0.5506675420001557
+          },
+          "decode_tps_per_request": {
+            "n": 16,
+            "median": 113.54154325742297,
+            "p90": 116.83274893114964,
+            "min": 111.0386819578126,
+            "max": 116.90496238565683
+          },
+          "latency_s": {
+            "n": 16,
+            "median": 2.412591042000713,
+            "p90": 2.5259833959999014,
+            "min": 1.3244158749985218,
+            "max": 2.7334222919998865
+          },
+          "token_sources": [
+            "usage"
+          ],
+          "connect_retries": 0,
+          "prompt_tokens": {
+            "n": 16,
+            "median": 46.0,
+            "p90": 48.5,
+            "min": 41,
+            "max": 49
+          },
+          "errors": [],
+          "sample_output": "Rust is a form of iron oxidation, a process in which iron reacts with oxygen and water to form iron oxide. This reaction is more common in iron than in other metals because iron has a higher affinity "
+        }
+      ],
+      "long_prompt": {
+        "concurrency": 1,
+        "requests": 4,
+        "failed": 0,
+        "wall_s": 3.296508041999914,
+        "output_tokens": 128,
+        "aggregate_output_tps": 38.82896639995618,
+        "ttft_s": {
+          "n": 4,
+          "median": 0.6346625630003473,
+          "p90": 0.6381745001001036,
+          "min": 0.622770624999248,
+          "max": 0.6386000000002241
+        },
+        "decode_tps_per_request": {
+          "n": 4,
+          "median": 162.8992589321894,
+          "p90": 165.410811100539,
+          "min": 156.98047270808556,
+          "max": 165.48782570631857
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.8257123960001991,
+          "p90": 0.833760520499709,
+          "min": 0.8100955829995655,
+          "max": 0.8346584579994669
+        },
+        "token_sources": [
+          "usage"
+        ],
+        "connect_retries": 0,
+        "prompt_tokens": {
+          "n": 4,
+          "median": 1799.0,
+          "p90": 1807.3,
+          "min": 1791,
+          "max": 1810
+        },
+        "errors": [],
+        "sample_output": "Certainly! Vaccines are a powerful tool in preventing and controlling infectious diseases. They work by training the immune system to recognize and fight off specific pathogens (like viruses"
+      }
+    }
+  ],
+  "stage_wall_s": 63.947102792000805,
+  "machine": {
+    "chip": "Apple M3 Max",
+    "memory_gib": 128,
+    "macos": "27.2.1",
+    "python": "3.12.16"
+  },
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "httpx": "0.29.0",
+    "llama.cpp": "version: 1.1.1 (build 12977, commit 1579b0254)"
+  }
+}

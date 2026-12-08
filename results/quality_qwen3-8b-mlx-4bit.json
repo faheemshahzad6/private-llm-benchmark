@@ -1,0 +1,1641 @@
+{
+  "config": {
+    "name": "qwen3-8b-mlx-4bit",
+    "model": "Qwen/Qwen3-8B",
+    "quant": "4-bit",
+    "server": "mlx_lm.server",
+    "repo": "mlx-community/Qwen3-8B-4bit",
+    "local": null
+  },
+  "started": "2026-12-08T22:28:22+00:00",
+  "max_tokens": 384,
+  "concurrency": 8,
+  "n": 200,
+  "correct": 182,
+  "accuracy": 0.91,
+  "ci95": [
+    0.8622332538615105,
+    0.9423130212854665
+  ],
+  "by_band": {
+    "add-sub": {
+      "correct": 50,
+      "n": 50
+    },
+    "multiply": {
+      "correct": 32,
+      "n": 50
+    },
+    "mixed": {
+      "correct": 50,
+      "n": 50
+    },
+    "nested": {
+      "correct": 50,
+      "n": 50
+    }
+  },
+  "stage_wall_s": 62.77869558299972,
+  "rows": [
+    {
+      "id": "q000",
+      "band": "add-sub",
+      "answer": 181,
+      "reply": "431 + 254 = 685  \n685 - 504 = 181  \n\n181",
+      "parsed": 181,
+      "correct": true
+    },
+    {
+      "id": "q001",
+      "band": "multiply",
+      "answer": 1710,
+      "reply": "1710",
+      "parsed": 1710,
+      "correct": true
+    },
+    {
+      "id": "q002",
+      "band": "mixed",
+      "answer": 806,
+      "reply": "20 * 9 + 648 - 22  \n= 180 + 648 - 22  \n= 828 - 22  \n= 806\n\n806",
+      "parsed": 806,
+      "correct": true
+    },
+    {
+      "id": "q003",
+      "band": "nested",
+      "answer": 50,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 56 + 84 = 140 $\n\nNow multiply by 3:\n\n$ 140 \\times 3 = 420 $\n\nNext, compute $ 74 \\times 5 $:\n\n$ 74 \\times 5 = 370 $\n\nNow subtract:\n\n$ 420 - 370 = 50 $\n\n**Answer: 50**",
+      "parsed": 50,
+      "correct": true
+    },
+    {
+      "id": "q004",
+      "band": "add-sub",
+      "answer": -218,
+      "reply": "138 + 188 = 326  \n326 - 544 = -218  \n\n-218",
+      "parsed": -218,
+      "correct": true
+    },
+    {
+      "id": "q005",
+      "band": "multiply",
+      "answer": 1300,
+      "reply": "1300",
+      "parsed": 1300,
+      "correct": true
+    },
+    {
+      "id": "q006",
+      "band": "mixed",
+      "answer": 723,
+      "reply": "We are given the expression:\n\n$$\n41 \\times 3 + 664 - 64\n$$\n\nStep 1: Compute $ 41 \\times 3 = 123 $\n\nNow the expression becomes:\n\n$$\n123 + 664 - 64\n$$\n\nStep 2: Add 123 and 664:\n\n$$\n123 + 664 = 787\n$$\n\nStep 3: Subtract 64 from 787:\n\n$$\n787 - 64 = 723\n$$\n\n**Final answer:** 723",
+      "parsed": 723,
+      "correct": true
+    },
+    {
+      "id": "q007",
+      "band": "nested",
+      "answer": 320,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 17 + 82 = 99 $\n\nNow multiply by 4:\n\n$ 99 \\times 4 = 396 $\n\nNext, compute $ 38 \\times 2 $:\n\n$ 38 \\times 2 = 76 $\n\nNow subtract:\n\n$ 396 - 76 = 320 $\n\n**Answer:** 320",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q008",
+      "band": "add-sub",
+      "answer": 883,
+      "reply": "690 + 699 = 1389  \n1389 - 506 = 883  \n\n883",
+      "parsed": 883,
+      "correct": true
+    },
+    {
+      "id": "q009",
+      "band": "multiply",
+      "answer": 720,
+      "reply": "720",
+      "parsed": 720,
+      "correct": true
+    },
+    {
+      "id": "q010",
+      "band": "mixed",
+      "answer": 1064,
+      "reply": "16 * 7 = 112  \n112 + 979 = 1091  \n1091 - 27 = 1064  \n\n**1064**",
+      "parsed": 1064,
+      "correct": true
+    },
+    {
+      "id": "q011",
+      "band": "nested",
+      "answer": 313,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 47 + 63 = 110 $\n\nNow multiply by 5:\n\n$ 110 \\times 5 = 550 $\n\nNext, compute $ 79 \\times 3 $:\n\n$ 79 \\times 3 = 237 $\n\nNow subtract:\n\n$ 550 - 237 = 313 $\n\n**Answer:** 313",
+      "parsed": 313,
+      "correct": true
+    },
+    {
+      "id": "q012",
+      "band": "add-sub",
+      "answer": 426,
+      "reply": "684 + 415 = 1099  \n1099 - 673 = 426  \n\n426",
+      "parsed": 426,
+      "correct": true
+    },
+    {
+      "id": "q013",
+      "band": "multiply",
+      "answer": 3465,
+      "reply": "1665",
+      "parsed": 1665,
+      "correct": false
+    },
+    {
+      "id": "q014",
+      "band": "mixed",
+      "answer": 761,
+      "reply": "24 * 7 = 168  \n168 + 684 = 852  \n852 - 91 = 761  \n\n**761**",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q015",
+      "band": "nested",
+      "answer": 124,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 34 + 57 = 91 $\n\nNow multiply by 4:\n\n$ 91 \\times 4 = 364 $\n\nNext, compute $ 80 \\times 3 = 240 $\n\nNow subtract:\n\n$ 364 - 240 = 124 $\n\n**Answer:** 124",
+      "parsed": 124,
+      "correct": true
+    },
+    {
+      "id": "q016",
+      "band": "add-sub",
+      "answer": 105,
+      "reply": "677 + 161 = 838  \n838 - 733 = 105  \n\n105",
+      "parsed": 105,
+      "correct": true
+    },
+    {
+      "id": "q017",
+      "band": "multiply",
+      "answer": 2850,
+      "reply": "1350",
+      "parsed": 1350,
+      "correct": false
+    },
+    {
+      "id": "q018",
+      "band": "mixed",
+      "answer": 1173,
+      "reply": "First, compute the multiplication:  \n98 * 7 = 686  \n\nNext, add 537:  \n686 + 537 = 1223  \n\nThen subtract 50:  \n1223 - 50 = 1173  \n\n**Answer:** 1173",
+      "parsed": 1173,
+      "correct": true
+    },
+    {
+      "id": "q019",
+      "band": "nested",
+      "answer": 1194,
+      "reply": "First, compute the addition inside the parentheses:\n\n$$\n69 + 84 = 153\n$$\n\nNow multiply by 10:\n\n$$\n153 \\times 10 = 1530\n$$\n\nNext, compute the second multiplication:\n\n$$\n56 \\times 6 = 336\n$$\n\nNow subtract:\n\n$$\n1530 - 336 = 1194\n$$\n\n**Final answer:** 1194",
+      "parsed": 1194,
+      "correct": true
+    },
+    {
+      "id": "q020",
+      "band": "add-sub",
+      "answer": 983,
+      "reply": "354 + 913 = 1267  \n1267 - 284 = 983  \n\n983",
+      "parsed": 983,
+      "correct": true
+    },
+    {
+      "id": "q021",
+      "band": "multiply",
+      "answer": 946,
+      "reply": "946",
+      "parsed": 946,
+      "correct": true
+    },
+    {
+      "id": "q022",
+      "band": "mixed",
+      "answer": 984,
+      "reply": "We are given the expression:\n\n$$\n84 \\times 5 + 637 - 73\n$$\n\n### Step 1: Multiply\n$$\n84 \\times 5 = 420\n$$\n\n### Step 2: Add\n$$\n420 + 637 = 1057\n$$\n\n### Step 3: Subtract\n$$\n1057 - 73 = 984\n$$\n\n### Final Answer:\n**984**",
+      "parsed": 984,
+      "correct": true
+    },
+    {
+      "id": "q023",
+      "band": "nested",
+      "answer": 579,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 53 + 67 = 120 $\n\nNow multiply by 7:\n\n$ 120 \\times 7 = 840 $\n\nNext, compute:\n\n$ 87 \\times 3 = 261 $\n\nNow subtract:\n\n$ 840 - 261 = 579 $\n\n**Answer:** 579",
+      "parsed": 579,
+      "correct": true
+    },
+    {
+      "id": "q024",
+      "band": "add-sub",
+      "answer": 316,
+      "reply": "220 + 624 = 844  \n844 - 528 = 316  \n\n316",
+      "parsed": 316,
+      "correct": true
+    },
+    {
+      "id": "q025",
+      "band": "multiply",
+      "answer": 1815,
+      "reply": "1815",
+      "parsed": 1815,
+      "correct": true
+    },
+    {
+      "id": "q026",
+      "band": "mixed",
+      "answer": 696,
+      "reply": "30 * 6 + 531 - 15  \n= 180 + 531 - 15  \n= 711 - 15  \n= 696  \n\n696",
+      "parsed": 696,
+      "correct": true
+    },
+    {
+      "id": "q027",
+      "band": "nested",
+      "answer": 673,
+      "reply": "First, compute the values step by step:\n\n1. $ 95 + 19 = 114 $  \n2. $ 114 \\times 11 = 1254 $  \n3. $ 83 \\times 7 = 581 $  \n4. $ 1254 - 581 = 673 $\n\n**Answer:** 673",
+      "parsed": 673,
+      "correct": true
+    },
+    {
+      "id": "q028",
+      "band": "add-sub",
+      "answer": 801,
+      "reply": "448 + 811 = 1259  \n1259 - 458 = 801  \n\n801",
+      "parsed": 801,
+      "correct": true
+    },
+    {
+      "id": "q029",
+      "band": "multiply",
+      "answer": 6600,
+      "reply": "To compute $ 88 \\times 75 $, we can break it down as follows:\n\n$$\n88 \\times 75 = 88 \\times (70 + 5) = (88 \\times 70) + (88 \\times 5)\n$$\n\nNow calculate each part:\n\n- $ 88 \\times 70 = 6160 $\n- $ 88 \\times 5 = 440 $\n\nAdd them together:\n\n$$\n6160 + 440 = 6600\n$$\n\n**Answer:** 6600",
+      "parsed": 6600,
+      "correct": true
+    },
+    {
+      "id": "q030",
+      "band": "mixed",
+      "answer": 1314,
+      "reply": "First, calculate $ 85 \\times 9 $:  \n$ 85 \\times 9 = 765 $\n\nNext, add 567:  \n$ 765 + 567 = 1332 $\n\nThen subtract 18:  \n$ 1332 - 18 = 1314 $\n\n**Answer:** 1314",
+      "parsed": 1314,
+      "correct": true
+    },
+    {
+      "id": "q031",
+      "band": "nested",
+      "answer": 353,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 21 + 44 = 65 $\n\nNow multiply by 10:\n\n$ 65 \\times 10 = 650 $\n\nNext, compute $ 99 \\times 3 $:\n\n$ 99 \\times 3 = 297 $\n\nNow subtract:\n\n$ 650 - 297 = 353 $\n\n**Answer:** 353",
+      "parsed": 353,
+      "correct": true
+    },
+    {
+      "id": "q032",
+      "band": "add-sub",
+      "answer": 192,
+      "reply": "162 + 848 = 1010  \n1010 - 818 = 192  \n\n192",
+      "parsed": 192,
+      "correct": true
+    },
+    {
+      "id": "q033",
+      "band": "multiply",
+      "answer": 4794,
+      "reply": "2894",
+      "parsed": 2894,
+      "correct": false
+    },
+    {
+      "id": "q034",
+      "band": "mixed",
+      "answer": 1546,
+      "reply": "First, compute the multiplication:  \n84 * 8 = 672  \n\nNext, add 941:  \n672 + 941 = 1613  \n\nThen, subtract 67:  \n1613 - 67 = 1546  \n\n**Answer:** 1546",
+      "parsed": 1546,
+      "correct": true
+    },
+    {
+      "id": "q035",
+      "band": "nested",
+      "answer": 732,
+      "reply": "First, compute the addition inside the parentheses:\n\n$ 46 + 59 = 105 $\n\nNow multiply by 8:\n\n$ 105 \\times 8 = 840 $\n\nNext, compute the second multiplication:\n\n$ 12 \\times 9 = 108 $\n\nNow subtract:\n\n$ 840 - 108 = 732 $\n\n**Answer:** 732",
+      "parsed": 732,
+      "correct": true
+    },
+    {
+      "id": "q036",
+      "band": "add-sub",
+      "answer": 10,
+      "reply": "463 + 272 = 735  \n735 - 725 = 10  \n\n10",
+      "parsed": 10,
+      "correct": true
+    },
+    {
+      "id": "q037",
+      "band": "multiply",
+      "answer": 1950,
+      "reply": "1950",
+      "parsed": 1950,
+      "correct": true
+    },
+    {
+      "id": "q038",
+      "band": "mixed",
+      "answer": 912,
+      "reply": "18 * 4 = 72  \n72 + 886 = 958  \n958 - 46 = 912  \n\n**912**",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q039",
+      "band": "nested",
+      "answer": 63,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 26 + 41 = 67 $\n\nNow compute the two products:\n\n$ 67 \\times 9 = 603 $\n\n$ 60 \\times 9 = 540 $\n\nNow subtract:\n\n$ 603 - 540 = 63 $\n\n**Answer:** 63",
+      "parsed": 63,
+      "correct": true
+    },
+    {
+      "id": "q040",
+      "band": "add-sub",
+      "answer": -107,
+      "reply": "182 + 270 = 452  \n452 - 559 = -107  \n\n-107",
+      "parsed": -107,
+      "correct": true
+    },
+    {
+      "id": "q041",
+      "band": "multiply",
+      "answer": 5166,
+      "reply": "2766",
+      "parsed": 2766,
+      "correct": false
+    },
+    {
+      "id": "q042",
+      "band": "mixed",
+      "answer": 1057,
+      "reply": "First, compute the multiplication:  \n46 * 4 = 184  \n\nNext, add 938:  \n184 + 938 = 1122  \n\nThen, subtract 65:  \n1122 - 65 = 1057  \n\n**Answer:** 1057",
+      "parsed": 1057,
+      "correct": true
+    },
+    {
+      "id": "q043",
+      "band": "nested",
+      "answer": 685,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 80 + 45 = 125 $\n\nNow multiply by 9:\n\n$ 125 \\times 9 = 1125 $\n\nNext, compute:\n\n$ 55 \\times 8 = 440 $\n\nNow subtract:\n\n$ 1125 - 440 = 685 $\n\n**Answer:** 685",
+      "parsed": 685,
+      "correct": true
+    },
+    {
+      "id": "q044",
+      "band": "add-sub",
+      "answer": 406,
+      "reply": "336 + 254 = 590  \n590 - 184 = 406  \n\n406",
+      "parsed": 406,
+      "correct": true
+    },
+    {
+      "id": "q045",
+      "band": "multiply",
+      "answer": 1054,
+      "reply": "1054",
+      "parsed": 1054,
+      "correct": true
+    },
+    {
+      "id": "q046",
+      "band": "mixed",
+      "answer": 647,
+      "reply": "First, compute the multiplication:  \n40 * 8 = 320  \n\nNext, add 338:  \n320 + 338 = 658  \n\nThen subtract 11:  \n658 - 11 = 647  \n\n**Answer:** 647",
+      "parsed": 647,
+      "correct": true
+    },
+    {
+      "id": "q047",
+      "band": "nested",
+      "answer": 527,
+      "reply": "First, calculate the values inside the parentheses:\n\n$ 72 + 85 = 157 $\n\nNow multiply by 5:\n\n$ 157 \\times 5 = 785 $\n\nNext, calculate:\n\n$ 43 \\times 6 = 258 $\n\nNow subtract:\n\n$ 785 - 258 = 527 $\n\n**Answer:** 527",
+      "parsed": 527,
+      "correct": true
+    },
+    {
+      "id": "q048",
+      "band": "add-sub",
+      "answer": -176,
+      "reply": "104 + 249 = 353  \n353 - 529 = -176  \n\n-176",
+      "parsed": -176,
+      "correct": true
+    },
+    {
+      "id": "q049",
+      "band": "multiply",
+      "answer": 4720,
+      "reply": "4720",
+      "parsed": 4720,
+      "correct": true
+    },
+    {
+      "id": "q050",
+      "band": "mixed",
+      "answer": 1023,
+      "reply": "First, calculate $ 89 \\times 7 $:  \n$ 89 \\times 7 = 623 $\n\nNext, add 426:  \n$ 623 + 426 = 1049 $\n\nThen, subtract 26:  \n$ 1049 - 26 = 1023 $\n\n**Answer:** 1023",
+      "parsed": 1023,
+      "correct": true
+    },
+    {
+      "id": "q051",
+      "band": "nested",
+      "answer": 1890,
+      "reply": "First, compute the addition inside the parentheses:\n\n$$\n98 + 75 = 173\n$$\n\nNow multiply by 12:\n\n$$\n173 \\times 12 = 2076\n$$\n\nNext, compute the second multiplication:\n\n$$\n93 \\times 2 = 186\n$$\n\nNow subtract:\n\n$$\n2076 - 186 = 1890\n$$\n\n**Answer:** 1890",
+      "parsed": 1890,
+      "correct": true
+    },
+    {
+      "id": "q052",
+      "band": "add-sub",
+      "answer": 660,
+      "reply": "To compute the value of the expression:\n\n**567 + 991 - 898**\n\n### Step 1: Add 567 and 991  \n567 + 991 = **1558**\n\n### Step 2: Subtract 898 from 1558  \n1558 - 898 = **660**\n\n### Final Answer:  \n**660**",
+      "parsed": 660,
+      "correct": true
+    },
+    {
+      "id": "q053",
+      "band": "multiply",
+      "answer": 8217,
+      "reply": "99 * 83 = 8217",
+      "parsed": 8217,
+      "correct": true
+    },
+    {
+      "id": "q054",
+      "band": "mixed",
+      "answer": 814,
+      "reply": "First, compute the multiplication:  \n61 * 6 = 366  \n\nNext, add 508:  \n366 + 508 = 874  \n\nThen subtract 60:  \n874 - 60 = 814  \n\n**Answer: 814**",
+      "parsed": 814,
+      "correct": true
+    },
+    {
+      "id": "q055",
+      "band": "nested",
+      "answer": 761,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 23 + 71 = 94 $\n\nNow multiply by 9:\n\n- $ 94 \\times 9 = 846 $\n\nNext, compute $ 17 \\times 5 $:\n\n- $ 17 \\times 5 = 85 $\n\nNow subtract:\n\n- $ 846 - 85 = 761 $\n\n**Answer:** 761",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q056",
+      "band": "add-sub",
+      "answer": -70,
+      "reply": "168 + 313 - 551 = 481 - 551 = -70\n\n-70",
+      "parsed": -70,
+      "correct": true
+    },
+    {
+      "id": "q057",
+      "band": "multiply",
+      "answer": 832,
+      "reply": "832",
+      "parsed": 832,
+      "correct": true
+    },
+    {
+      "id": "q058",
+      "band": "mixed",
+      "answer": 508,
+      "reply": "First, compute $ 54 \\times 7 $:  \n$ 54 \\times 7 = 378 $\n\nNext, add 153:  \n$ 378 + 153 = 531 $\n\nThen subtract 23:  \n$ 531 - 23 = 508 $\n\n**Answer:** 508",
+      "parsed": 508,
+      "correct": true
+    },
+    {
+      "id": "q059",
+      "band": "nested",
+      "answer": 226,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 10 + 82 = 92 $\n\nNow multiply by 5:\n\n$ 92 \\times 5 = 460 $\n\nNext, compute $ 78 \\times 3 $:\n\n$ 78 \\times 3 = 234 $\n\nNow subtract:\n\n$ 460 - 234 = 226 $\n\n**Answer:** 226",
+      "parsed": 226,
+      "correct": true
+    },
+    {
+      "id": "q060",
+      "band": "add-sub",
+      "answer": 1074,
+      "reply": "472 + 728 = 1200  \n1200 - 126 = 1074  \n\n1074",
+      "parsed": 1074,
+      "correct": true
+    },
+    {
+      "id": "q061",
+      "band": "multiply",
+      "answer": 798,
+      "reply": "892",
+      "parsed": 892,
+      "correct": false
+    },
+    {
+      "id": "q062",
+      "band": "mixed",
+      "answer": 695,
+      "reply": "First, compute the multiplication:  \n89 * 6 = 534  \n\nNext, add 252:  \n534 + 252 = 786  \n\nThen subtract 91:  \n786 - 91 = 695  \n\n**Answer:** 695",
+      "parsed": 695,
+      "correct": true
+    },
+    {
+      "id": "q063",
+      "band": "nested",
+      "answer": 648,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 42 + 54 = 96 $\n\nNow multiply by 12:\n\n$ 96 \\times 12 = 1152 $\n\nNext, compute $ 56 \\times 9 $:\n\n$ 56 \\times 9 = 504 $\n\nNow subtract:\n\n$ 1152 - 504 = 648 $\n\n**Answer:** 648",
+      "parsed": 648,
+      "correct": true
+    },
+    {
+      "id": "q064",
+      "band": "add-sub",
+      "answer": -526,
+      "reply": "225 + 218 = 443  \n443 - 969 = -526  \n\n-526",
+      "parsed": -526,
+      "correct": true
+    },
+    {
+      "id": "q065",
+      "band": "multiply",
+      "answer": 5254,
+      "reply": "2434",
+      "parsed": 2434,
+      "correct": false
+    },
+    {
+      "id": "q066",
+      "band": "mixed",
+      "answer": 831,
+      "reply": "First, compute the multiplication:  \n72 * 6 = 432  \n\nNext, add 419:  \n432 + 419 = 851  \n\nThen subtract 20:  \n851 - 20 = 831  \n\n**Answer: 831**",
+      "parsed": 831,
+      "correct": true
+    },
+    {
+      "id": "q067",
+      "band": "nested",
+      "answer": 21,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 28 + 23 = 51 $\n\nNow multiply by 8:\n\n$ 51 \\times 8 = 408 $\n\nNext, compute $ 43 \\times 9 $:\n\n$ 43 \\times 9 = 387 $\n\nNow subtract:\n\n$ 408 - 387 = 21 $\n\n**Answer:** 21",
+      "parsed": 21,
+      "correct": true
+    },
+    {
+      "id": "q068",
+      "band": "add-sub",
+      "answer": 1491,
+      "reply": "948 + 808 = 1756  \n1756 - 265 = 1491  \n\n1491",
+      "parsed": 1491,
+      "correct": true
+    },
+    {
+      "id": "q069",
+      "band": "multiply",
+      "answer": 1092,
+      "reply": "1092",
+      "parsed": 1092,
+      "correct": true
+    },
+    {
+      "id": "q070",
+      "band": "mixed",
+      "answer": 701,
+      "reply": "First, compute the multiplication:  \n37 * 7 = 259  \n\nNext, add 470:  \n259 + 470 = 729  \n\nThen subtract 28:  \n729 - 28 = 701  \n\n**Answer: 701**",
+      "parsed": 701,
+      "correct": true
+    },
+    {
+      "id": "q071",
+      "band": "nested",
+      "answer": 69,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 98 + 79 = 177 $\n\nNow multiply by 3:\n\n$ 177 \\times 3 = 531 $\n\nNext, compute:\n\n$ 77 \\times 6 = 462 $\n\nNow subtract:\n\n$ 531 - 462 = 69 $\n\n**Answer:** 69",
+      "parsed": 69,
+      "correct": true
+    },
+    {
+      "id": "q072",
+      "band": "add-sub",
+      "answer": 1549,
+      "reply": "To compute the value of the expression:\n\n**758 + 984 - 193**\n\n### Step 1: Add 758 and 984  \n758 + 984 = **1742**\n\n### Step 2: Subtract 193 from 1742  \n1742 - 193 = **1549**\n\n### Final Answer:  \n**1549**",
+      "parsed": 1549,
+      "correct": true
+    },
+    {
+      "id": "q073",
+      "band": "multiply",
+      "answer": 3510,
+      "reply": "3510",
+      "parsed": 3510,
+      "correct": true
+    },
+    {
+      "id": "q074",
+      "band": "mixed",
+      "answer": 654,
+      "reply": "First, compute the multiplication:  \n57 * 4 = 228  \n\nNext, add 464:  \n228 + 464 = 692  \n\nThen subtract 38:  \n692 - 38 = 654  \n\n**Answer:** 654",
+      "parsed": 654,
+      "correct": true
+    },
+    {
+      "id": "q075",
+      "band": "nested",
+      "answer": 1467,
+      "reply": "First, compute the values step by step:\n\n1. $ 78 + 79 = 157 $  \n2. $ 157 \\times 11 = 1727 $  \n3. $ 52 \\times 5 = 260 $  \n4. $ 1727 - 260 = 1467 $\n\n**Answer:** 1467",
+      "parsed": 1467,
+      "correct": true
+    },
+    {
+      "id": "q076",
+      "band": "add-sub",
+      "answer": 750,
+      "reply": "727 + 930 = 1657  \n1657 - 907 = 750  \n\n750",
+      "parsed": 750,
+      "correct": true
+    },
+    {
+      "id": "q077",
+      "band": "multiply",
+      "answer": 1512,
+      "reply": "1512",
+      "parsed": 1512,
+      "correct": true
+    },
+    {
+      "id": "q078",
+      "band": "mixed",
+      "answer": 1379,
+      "reply": "First, compute the multiplication:  \n62 * 8 = 496  \n\nNext, add 922:  \n496 + 922 = 1418  \n\nThen subtract 39:  \n1418 - 39 = 1379  \n\n**Answer:** 1379",
+      "parsed": 1379,
+      "correct": true
+    },
+    {
+      "id": "q079",
+      "band": "nested",
+      "answer": 1000,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 35 + 76 = 111 $\n\nNow multiply by 10:\n\n$ 111 \\times 10 = 1110 $\n\nNext, compute:\n\n$ 55 \\times 2 = 110 $\n\nNow subtract:\n\n$ 1110 - 110 = 1000 $\n\n**Answer:** 1000",
+      "parsed": 1000,
+      "correct": true
+    },
+    {
+      "id": "q080",
+      "band": "add-sub",
+      "answer": 651,
+      "reply": "128 + 909 = 1037  \n1037 - 386 = 651  \n\n651",
+      "parsed": 651,
+      "correct": true
+    },
+    {
+      "id": "q081",
+      "band": "multiply",
+      "answer": 3240,
+      "reply": "3240",
+      "parsed": 3240,
+      "correct": true
+    },
+    {
+      "id": "q082",
+      "band": "mixed",
+      "answer": 945,
+      "reply": "35 * 8 = 280  \n280 + 719 = 999  \n999 - 54 = 945  \n\n**945**",
+      "parsed": 945,
+      "correct": true
+    },
+    {
+      "id": "q083",
+      "band": "nested",
+      "answer": 868,
+      "reply": "First, compute the addition inside the parentheses:\n\n$$\n67 + 54 = 121\n$$\n\nNow multiply by 8:\n\n$$\n121 \\times 8 = 968\n$$\n\nNext, compute the second multiplication:\n\n$$\n20 \\times 5 = 100\n$$\n\nNow subtract:\n\n$$\n968 - 100 = 868\n$$\n\n**Answer:** 868",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q084",
+      "band": "add-sub",
+      "answer": -45,
+      "reply": "204 + 332 = 536  \n536 - 581 = -45  \n\n**-45**",
+      "parsed": -45,
+      "correct": true
+    },
+    {
+      "id": "q085",
+      "band": "multiply",
+      "answer": 2035,
+      "reply": "1985",
+      "parsed": 1985,
+      "correct": false
+    },
+    {
+      "id": "q086",
+      "band": "mixed",
+      "answer": 873,
+      "reply": "37 * 6 = 222  \n222 + 739 = 961  \n961 - 88 = 873  \n\n**873**",
+      "parsed": 873,
+      "correct": true
+    },
+    {
+      "id": "q087",
+      "band": "nested",
+      "answer": 372,
+      "reply": "First, compute the values inside the parentheses:\n\n- $10 + 71 = 81$\n\nNow compute the multiplications:\n\n- $81 \\times 8 = 648$\n- $92 \\times 3 = 276$\n\nNow subtract:\n\n- $648 - 276 = 372$\n\n**Answer:** 372",
+      "parsed": 372,
+      "correct": true
+    },
+    {
+      "id": "q088",
+      "band": "add-sub",
+      "answer": 1508,
+      "reply": "954 + 776 = 1730  \n1730 - 222 = 1508  \n\n1508",
+      "parsed": 1508,
+      "correct": true
+    },
+    {
+      "id": "q089",
+      "band": "multiply",
+      "answer": 2257,
+      "reply": "2257",
+      "parsed": 2257,
+      "correct": true
+    },
+    {
+      "id": "q090",
+      "band": "mixed",
+      "answer": 741,
+      "reply": "First, compute the multiplication:  \n72 * 4 = 288  \n\nNext, add 544:  \n288 + 544 = 832  \n\nThen subtract 91:  \n832 - 91 = 741  \n\n**Answer:** 741",
+      "parsed": 741,
+      "correct": true
+    },
+    {
+      "id": "q091",
+      "band": "nested",
+      "answer": 105,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 52 + 21 = 73 $\n\nNow multiply by 9:\n\n$ 73 \\times 9 = 657 $\n\nNext, compute $ 69 \\times 8 $:\n\n$ 69 \\times 8 = 552 $\n\nNow subtract:\n\n$ 657 - 552 = 105 $\n\n**Answer:** 105",
+      "parsed": 105,
+      "correct": true
+    },
+    {
+      "id": "q092",
+      "band": "add-sub",
+      "answer": 205,
+      "reply": "861 + 186 = 1047  \n1047 - 842 = 205  \n\n205",
+      "parsed": 205,
+      "correct": true
+    },
+    {
+      "id": "q093",
+      "band": "multiply",
+      "answer": 1056,
+      "reply": "1056",
+      "parsed": 1056,
+      "correct": true
+    },
+    {
+      "id": "q094",
+      "band": "mixed",
+      "answer": 250,
+      "reply": "27 * 3 = 81  \n81 + 254 = 335  \n335 - 85 = 250  \n\n250",
+      "parsed": 250,
+      "correct": true
+    },
+    {
+      "id": "q095",
+      "band": "nested",
+      "answer": 18,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 69 + 93 = 162 $\n\nNow multiply by 5:\n\n- $ 162 \\times 5 = 810 $\n\nNext, compute $ 88 \\times 9 $:\n\n- $ 88 \\times 9 = 792 $\n\nNow subtract:\n\n- $ 810 - 792 = 18 $\n\n**Answer:** 18",
+      "parsed": 18,
+      "correct": true
+    },
+    {
+      "id": "q096",
+      "band": "add-sub",
+      "answer": 972,
+      "reply": "773 + 458 = 1231  \n1231 - 259 = 972  \n\n972",
+      "parsed": 972,
+      "correct": true
+    },
+    {
+      "id": "q097",
+      "band": "multiply",
+      "answer": 6724,
+      "reply": "6724",
+      "parsed": 6724,
+      "correct": true
+    },
+    {
+      "id": "q098",
+      "band": "mixed",
+      "answer": 102,
+      "reply": "27 * 3 = 81  \n81 + 114 = 195  \n195 - 93 = 102  \n\n102",
+      "parsed": 102,
+      "correct": true
+    },
+    {
+      "id": "q099",
+      "band": "nested",
+      "answer": 175,
+      "reply": "First, simplify the expression step by step:\n\n1. Compute $ 23 + 77 = 100 $  \n2. Multiply by 5: $ 100 \\times 5 = 500 $  \n3. Compute $ 65 \\times 5 = 325 $  \n4. Subtract: $ 500 - 325 = 175 $\n\n**Answer:** 175",
+      "parsed": 175,
+      "correct": true
+    },
+    {
+      "id": "q100",
+      "band": "add-sub",
+      "answer": 1623,
+      "reply": "945 + 994 = 1939  \n1939 - 316 = 1623  \n\n1623",
+      "parsed": 1623,
+      "correct": true
+    },
+    {
+      "id": "q101",
+      "band": "multiply",
+      "answer": 660,
+      "reply": "660",
+      "parsed": 660,
+      "correct": true
+    },
+    {
+      "id": "q102",
+      "band": "mixed",
+      "answer": 763,
+      "reply": "38 * 5 = 190  \n190 + 613 = 803  \n803 - 40 = 763  \n\n**763**",
+      "parsed": 763,
+      "correct": true
+    },
+    {
+      "id": "q103",
+      "band": "nested",
+      "answer": 320,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 85 + 51 = 136 $\n\nNow multiply:\n\n- $ 136 \\times 7 = 952 $\n\nNext, compute:\n\n- $ 79 \\times 8 = 632 $\n\nNow subtract:\n\n- $ 952 - 632 = 320 $\n\n**Answer:** 320",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q104",
+      "band": "add-sub",
+      "answer": 1026,
+      "reply": "954 + 234 = 1188  \n1188 - 162 = 1026  \n\n1026",
+      "parsed": 1026,
+      "correct": true
+    },
+    {
+      "id": "q105",
+      "band": "multiply",
+      "answer": 3990,
+      "reply": "4000",
+      "parsed": 4000,
+      "correct": false
+    },
+    {
+      "id": "q106",
+      "band": "mixed",
+      "answer": 1523,
+      "reply": "We are given the expression:\n\n$$\n95 \\times 7 + 934 - 76\n$$\n\n### Step 1: Multiply\n$$\n95 \\times 7 = 665\n$$\n\n### Step 2: Add\n$$\n665 + 934 = 1599\n$$\n\n### Step 3: Subtract\n$$\n1599 - 76 = 1523\n$$\n\n### Final Answer:\n**1523**",
+      "parsed": 1523,
+      "correct": true
+    },
+    {
+      "id": "q107",
+      "band": "nested",
+      "answer": 373,
+      "reply": "First, calculate the values inside the parentheses:\n\n63 + 74 = 137\n\nNow multiply by 5:\n\n137 * 5 = 685\n\nNext, calculate 78 * 4:\n\n78 * 4 = 312\n\nNow subtract:\n\n685 - 312 = 373\n\n**Answer: 373**",
+      "parsed": 373,
+      "correct": true
+    },
+    {
+      "id": "q108",
+      "band": "add-sub",
+      "answer": 1139,
+      "reply": "636 + 622 = 1258  \n1258 - 119 = 1139  \n\n1139",
+      "parsed": 1139,
+      "correct": true
+    },
+    {
+      "id": "q109",
+      "band": "multiply",
+      "answer": 2380,
+      "reply": "2380",
+      "parsed": 2380,
+      "correct": true
+    },
+    {
+      "id": "q110",
+      "band": "mixed",
+      "answer": 1129,
+      "reply": "We are given the expression:\n\n$$\n88 \\times 3 + 894 - 29\n$$\n\n### Step 1: Multiply\n$$\n88 \\times 3 = 264\n$$\n\n### Step 2: Add\n$$\n264 + 894 = 1158\n$$\n\n### Step 3: Subtract\n$$\n1158 - 29 = 1129\n$$\n\n### Final Answer:\n**1129**",
+      "parsed": 1129,
+      "correct": true
+    },
+    {
+      "id": "q111",
+      "band": "nested",
+      "answer": 333,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 32 + 28 = 60 $\n\nNow multiply by 10:\n\n$ 60 \\times 10 = 600 $\n\nNext, compute $ 89 \\times 3 $:\n\n$ 89 \\times 3 = 267 $\n\nNow subtract:\n\n$ 600 - 267 = 333 $\n\n**Answer:** 333",
+      "parsed": 333,
+      "correct": true
+    },
+    {
+      "id": "q112",
+      "band": "add-sub",
+      "answer": 399,
+      "reply": "669 + 163 = 832  \n832 - 433 = 399  \n\n399",
+      "parsed": 399,
+      "correct": true
+    },
+    {
+      "id": "q113",
+      "band": "multiply",
+      "answer": 7722,
+      "reply": "99 * 78 = 7722",
+      "parsed": 7722,
+      "correct": true
+    },
+    {
+      "id": "q114",
+      "band": "mixed",
+      "answer": 1117,
+      "reply": "First, compute the multiplication:  \n78 * 7 = 546  \n\nNext, add 594:  \n546 + 594 = 1140  \n\nThen subtract 23:  \n1140 - 23 = 1117  \n\n**Answer:** 1117",
+      "parsed": 1117,
+      "correct": true
+    },
+    {
+      "id": "q115",
+      "band": "nested",
+      "answer": 384,
+      "reply": "First, simplify the expression step by step:\n\n$$\n(81 + 17) \\times 6 - 34 \\times 6\n$$\n\nAdd inside the parentheses:\n\n$$\n98 \\times 6 - 34 \\times 6\n$$\n\nFactor out the 6:\n\n$$\n(98 - 34) \\times 6\n$$\n\nSubtract:\n\n$$\n64 \\times 6\n$$\n\nMultiply:\n\n$$\n384\n$$\n\n**Answer:** 384",
+      "parsed": 384,
+      "correct": true
+    },
+    {
+      "id": "q116",
+      "band": "add-sub",
+      "answer": 833,
+      "reply": "143 + 890 = 1033  \n1033 - 200 = 833  \n\n833",
+      "parsed": 833,
+      "correct": true
+    },
+    {
+      "id": "q117",
+      "band": "multiply",
+      "answer": 5244,
+      "reply": "To compute $ 76 \\times 69 $, we can use the standard multiplication algorithm:\n\n$$\n\\begin{array}{r}\n  76 \\\\\n\\times 69 \\\\\n\\hline\n  684 \\quad \\text{(76 \u00d7 9)} \\\\\n4560 \\quad \\text{(76 \u00d7 60, shifted one position to the left)} \\\\\n\\hline\n5244 \\\\\n\\end{array}\n$$\n\nSo, the value of the expression is:\n\n**5244**",
+      "parsed": 5244,
+      "correct": true
+    },
+    {
+      "id": "q118",
+      "band": "mixed",
+      "answer": 1106,
+      "reply": "First, compute the multiplication:  \n82 * 3 = 246  \n\nNext, add 878:  \n246 + 878 = 1124  \n\nThen subtract 18:  \n1124 - 18 = 1106  \n\n**Answer:** 1106",
+      "parsed": 1106,
+      "correct": true
+    },
+    {
+      "id": "q119",
+      "band": "nested",
+      "answer": 1034,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 66 + 51 = 117 $\n\nNow compute the multiplications:\n\n- $ 117 \\times 12 = 1404 $\n- $ 74 \\times 5 = 370 $\n\nNow subtract:\n\n- $ 1404 - 370 = 1034 $\n\n**Answer:** 1034",
+      "parsed": 1034,
+      "correct": true
+    },
+    {
+      "id": "q120",
+      "band": "add-sub",
+      "answer": 629,
+      "reply": "809 + 383 = 1192  \n1192 - 563 = 629  \n\n629",
+      "parsed": 629,
+      "correct": true
+    },
+    {
+      "id": "q121",
+      "band": "multiply",
+      "answer": 6160,
+      "reply": "5360",
+      "parsed": 5360,
+      "correct": false
+    },
+    {
+      "id": "q122",
+      "band": "mixed",
+      "answer": 758,
+      "reply": "First, compute $ 72 \\times 7 $:  \n$ 72 \\times 7 = 504 $\n\nNext, add 353:  \n$ 504 + 353 = 857 $\n\nThen, subtract 99:  \n$ 857 - 99 = 758 $\n\n**Answer:** 758",
+      "parsed": 758,
+      "correct": true
+    },
+    {
+      "id": "q123",
+      "band": "nested",
+      "answer": 994,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 76 + 43 = 119 $\n\nNow multiply by 11:\n\n- $ 119 \\times 11 = 1309 $\n\nNext, compute $ 35 \\times 9 $:\n\n- $ 35 \\times 9 = 315 $\n\nNow subtract:\n\n- $ 1309 - 315 = 994 $\n\n**Answer:** 994",
+      "parsed": 994,
+      "correct": true
+    },
+    {
+      "id": "q124",
+      "band": "add-sub",
+      "answer": 542,
+      "reply": "240 + 526 = 766  \n766 - 224 = 542  \n\n542",
+      "parsed": 542,
+      "correct": true
+    },
+    {
+      "id": "q125",
+      "band": "multiply",
+      "answer": 4216,
+      "reply": "To compute $ 62 \\times 68 $, we can use the standard multiplication algorithm:\n\n$$\n62 \\times 68 = (60 + 2) \\times (60 + 8)\n$$\n\nUsing the distributive property:\n\n$$\n= 60 \\times 60 + 60 \\times 8 + 2 \\times 60 + 2 \\times 8\n$$\n$$\n= 3600 + 480 + 120 + 16\n$$\n$$\n= 4216\n$$\n\n**Answer:** 4216",
+      "parsed": 4216,
+      "correct": true
+    },
+    {
+      "id": "q126",
+      "band": "mixed",
+      "answer": 900,
+      "reply": "First, compute the multiplication:  \n51 * 3 = 153  \n\nNext, add 787:  \n153 + 787 = 940  \n\nThen subtract 40:  \n940 - 40 = 900  \n\n**Answer: 900**",
+      "parsed": 900,
+      "correct": true
+    },
+    {
+      "id": "q127",
+      "band": "nested",
+      "answer": -72,
+      "reply": "We are given the expression:\n\n$$\n(64 + 19) \\times 6 - 95 \\times 6\n$$\n\n### Step 1: Simplify inside the parentheses\n$$\n64 + 19 = 83\n$$\n\nNow the expression becomes:\n$$\n83 \\times 6 - 95 \\times 6\n$$\n\n### Step 2: Factor out the common factor of 6\n$$\n(83 - 95) \\times 6\n$$\n\n### Step 3: Subtract\n$$\n83 - 95 = -12\n$$\n\nNow the expression becomes:\n$$\n-12 \\times 6 = -72\n$$\n\n### Final Answer:\n$$\n\\boxed{-72}\n$$",
+      "parsed": -72,
+      "correct": true
+    },
+    {
+      "id": "q128",
+      "band": "add-sub",
+      "answer": 232,
+      "reply": "902 + 225 = 1127  \n1127 - 895 = 232  \n\n232",
+      "parsed": 232,
+      "correct": true
+    },
+    {
+      "id": "q129",
+      "band": "multiply",
+      "answer": 2914,
+      "reply": "1714",
+      "parsed": 1714,
+      "correct": false
+    },
+    {
+      "id": "q130",
+      "band": "mixed",
+      "answer": 679,
+      "reply": "We are given the expression:\n\n$$\n95 \\times 5 + 246 - 42\n$$\n\n### Step 1: Multiply\n$$\n95 \\times 5 = 475\n$$\n\n### Step 2: Add\n$$\n475 + 246 = 721\n$$\n\n### Step 3: Subtract\n$$\n721 - 42 = 679\n$$\n\n### Final Answer:\n**679**",
+      "parsed": 679,
+      "correct": true
+    },
+    {
+      "id": "q131",
+      "band": "nested",
+      "answer": 400,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 27 + 69 = 96 $\n\nNow multiply by 6:\n\n- $ 96 \\times 6 = 576 $\n\nNext, compute $ 22 \\times 8 $:\n\n- $ 22 \\times 8 = 176 $\n\nNow subtract:\n\n- $ 576 - 176 = 400 $\n\n**Answer: 400**",
+      "parsed": 400,
+      "correct": true
+    },
+    {
+      "id": "q132",
+      "band": "add-sub",
+      "answer": 81,
+      "reply": "598 + 266 = 864  \n864 - 783 = 81  \n\n81",
+      "parsed": 81,
+      "correct": true
+    },
+    {
+      "id": "q133",
+      "band": "multiply",
+      "answer": 1280,
+      "reply": "1280",
+      "parsed": 1280,
+      "correct": true
+    },
+    {
+      "id": "q134",
+      "band": "mixed",
+      "answer": 922,
+      "reply": "We are given the expression:\n\n$$\n66 \\times 7 + 513 - 53\n$$\n\n### Step 1: Compute the multiplication\n$$\n66 \\times 7 = 462\n$$\n\n### Step 2: Add 513\n$$\n462 + 513 = 975\n$$\n\n### Step 3: Subtract 53\n$$\n975 - 53 = 922\n$$\n\n### Final Answer:\n**922**",
+      "parsed": 922,
+      "correct": true
+    },
+    {
+      "id": "q135",
+      "band": "nested",
+      "answer": 634,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 63 + 35 = 98 $\n\nNow multiply by 8:\n\n$ 98 \\times 8 = 784 $\n\nNext, compute $ 50 \\times 3 = 150 $\n\nNow subtract:\n\n$ 784 - 150 = 634 $\n\n**Answer:** 634",
+      "parsed": 634,
+      "correct": true
+    },
+    {
+      "id": "q136",
+      "band": "add-sub",
+      "answer": 1194,
+      "reply": "839 + 474 = 1313  \n1313 - 119 = 1194  \n\n1194",
+      "parsed": 1194,
+      "correct": true
+    },
+    {
+      "id": "q137",
+      "band": "multiply",
+      "answer": 4510,
+      "reply": "2890",
+      "parsed": 2890,
+      "correct": false
+    },
+    {
+      "id": "q138",
+      "band": "mixed",
+      "answer": 1222,
+      "reply": "First, calculate $ 69 \\times 6 $:  \n$ 69 \\times 6 = 414 $\n\nNext, add 820:  \n$ 414 + 820 = 1234 $\n\nThen subtract 12:  \n$ 1234 - 12 = 1222 $\n\n**Answer:** 1222",
+      "parsed": 1222,
+      "correct": true
+    },
+    {
+      "id": "q139",
+      "band": "nested",
+      "answer": 687,
+      "reply": "First, compute the values step by step:\n\n1. $ 59 + 52 = 111 $  \n2. $ 111 \\times 11 = 1221 $  \n3. $ 89 \\times 6 = 534 $  \n4. $ 1221 - 534 = 687 $\n\n**Answer:** 687",
+      "parsed": 687,
+      "correct": true
+    },
+    {
+      "id": "q140",
+      "band": "add-sub",
+      "answer": 574,
+      "reply": "624 + 165 = 789  \n789 - 215 = 574  \n\n574",
+      "parsed": 574,
+      "correct": true
+    },
+    {
+      "id": "q141",
+      "band": "multiply",
+      "answer": 1025,
+      "reply": "1025",
+      "parsed": 1025,
+      "correct": true
+    },
+    {
+      "id": "q142",
+      "band": "mixed",
+      "answer": 468,
+      "reply": "21 * 5 + 378 - 15  \n= 105 + 378 - 15  \n= 483 - 15  \n= 468  \n\n468",
+      "parsed": 468,
+      "correct": true
+    },
+    {
+      "id": "q143",
+      "band": "nested",
+      "answer": 1,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 33 + 44 = 77 $\n\nNow multiply by 5:\n\n$ 77 \\times 5 = 385 $\n\nNext, compute $ 64 \\times 6 $:\n\n$ 64 \\times 6 = 384 $\n\nNow subtract:\n\n$ 385 - 384 = 1 $\n\n**Answer: 1**",
+      "parsed": 1,
+      "correct": true
+    },
+    {
+      "id": "q144",
+      "band": "add-sub",
+      "answer": 118,
+      "reply": "515 + 252 = 767  \n767 - 649 = 118  \n\n118",
+      "parsed": 118,
+      "correct": true
+    },
+    {
+      "id": "q145",
+      "band": "multiply",
+      "answer": 6545,
+      "reply": "6545",
+      "parsed": 6545,
+      "correct": true
+    },
+    {
+      "id": "q146",
+      "band": "mixed",
+      "answer": 1005,
+      "reply": "First, calculate $ 74 \\times 8 $:  \n$ 74 \\times 8 = 592 $\n\nNext, add 434:  \n$ 592 + 434 = 1026 $\n\nThen subtract 21:  \n$ 1026 - 21 = 1005 $\n\n**Answer:** 1005",
+      "parsed": 1005,
+      "correct": true
+    },
+    {
+      "id": "q147",
+      "band": "nested",
+      "answer": 118,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 45 + 17 = 62 $\n\nNow multiply by 5:\n\n$ 62 \\times 5 = 310 $\n\nNext, compute $ 64 \\times 3 $:\n\n$ 64 \\times 3 = 192 $\n\nNow subtract:\n\n$ 310 - 192 = 118 $\n\n**Answer:** 118",
+      "parsed": 118,
+      "correct": true
+    },
+    {
+      "id": "q148",
+      "band": "add-sub",
+      "answer": -257,
+      "reply": "375 + 117 = 492  \n492 - 749 = -257  \n\n-257",
+      "parsed": -257,
+      "correct": true
+    },
+    {
+      "id": "q149",
+      "band": "multiply",
+      "answer": 1035,
+      "reply": "1035",
+      "parsed": 1035,
+      "correct": true
+    },
+    {
+      "id": "q150",
+      "band": "mixed",
+      "answer": 1085,
+      "reply": "21 * 7 = 147  \n147 + 976 = 1123  \n1123 - 38 = 1085  \n\n1085",
+      "parsed": 1085,
+      "correct": true
+    },
+    {
+      "id": "q151",
+      "band": "nested",
+      "answer": 108,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 18 + 43 = 61 $\n\nNow multiply by 4:\n\n$ 61 \\times 4 = 244 $\n\nNext, compute $ 68 \\times 2 $:\n\n$ 68 \\times 2 = 136 $\n\nNow subtract:\n\n$ 244 - 136 = 108 $\n\n**Answer: 108**",
+      "parsed": 108,
+      "correct": true
+    },
+    {
+      "id": "q152",
+      "band": "add-sub",
+      "answer": 586,
+      "reply": "447 + 666 = 1113  \n1113 - 527 = 586  \n\n586",
+      "parsed": 586,
+      "correct": true
+    },
+    {
+      "id": "q153",
+      "band": "multiply",
+      "answer": 4186,
+      "reply": "To compute $ 46 \\times 91 $, we can use the standard multiplication algorithm:\n\n$$\n\\begin{array}{r}\n  46 \\\\\n\\times 91 \\\\\n\\hline\n  460 \\quad \\text{(46 \u00d7 1)} \\\\\n4140 \\quad \\text{(46 \u00d7 90, shifted one position to the left)} \\\\\n\\hline\n4186 \\\\\n\\end{array}\n$$\n\nSo, the value of the expression is:\n\n**4186**",
+      "parsed": 4186,
+      "correct": true
+    },
+    {
+      "id": "q154",
+      "band": "mixed",
+      "answer": 680,
+      "reply": "27 * 3 = 81  \n81 + 639 = 720  \n720 - 40 = 680  \n\n680",
+      "parsed": 680,
+      "correct": true
+    },
+    {
+      "id": "q155",
+      "band": "nested",
+      "answer": 314,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 24 + 30 = 54 $\n\nNow multiply by 7:\n\n$ 54 \\times 7 = 378 $\n\nNext, compute $ 16 \\times 4 = 64 $\n\nNow subtract:\n\n$ 378 - 64 = 314 $\n\n**Answer:** 314",
+      "parsed": 314,
+      "correct": true
+    },
+    {
+      "id": "q156",
+      "band": "add-sub",
+      "answer": -18,
+      "reply": "306 + 419 = 725  \n725 - 743 = -18  \n\n-18",
+      "parsed": -18,
+      "correct": true
+    },
+    {
+      "id": "q157",
+      "band": "multiply",
+      "answer": 4029,
+      "reply": "2479",
+      "parsed": 2479,
+      "correct": false
+    },
+    {
+      "id": "q158",
+      "band": "mixed",
+      "answer": 667,
+      "reply": "37 * 5 = 185  \n185 + 556 = 741  \n741 - 74 = 667  \n\n667",
+      "parsed": 667,
+      "correct": true
+    },
+    {
+      "id": "q159",
+      "band": "nested",
+      "answer": 788,
+      "reply": "First, compute the values inside the parentheses:\n\n$$\n96 + 32 = 128\n$$\n\nNow multiply by 7:\n\n$$\n128 \\times 7 = 896\n$$\n\nNext, compute:\n\n$$\n54 \\times 2 = 108\n$$\n\nNow subtract:\n\n$$\n896 - 108 = 788\n$$\n\n**Answer:** 788",
+      "parsed": 788,
+      "correct": true
+    },
+    {
+      "id": "q160",
+      "band": "add-sub",
+      "answer": 378,
+      "reply": "356 + 137 = 493  \n493 - 115 = 378  \n\n378",
+      "parsed": 378,
+      "correct": true
+    },
+    {
+      "id": "q161",
+      "band": "multiply",
+      "answer": 1064,
+      "reply": "964",
+      "parsed": 964,
+      "correct": false
+    },
+    {
+      "id": "q162",
+      "band": "mixed",
+      "answer": 880,
+      "reply": "First, compute $ 81 \\times 4 $:  \n$ 81 \\times 4 = 324 $\n\nNext, add 626:  \n$ 324 + 626 = 950 $\n\nThen subtract 70:  \n$ 950 - 70 = 880 $\n\n**Answer:** 880",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q163",
+      "band": "nested",
+      "answer": -320,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 41 + 67 = 108 $\n\nNow multiply by 4:\n\n$ 108 \\times 4 = 432 $\n\nNext, compute:\n\n$ 94 \\times 8 = 752 $\n\nNow subtract:\n\n$ 432 - 752 = -320 $\n\n**Answer:** -320",
+      "parsed": -320,
+      "correct": true
+    },
+    {
+      "id": "q164",
+      "band": "add-sub",
+      "answer": 719,
+      "reply": "772 + 606 = 1378  \n1378 - 659 = 719  \n\n719",
+      "parsed": 719,
+      "correct": true
+    },
+    {
+      "id": "q165",
+      "band": "multiply",
+      "answer": 4712,
+      "reply": "4712",
+      "parsed": 4712,
+      "correct": true
+    },
+    {
+      "id": "q166",
+      "band": "mixed",
+      "answer": 681,
+      "reply": "First, compute the multiplication:  \n50 * 8 = 400  \n\nNext, add 320:  \n400 + 320 = 720  \n\nThen subtract 39:  \n720 - 39 = 681  \n\n**Answer:** 681",
+      "parsed": 681,
+      "correct": true
+    },
+    {
+      "id": "q167",
+      "band": "nested",
+      "answer": 13,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 53 + 35 = 88 $\n\nNow multiply by 5:\n\n$ 88 \\times 5 = 440 $\n\nNext, compute:\n\n$ 61 \\times 7 = 427 $\n\nNow subtract:\n\n$ 440 - 427 = 13 $\n\n**Answer:** 13",
+      "parsed": 13,
+      "correct": true
+    },
+    {
+      "id": "q168",
+      "band": "add-sub",
+      "answer": 880,
+      "reply": "155 + 957 = 1112  \n1112 - 232 = 880  \n\n880",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q169",
+      "band": "multiply",
+      "answer": 273,
+      "reply": "273",
+      "parsed": 273,
+      "correct": true
+    },
+    {
+      "id": "q170",
+      "band": "mixed",
+      "answer": 1024,
+      "reply": "We are given the expression:\n\n$$\n91 \\times 8 + 361 - 65\n$$\n\n### Step 1: Compute the multiplication\n$$\n91 \\times 8 = 728\n$$\n\n### Step 2: Add 361\n$$\n728 + 361 = 1089\n$$\n\n### Step 3: Subtract 65\n$$\n1089 - 65 = 1024\n$$\n\n### Final Answer:\n**1024**",
+      "parsed": 1024,
+      "correct": true
+    },
+    {
+      "id": "q171",
+      "band": "nested",
+      "answer": -572,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 30 + 17 = 47 $\n\nNow compute the multiplications:\n\n$ 47 \\times 4 = 188 $\n\n$ 95 \\times 8 = 760 $\n\nNow subtract:\n\n$ 188 - 760 = -572 $\n\n**Answer:** -572",
+      "parsed": -572,
+      "correct": true
+    },
+    {
+      "id": "q172",
+      "band": "add-sub",
+      "answer": 823,
+      "reply": "991 + 618 = 1609  \n1609 - 786 = 823  \n\n823",
+      "parsed": 823,
+      "correct": true
+    },
+    {
+      "id": "q173",
+      "band": "multiply",
+      "answer": 4224,
+      "reply": "2256",
+      "parsed": 2256,
+      "correct": false
+    },
+    {
+      "id": "q174",
+      "band": "mixed",
+      "answer": 721,
+      "reply": "First, calculate $ 42 \\times 8 = 336 $.\n\nNext, add 400: $ 336 + 400 = 736 $.\n\nThen subtract 15: $ 736 - 15 = 721 $.\n\n**Answer:** 721",
+      "parsed": 721,
+      "correct": true
+    },
+    {
+      "id": "q175",
+      "band": "nested",
+      "answer": 109,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 68 + 33 = 101 $\n\nNow multiply by 5:\n\n$ 101 \\times 5 = 505 $\n\nNext, compute $ 44 \\times 9 $:\n\n$ 44 \\times 9 = 396 $\n\nNow subtract:\n\n$ 505 - 396 = 109 $\n\n**Answer:** 109",
+      "parsed": 109,
+      "correct": true
+    },
+    {
+      "id": "q176",
+      "band": "add-sub",
+      "answer": 0,
+      "reply": "103 + 369 = 472  \n472 - 472 = 0  \n\n**0**",
+      "parsed": 0,
+      "correct": true
+    },
+    {
+      "id": "q177",
+      "band": "multiply",
+      "answer": 4428,
+      "reply": "2828",
+      "parsed": 2828,
+      "correct": false
+    },
+    {
+      "id": "q178",
+      "band": "mixed",
+      "answer": 294,
+      "reply": "First, compute the multiplication:  \n52 * 4 = 208  \n\nNext, add 135:  \n208 + 135 = 343  \n\nThen subtract 49:  \n343 - 49 = 294  \n\n**Answer:** 294",
+      "parsed": 294,
+      "correct": true
+    },
+    {
+      "id": "q179",
+      "band": "nested",
+      "answer": 390,
+      "reply": "First, compute the addition inside the parentheses:\n\n$$\n37 + 55 = 92\n$$\n\nNow multiply by 5:\n\n$$\n92 \\times 5 = 460\n$$\n\nNext, compute the second part:\n\n$$\n10 \\times 7 = 70\n$$\n\nNow subtract:\n\n$$\n460 - 70 = 390\n$$\n\n**Answer:** 390",
+      "parsed": 390,
+      "correct": true
+    },
+    {
+      "id": "q180",
+      "band": "add-sub",
+      "answer": 89,
+      "reply": "490 + 185 = 675  \n675 - 586 = 89  \n\n**89**",
+      "parsed": 89,
+      "correct": true
+    },
+    {
+      "id": "q181",
+      "band": "multiply",
+      "answer": 3572,
+      "reply": "2082",
+      "parsed": 2082,
+      "correct": false
+    },
+    {
+      "id": "q182",
+      "band": "mixed",
+      "answer": 656,
+      "reply": "We are given the expression:\n\n$$\n94 \\times 4 + 354 - 74\n$$\n\nStep 1: Compute the multiplication  \n$$\n94 \\times 4 = 376\n$$\n\nStep 2: Add 354  \n$$\n376 + 354 = 730\n$$\n\nStep 3: Subtract 74  \n$$\n730 - 74 = 656\n$$\n\n**Final answer:** 656",
+      "parsed": 656,
+      "correct": true
+    },
+    {
+      "id": "q183",
+      "band": "nested",
+      "answer": 133,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 10 + 21 = 31 $\n\nNow compute the multiplication:\n\n$ 31 \\times 7 = 217 $\n\nNext, compute the other multiplication:\n\n$ 21 \\times 4 = 84 $\n\nNow subtract:\n\n$ 217 - 84 = 133 $\n\n**Answer: 133**",
+      "parsed": 133,
+      "correct": true
+    },
+    {
+      "id": "q184",
+      "band": "add-sub",
+      "answer": 1067,
+      "reply": "509 + 700 = 1209  \n1209 - 142 = 1067  \n\n1067",
+      "parsed": 1067,
+      "correct": true
+    },
+    {
+      "id": "q185",
+      "band": "multiply",
+      "answer": 868,
+      "reply": "868",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q186",
+      "band": "mixed",
+      "answer": 950,
+      "reply": "We are given the expression:\n\n$$\n49 \\times 5 + 744 - 39\n$$\n\nStep 1: Compute the multiplication  \n$$\n49 \\times 5 = 245\n$$\n\nStep 2: Add 744  \n$$\n245 + 744 = 989\n$$\n\nStep 3: Subtract 39  \n$$\n989 - 39 = 950\n$$\n\n**Final answer:** 950",
+      "parsed": 950,
+      "correct": true
+    },
+    {
+      "id": "q187",
+      "band": "nested",
+      "answer": 912,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 20 + 84 = 104 $\n\nNow multiply by 11:\n\n- $ 104 \\times 11 = 1144 $\n\nNext, compute $ 29 \\times 8 $:\n\n- $ 29 \\times 8 = 232 $\n\nNow subtract:\n\n- $ 1144 - 232 = 912 $\n\n**Answer:** 912",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q188",
+      "band": "add-sub",
+      "answer": 478,
+      "reply": "882 + 433 = 1315  \n1315 - 837 = 478  \n\n478",
+      "parsed": 478,
+      "correct": true
+    },
+    {
+      "id": "q189",
+      "band": "multiply",
+      "answer": 2325,
+      "reply": "2325",
+      "parsed": 2325,
+      "correct": true
+    },
+    {
+      "id": "q190",
+      "band": "mixed",
+      "answer": 1017,
+      "reply": "First, calculate $ 47 \\times 8 $:  \n$ 47 \\times 8 = 376 $\n\nNext, add 733:  \n$ 376 + 733 = 1109 $\n\nThen subtract 92:  \n$ 1109 - 92 = 1017 $\n\n**Answer:** 1017",
+      "parsed": 1017,
+      "correct": true
+    },
+    {
+      "id": "q191",
+      "band": "nested",
+      "answer": -247,
+      "reply": "First, compute the values inside the parentheses:\n\n$ 28 + 15 = 43 $\n\nNow multiply:\n\n$ 43 \\times 11 = 473 $\n\nNext, compute:\n\n$ 90 \\times 8 = 720 $\n\nNow subtract:\n\n$ 473 - 720 = -247 $\n\n**Answer:** -247",
+      "parsed": -247,
+      "correct": true
+    },
+    {
+      "id": "q192",
+      "band": "add-sub",
+      "answer": 737,
+      "reply": "851 + 817 = 1668  \n1668 - 931 = 737  \n\n737",
+      "parsed": 737,
+      "correct": true
+    },
+    {
+      "id": "q193",
+      "band": "multiply",
+      "answer": 2204,
+      "reply": "2196",
+      "parsed": 2196,
+      "correct": false
+    },
+    {
+      "id": "q194",
+      "band": "mixed",
+      "answer": 1236,
+      "reply": "We are given the expression:\n\n$$\n78 \\times 9 + 616 - 82\n$$\n\n### Step 1: Compute the multiplication\n$$\n78 \\times 9 = 702\n$$\n\n### Step 2: Add 616\n$$\n702 + 616 = 1318\n$$\n\n### Step 3: Subtract 82\n$$\n1318 - 82 = 1236\n$$\n\n### Final Answer:\n**1236**",
+      "parsed": 1236,
+      "correct": true
+    },
+    {
+      "id": "q195",
+      "band": "nested",
+      "answer": 823,
+      "reply": "We are given the expression:\n\n$$\n(12 + 97) \\times 12 - 97 \\times 5\n$$\n\n### Step 1: Simplify inside the parentheses\n$$\n12 + 97 = 109\n$$\n\nNow the expression becomes:\n$$\n109 \\times 12 - 97 \\times 5\n$$\n\n### Step 2: Multiply\n$$\n109 \\times 12 = 1308 \\\\\n97 \\times 5 = 485\n$$\n\nNow the expression becomes:\n$$\n1308 - 485\n$$\n\n### Step 3: Subtract\n$$\n1308 - 485 = 823\n$$\n\n### Final Answer:\n**823**",
+      "parsed": 823,
+      "correct": true
+    },
+    {
+      "id": "q196",
+      "band": "add-sub",
+      "answer": 176,
+      "reply": "187 + 131 = 318  \n318 - 142 = 176  \n\n176",
+      "parsed": 176,
+      "correct": true
+    },
+    {
+      "id": "q197",
+      "band": "multiply",
+      "answer": 2697,
+      "reply": "To compute $ 29 \\times 93 $, we can use the standard multiplication algorithm:\n\n$$\n\\begin{array}{r}\n  29 \\\\\n\\times 93 \\\\\n\\hline\n  261 \\quad \\text{(29 \u00d7 3)} \\\\\n2610 \\quad \\text{(29 \u00d7 90, shifted one position to the left)} \\\\\n\\hline\n261 + 2610 = 2871 \\\\\n\\end{array}\n$$\n\n**Answer:** 2871",
+      "parsed": 2871,
+      "correct": false
+    },
+    {
+      "id": "q198",
+      "band": "mixed",
+      "answer": 589,
+      "reply": "First, compute the multiplication:  \n57 * 3 = 171  \n\nNext, add 485:  \n171 + 485 = 656  \n\nThen subtract 67:  \n656 - 67 = 589  \n\n**Answer:** 589",
+      "parsed": 589,
+      "correct": true
+    },
+    {
+      "id": "q199",
+      "band": "nested",
+      "answer": -159,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 81 + 16 = 97 $\n\nNow compute the multiplications:\n\n- $ 97 \\times 3 = 291 $\n- $ 90 \\times 5 = 450 $\n\nNow subtract:\n\n- $ 291 - 450 = -159 $\n\n**Final answer:** -159",
+      "parsed": -159,
+      "correct": true
+    }
+  ]
+}

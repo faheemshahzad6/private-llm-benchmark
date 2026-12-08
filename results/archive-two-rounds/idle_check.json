@@ -1,0 +1,45 @@
+{
+  "calibration_config": "qwen3-1.7b-mlx-4bit",
+  "idle": true,
+  "rule": "GPU under 20% busy before starting, no foreign model or training process above 30% CPU, two calibration runs within 5%",
+  "attempts": [
+    {
+      "at": "2026-12-08T22:01:25+00:00",
+      "gpu_utilisation_percent": 99.6,
+      "heavy_processes": [],
+      "calibrated": false
+    },
+    {
+      "at": "2026-12-08T22:04:32+00:00",
+      "gpu_utilisation_percent": 96.8,
+      "heavy_processes": [],
+      "calibrated": false
+    },
+    {
+      "at": "2026-12-08T22:07:52+00:00",
+      "gpu_utilisation_percent": 5.1,
+      "heavy_processes": [],
+      "calibrated": true,
+      "calibration_decode_tps": [
+        187.87517662948625,
+        201.506779272302
+      ],
+      "spread": 0.06764835749965001,
+      "loadavg_1m": 19.625,
+      "loadavg_5m": 21.85791015625
+    },
+    {
+      "at": "2026-12-08T22:11:10+00:00",
+      "gpu_utilisation_percent": 0.5,
+      "heavy_processes": [],
+      "calibrated": true,
+      "calibration_decode_tps": [
+        193.93218186654315,
+        194.3933794571194
+      ],
+      "spread": 0.002372496387810347,
+      "loadavg_1m": 10.92236328125,
+      "loadavg_5m": 16.07666015625
+    }
+  ]
+}

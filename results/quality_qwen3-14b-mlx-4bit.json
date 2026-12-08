@@ -1,0 +1,1641 @@
+{
+  "config": {
+    "name": "qwen3-14b-mlx-4bit",
+    "model": "Qwen/Qwen3-14B",
+    "quant": "4-bit",
+    "server": "mlx_lm.server",
+    "repo": "mlx-community/Qwen3-14B-4bit",
+    "local": null
+  },
+  "started": "2026-12-08T22:29:35+00:00",
+  "max_tokens": 384,
+  "concurrency": 8,
+  "n": 200,
+  "correct": 184,
+  "accuracy": 0.92,
+  "ci95": [
+    0.8740095102048769,
+    0.9501598448237337
+  ],
+  "by_band": {
+    "add-sub": {
+      "correct": 41,
+      "n": 50
+    },
+    "multiply": {
+      "correct": 48,
+      "n": 50
+    },
+    "mixed": {
+      "correct": 50,
+      "n": 50
+    },
+    "nested": {
+      "correct": 45,
+      "n": 50
+    }
+  },
+  "stage_wall_s": 72.16785737499958,
+  "rows": [
+    {
+      "id": "q000",
+      "band": "add-sub",
+      "answer": 181,
+      "reply": "181",
+      "parsed": 181,
+      "correct": true
+    },
+    {
+      "id": "q001",
+      "band": "multiply",
+      "answer": 1710,
+      "reply": "1710",
+      "parsed": 1710,
+      "correct": true
+    },
+    {
+      "id": "q002",
+      "band": "mixed",
+      "answer": 806,
+      "reply": "20 * 9 + 648 - 22 = 180 + 648 - 22 = 828 - 22 = 806\n\n806",
+      "parsed": 806,
+      "correct": true
+    },
+    {
+      "id": "q003",
+      "band": "nested",
+      "answer": 50,
+      "reply": "(56 + 84) * 3 - 74 * 5  \n= (140) * 3 - 370  \n= 420 - 370  \n= 50\n\n**50**",
+      "parsed": 50,
+      "correct": true
+    },
+    {
+      "id": "q004",
+      "band": "add-sub",
+      "answer": -218,
+      "reply": "-228",
+      "parsed": -228,
+      "correct": false
+    },
+    {
+      "id": "q005",
+      "band": "multiply",
+      "answer": 1300,
+      "reply": "1300",
+      "parsed": 1300,
+      "correct": true
+    },
+    {
+      "id": "q006",
+      "band": "mixed",
+      "answer": 723,
+      "reply": "41 * 3 = 123  \n123 + 664 = 787  \n787 - 64 = 723  \n\n**723**",
+      "parsed": 723,
+      "correct": true
+    },
+    {
+      "id": "q007",
+      "band": "nested",
+      "answer": 320,
+      "reply": "(17 + 82) * 4 - 38 * 2  \n= 99 * 4 - 76  \n= 396 - 76  \n= 320\n\n**320**",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q008",
+      "band": "add-sub",
+      "answer": 883,
+      "reply": "783",
+      "parsed": 783,
+      "correct": false
+    },
+    {
+      "id": "q009",
+      "band": "multiply",
+      "answer": 720,
+      "reply": "720",
+      "parsed": 720,
+      "correct": true
+    },
+    {
+      "id": "q010",
+      "band": "mixed",
+      "answer": 1064,
+      "reply": "16 * 7 = 112  \n112 + 979 = 1091  \n1091 - 27 = 1064  \n\n**1064**",
+      "parsed": 1064,
+      "correct": true
+    },
+    {
+      "id": "q011",
+      "band": "nested",
+      "answer": 313,
+      "reply": "(47 + 63) * 5 - 79 * 3  \n= (110) * 5 - 237  \n= 550 - 237  \n= 313\n\n**313**",
+      "parsed": 313,
+      "correct": true
+    },
+    {
+      "id": "q012",
+      "band": "add-sub",
+      "answer": 426,
+      "reply": "684 + 415 = 1099  \n1099 - 673 = 426  \n\n**426**",
+      "parsed": 426,
+      "correct": true
+    },
+    {
+      "id": "q013",
+      "band": "multiply",
+      "answer": 3465,
+      "reply": "3465",
+      "parsed": 3465,
+      "correct": true
+    },
+    {
+      "id": "q014",
+      "band": "mixed",
+      "answer": 761,
+      "reply": "24 * 7 = 168  \n168 + 684 = 852  \n852 - 91 = 761  \n\n**761**",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q015",
+      "band": "nested",
+      "answer": 124,
+      "reply": "(34 + 57) * 4 - 80 * 3  \n= 91 * 4 - 240  \n= 364 - 240  \n= 124\n\n**124**",
+      "parsed": 124,
+      "correct": true
+    },
+    {
+      "id": "q016",
+      "band": "add-sub",
+      "answer": 105,
+      "reply": "677 + 161 = 838  \n838 - 733 = 105  \n\n**105**",
+      "parsed": 105,
+      "correct": true
+    },
+    {
+      "id": "q017",
+      "band": "multiply",
+      "answer": 2850,
+      "reply": "2850",
+      "parsed": 2850,
+      "correct": true
+    },
+    {
+      "id": "q018",
+      "band": "mixed",
+      "answer": 1173,
+      "reply": "98 * 7 = 686  \n686 + 537 = 1223  \n1223 - 50 = 1173  \n\n**1173**",
+      "parsed": 1173,
+      "correct": true
+    },
+    {
+      "id": "q019",
+      "band": "nested",
+      "answer": 1194,
+      "reply": "(69 + 84) * 10 - 56 * 6  \n= 153 * 10 - 336  \n= 1530 - 336  \n= 1194\n\n**1194**",
+      "parsed": 1194,
+      "correct": true
+    },
+    {
+      "id": "q020",
+      "band": "add-sub",
+      "answer": 983,
+      "reply": "783",
+      "parsed": 783,
+      "correct": false
+    },
+    {
+      "id": "q021",
+      "band": "multiply",
+      "answer": 946,
+      "reply": "946",
+      "parsed": 946,
+      "correct": true
+    },
+    {
+      "id": "q022",
+      "band": "mixed",
+      "answer": 984,
+      "reply": "84 * 5 = 420  \n420 + 637 = 1057  \n1057 - 73 = 984  \n\n**984**",
+      "parsed": 984,
+      "correct": true
+    },
+    {
+      "id": "q023",
+      "band": "nested",
+      "answer": 579,
+      "reply": "(53 + 67) * 7 - 87 * 3  \n= (120) * 7 - 261  \n= 840 - 261  \n= 579\n\n**579**",
+      "parsed": 579,
+      "correct": true
+    },
+    {
+      "id": "q024",
+      "band": "add-sub",
+      "answer": 316,
+      "reply": "220 + 624 = 844  \n844 - 528 = 316  \n\n**316**",
+      "parsed": 316,
+      "correct": true
+    },
+    {
+      "id": "q025",
+      "band": "multiply",
+      "answer": 1815,
+      "reply": "1815",
+      "parsed": 1815,
+      "correct": true
+    },
+    {
+      "id": "q026",
+      "band": "mixed",
+      "answer": 696,
+      "reply": "30 * 6 + 531 - 15 = 180 + 531 - 15 = 711 - 15 = 696\n\n696",
+      "parsed": 696,
+      "correct": true
+    },
+    {
+      "id": "q027",
+      "band": "nested",
+      "answer": 673,
+      "reply": "(95 + 19) * 11 - 83 * 7  \n= 114 * 11 - 581  \n= 1254 - 581  \n= 673\n\n**673**",
+      "parsed": 673,
+      "correct": true
+    },
+    {
+      "id": "q028",
+      "band": "add-sub",
+      "answer": 801,
+      "reply": "448 + 811 = 1259  \n1259 - 458 = 801  \n\n**801**",
+      "parsed": 801,
+      "correct": true
+    },
+    {
+      "id": "q029",
+      "band": "multiply",
+      "answer": 6600,
+      "reply": "6600",
+      "parsed": 6600,
+      "correct": true
+    },
+    {
+      "id": "q030",
+      "band": "mixed",
+      "answer": 1314,
+      "reply": "85 * 9 = 765  \n765 + 567 = 1332  \n1332 - 18 = 1314  \n\n**1314**",
+      "parsed": 1314,
+      "correct": true
+    },
+    {
+      "id": "q031",
+      "band": "nested",
+      "answer": 353,
+      "reply": "(21 + 44) * 10 - 99 * 3  \n= 65 * 10 - 297  \n= 650 - 297  \n= 353\n\n**353**",
+      "parsed": 353,
+      "correct": true
+    },
+    {
+      "id": "q032",
+      "band": "add-sub",
+      "answer": 192,
+      "reply": "162 + 848 = 1010  \n1010 - 818 = 192  \n\n**192**",
+      "parsed": 192,
+      "correct": true
+    },
+    {
+      "id": "q033",
+      "band": "multiply",
+      "answer": 4794,
+      "reply": "4794",
+      "parsed": 4794,
+      "correct": true
+    },
+    {
+      "id": "q034",
+      "band": "mixed",
+      "answer": 1546,
+      "reply": "84 * 8 = 672  \n672 + 941 = 1613  \n1613 - 67 = 1546  \n\n**1546**",
+      "parsed": 1546,
+      "correct": true
+    },
+    {
+      "id": "q035",
+      "band": "nested",
+      "answer": 732,
+      "reply": "(46 + 59) * 8 - 12 * 9  \n= 105 * 8 - 108  \n= 840 - 108  \n= 732\n\n**732**",
+      "parsed": 732,
+      "correct": true
+    },
+    {
+      "id": "q036",
+      "band": "add-sub",
+      "answer": 10,
+      "reply": "463 + 272 = 735  \n735 - 725 = 10  \n\n**10**",
+      "parsed": 10,
+      "correct": true
+    },
+    {
+      "id": "q037",
+      "band": "multiply",
+      "answer": 1950,
+      "reply": "1950",
+      "parsed": 1950,
+      "correct": true
+    },
+    {
+      "id": "q038",
+      "band": "mixed",
+      "answer": 912,
+      "reply": "18 * 4 = 72  \n72 + 886 = 958  \n958 - 46 = 912  \n\n**912**",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q039",
+      "band": "nested",
+      "answer": 63,
+      "reply": "(26 + 41) * 9 - 60 * 9  \n= 67 * 9 - 60 * 9  \n= (67 - 60) * 9  \n= 7 * 9  \n= 63\n\n**63**",
+      "parsed": 63,
+      "correct": true
+    },
+    {
+      "id": "q040",
+      "band": "add-sub",
+      "answer": -107,
+      "reply": "-107",
+      "parsed": -107,
+      "correct": true
+    },
+    {
+      "id": "q041",
+      "band": "multiply",
+      "answer": 5166,
+      "reply": "5166",
+      "parsed": 5166,
+      "correct": true
+    },
+    {
+      "id": "q042",
+      "band": "mixed",
+      "answer": 1057,
+      "reply": "46 * 4 = 184  \n184 + 938 = 1122  \n1122 - 65 = 1057  \n\n**1057**",
+      "parsed": 1057,
+      "correct": true
+    },
+    {
+      "id": "q043",
+      "band": "nested",
+      "answer": 685,
+      "reply": "(80 + 45) * 9 - 55 * 8  \n= 125 * 9 - 440  \n= 1125 - 440  \n= 685\n\n**685**",
+      "parsed": 685,
+      "correct": true
+    },
+    {
+      "id": "q044",
+      "band": "add-sub",
+      "answer": 406,
+      "reply": "306",
+      "parsed": 306,
+      "correct": false
+    },
+    {
+      "id": "q045",
+      "band": "multiply",
+      "answer": 1054,
+      "reply": "1054",
+      "parsed": 1054,
+      "correct": true
+    },
+    {
+      "id": "q046",
+      "band": "mixed",
+      "answer": 647,
+      "reply": "40 * 8 + 338 - 11 = 320 + 338 - 11 = 658 - 11 = 647\n\n647",
+      "parsed": 647,
+      "correct": true
+    },
+    {
+      "id": "q047",
+      "band": "nested",
+      "answer": 527,
+      "reply": "(72 + 85) * 5 - 43 * 6  \n= 157 * 5 - 258  \n= 785 - 258  \n= 527\n\n**527**",
+      "parsed": 527,
+      "correct": true
+    },
+    {
+      "id": "q048",
+      "band": "add-sub",
+      "answer": -176,
+      "reply": "-186",
+      "parsed": -186,
+      "correct": false
+    },
+    {
+      "id": "q049",
+      "band": "multiply",
+      "answer": 4720,
+      "reply": "4720",
+      "parsed": 4720,
+      "correct": true
+    },
+    {
+      "id": "q050",
+      "band": "mixed",
+      "answer": 1023,
+      "reply": "89 * 7 = 623  \n623 + 426 = 1049  \n1049 - 26 = 1023  \n\n**1023**",
+      "parsed": 1023,
+      "correct": true
+    },
+    {
+      "id": "q051",
+      "band": "nested",
+      "answer": 1890,
+      "reply": "(98 + 75) * 12 - 93 * 2  \n= 173 * 12 - 186  \n= 2076 - 186  \n= 1890\n\n**1890**",
+      "parsed": 1890,
+      "correct": true
+    },
+    {
+      "id": "q052",
+      "band": "add-sub",
+      "answer": 660,
+      "reply": "567 + 991 = 1558  \n1558 - 898 = 660  \n\n**660**",
+      "parsed": 660,
+      "correct": true
+    },
+    {
+      "id": "q053",
+      "band": "multiply",
+      "answer": 8217,
+      "reply": "8117",
+      "parsed": 8117,
+      "correct": false
+    },
+    {
+      "id": "q054",
+      "band": "mixed",
+      "answer": 814,
+      "reply": "61 * 6 = 366  \n366 + 508 = 874  \n874 - 60 = 814  \n\n**814**",
+      "parsed": 814,
+      "correct": true
+    },
+    {
+      "id": "q055",
+      "band": "nested",
+      "answer": 761,
+      "reply": "(23 + 71) * 9 - 17 * 5  \n= 94 * 9 - 85  \n= 846 - 85  \n= 761\n\n**761**",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q056",
+      "band": "add-sub",
+      "answer": -70,
+      "reply": "-169",
+      "parsed": -169,
+      "correct": false
+    },
+    {
+      "id": "q057",
+      "band": "multiply",
+      "answer": 832,
+      "reply": "832",
+      "parsed": 832,
+      "correct": true
+    },
+    {
+      "id": "q058",
+      "band": "mixed",
+      "answer": 508,
+      "reply": "54 * 7 = 378  \n378 + 153 = 531  \n531 - 23 = 508  \n\n**508**",
+      "parsed": 508,
+      "correct": true
+    },
+    {
+      "id": "q059",
+      "band": "nested",
+      "answer": 226,
+      "reply": "(10 + 82) * 5 - 78 * 3  \n= 92 * 5 - 234  \n= 460 - 234  \n= 226\n\n**226**",
+      "parsed": 226,
+      "correct": true
+    },
+    {
+      "id": "q060",
+      "band": "add-sub",
+      "answer": 1074,
+      "reply": "1074",
+      "parsed": 1074,
+      "correct": true
+    },
+    {
+      "id": "q061",
+      "band": "multiply",
+      "answer": 798,
+      "reply": "798",
+      "parsed": 798,
+      "correct": true
+    },
+    {
+      "id": "q062",
+      "band": "mixed",
+      "answer": 695,
+      "reply": "89 * 6 = 534  \n534 + 252 = 786  \n786 - 91 = 695  \n\n**695**",
+      "parsed": 695,
+      "correct": true
+    },
+    {
+      "id": "q063",
+      "band": "nested",
+      "answer": 648,
+      "reply": "(42 + 54) * 12 - 56 * 9  \n= 96 * 12 - 504  \n= 1152 - 504  \n= 648\n\n**648**",
+      "parsed": 648,
+      "correct": true
+    },
+    {
+      "id": "q064",
+      "band": "add-sub",
+      "answer": -526,
+      "reply": "-526",
+      "parsed": -526,
+      "correct": true
+    },
+    {
+      "id": "q065",
+      "band": "multiply",
+      "answer": 5254,
+      "reply": "5254",
+      "parsed": 5254,
+      "correct": true
+    },
+    {
+      "id": "q066",
+      "band": "mixed",
+      "answer": 831,
+      "reply": "72 * 6 = 432  \n432 + 419 = 851  \n851 - 20 = 831  \n\n**831**",
+      "parsed": 831,
+      "correct": true
+    },
+    {
+      "id": "q067",
+      "band": "nested",
+      "answer": 21,
+      "reply": "(28 + 23) * 8 - 43 * 9  \n= 51 * 8 - 387  \n= 408 - 387  \n= 21\n\n**21**",
+      "parsed": 21,
+      "correct": true
+    },
+    {
+      "id": "q068",
+      "band": "add-sub",
+      "answer": 1491,
+      "reply": "1491",
+      "parsed": 1491,
+      "correct": true
+    },
+    {
+      "id": "q069",
+      "band": "multiply",
+      "answer": 1092,
+      "reply": "1092",
+      "parsed": 1092,
+      "correct": true
+    },
+    {
+      "id": "q070",
+      "band": "mixed",
+      "answer": 701,
+      "reply": "37 * 7 = 259  \n259 + 470 = 729  \n729 - 28 = 701  \n\n**701**",
+      "parsed": 701,
+      "correct": true
+    },
+    {
+      "id": "q071",
+      "band": "nested",
+      "answer": 69,
+      "reply": "(98 + 79) * 3 - 77 * 6  \n= 177 * 3 - 462  \n= 531 - 462  \n= 69\n\n**69**",
+      "parsed": 69,
+      "correct": true
+    },
+    {
+      "id": "q072",
+      "band": "add-sub",
+      "answer": 1549,
+      "reply": "1549",
+      "parsed": 1549,
+      "correct": true
+    },
+    {
+      "id": "q073",
+      "band": "multiply",
+      "answer": 3510,
+      "reply": "3510",
+      "parsed": 3510,
+      "correct": true
+    },
+    {
+      "id": "q074",
+      "band": "mixed",
+      "answer": 654,
+      "reply": "57 * 4 = 228  \n228 + 464 = 692  \n692 - 38 = 654  \n\n**654**",
+      "parsed": 654,
+      "correct": true
+    },
+    {
+      "id": "q075",
+      "band": "nested",
+      "answer": 1467,
+      "reply": "(78 + 79) * 11 - 52 * 5  \n= 157 * 11 - 260  \n= 1727 - 260  \n= 1467\n\n**1467**",
+      "parsed": 1467,
+      "correct": true
+    },
+    {
+      "id": "q076",
+      "band": "add-sub",
+      "answer": 750,
+      "reply": "750",
+      "parsed": 750,
+      "correct": true
+    },
+    {
+      "id": "q077",
+      "band": "multiply",
+      "answer": 1512,
+      "reply": "1512",
+      "parsed": 1512,
+      "correct": true
+    },
+    {
+      "id": "q078",
+      "band": "mixed",
+      "answer": 1379,
+      "reply": "62 * 8 = 496  \n496 + 922 = 1418  \n1418 - 39 = 1379  \n\n**1379**",
+      "parsed": 1379,
+      "correct": true
+    },
+    {
+      "id": "q079",
+      "band": "nested",
+      "answer": 1000,
+      "reply": "(35 + 76) * 10 - 55 * 2  \n= 111 * 10 - 110  \n= 1110 - 110  \n= 1000\n\n**1000**",
+      "parsed": 1000,
+      "correct": true
+    },
+    {
+      "id": "q080",
+      "band": "add-sub",
+      "answer": 651,
+      "reply": "651",
+      "parsed": 651,
+      "correct": true
+    },
+    {
+      "id": "q081",
+      "band": "multiply",
+      "answer": 3240,
+      "reply": "3240",
+      "parsed": 3240,
+      "correct": true
+    },
+    {
+      "id": "q082",
+      "band": "mixed",
+      "answer": 945,
+      "reply": "35 * 8 = 280  \n280 + 719 = 999  \n999 - 54 = 945  \n\n**945**",
+      "parsed": 945,
+      "correct": true
+    },
+    {
+      "id": "q083",
+      "band": "nested",
+      "answer": 868,
+      "reply": "(67 + 54) * 8 - 20 * 5  \n= 121 * 8 - 100  \n= 968 - 100  \n= 868\n\n**868**",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q084",
+      "band": "add-sub",
+      "answer": -45,
+      "reply": "204 + 332 = 536  \n536 - 581 = -45  \n\n**-45**",
+      "parsed": -45,
+      "correct": true
+    },
+    {
+      "id": "q085",
+      "band": "multiply",
+      "answer": 2035,
+      "reply": "2035",
+      "parsed": 2035,
+      "correct": true
+    },
+    {
+      "id": "q086",
+      "band": "mixed",
+      "answer": 873,
+      "reply": "37 * 6 = 222  \n222 + 739 = 961  \n961 - 88 = 873  \n\n**873**",
+      "parsed": 873,
+      "correct": true
+    },
+    {
+      "id": "q087",
+      "band": "nested",
+      "answer": 372,
+      "reply": "(10 + 71) * 8 - 92 * 3  \n= 81 * 8 - 276  \n= 648 - 276  \n= 372\n\n**372**",
+      "parsed": 372,
+      "correct": true
+    },
+    {
+      "id": "q088",
+      "band": "add-sub",
+      "answer": 1508,
+      "reply": "1508",
+      "parsed": 1508,
+      "correct": true
+    },
+    {
+      "id": "q089",
+      "band": "multiply",
+      "answer": 2257,
+      "reply": "2257",
+      "parsed": 2257,
+      "correct": true
+    },
+    {
+      "id": "q090",
+      "band": "mixed",
+      "answer": 741,
+      "reply": "72 * 4 = 288  \n288 + 544 = 832  \n832 - 91 = 741  \n\n**741**",
+      "parsed": 741,
+      "correct": true
+    },
+    {
+      "id": "q091",
+      "band": "nested",
+      "answer": 105,
+      "reply": "(52 + 21) * 9 - 69 * 8  \n= 73 * 9 - 552  \n= 657 - 552  \n= 105\n\n**105**",
+      "parsed": 105,
+      "correct": true
+    },
+    {
+      "id": "q092",
+      "band": "add-sub",
+      "answer": 205,
+      "reply": "861 + 186 = 1047  \n1047 - 842 = 205  \n\n**205**",
+      "parsed": 205,
+      "correct": true
+    },
+    {
+      "id": "q093",
+      "band": "multiply",
+      "answer": 1056,
+      "reply": "1056",
+      "parsed": 1056,
+      "correct": true
+    },
+    {
+      "id": "q094",
+      "band": "mixed",
+      "answer": 250,
+      "reply": "27 * 3 = 81  \n81 + 254 = 335  \n335 - 85 = 250  \n\n**250**",
+      "parsed": 250,
+      "correct": true
+    },
+    {
+      "id": "q095",
+      "band": "nested",
+      "answer": 18,
+      "reply": "1257",
+      "parsed": 1257,
+      "correct": false
+    },
+    {
+      "id": "q096",
+      "band": "add-sub",
+      "answer": 972,
+      "reply": "773 + 458 = 1231  \n1231 - 259 = 972  \n\n**972**",
+      "parsed": 972,
+      "correct": true
+    },
+    {
+      "id": "q097",
+      "band": "multiply",
+      "answer": 6724,
+      "reply": "6724",
+      "parsed": 6724,
+      "correct": true
+    },
+    {
+      "id": "q098",
+      "band": "mixed",
+      "answer": 102,
+      "reply": "27 * 3 = 81  \n81 + 114 = 195  \n195 - 93 = 102  \n\n**102**",
+      "parsed": 102,
+      "correct": true
+    },
+    {
+      "id": "q099",
+      "band": "nested",
+      "answer": 175,
+      "reply": "250",
+      "parsed": 250,
+      "correct": false
+    },
+    {
+      "id": "q100",
+      "band": "add-sub",
+      "answer": 1623,
+      "reply": "1623",
+      "parsed": 1623,
+      "correct": true
+    },
+    {
+      "id": "q101",
+      "band": "multiply",
+      "answer": 660,
+      "reply": "660",
+      "parsed": 660,
+      "correct": true
+    },
+    {
+      "id": "q102",
+      "band": "mixed",
+      "answer": 763,
+      "reply": "38 * 5 = 190  \n190 + 613 = 803  \n803 - 40 = 763  \n\n**763**",
+      "parsed": 763,
+      "correct": true
+    },
+    {
+      "id": "q103",
+      "band": "nested",
+      "answer": 320,
+      "reply": "(85 + 51) * 7 - 79 * 8  \n= 136 * 7 - 632  \n= 952 - 632  \n= 320\n\n**320**",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q104",
+      "band": "add-sub",
+      "answer": 1026,
+      "reply": "954 + 234 = 1188  \n1188 - 162 = 1026  \n\n**1026**",
+      "parsed": 1026,
+      "correct": true
+    },
+    {
+      "id": "q105",
+      "band": "multiply",
+      "answer": 3990,
+      "reply": "3990",
+      "parsed": 3990,
+      "correct": true
+    },
+    {
+      "id": "q106",
+      "band": "mixed",
+      "answer": 1523,
+      "reply": "95 * 7 = 665  \n665 + 934 = 1599  \n1599 - 76 = 1523  \n\n**1523**",
+      "parsed": 1523,
+      "correct": true
+    },
+    {
+      "id": "q107",
+      "band": "nested",
+      "answer": 373,
+      "reply": "(63 + 74) * 5 - 78 * 4  \n= 137 * 5 - 312  \n= 685 - 312  \n= 373\n\n**373**",
+      "parsed": 373,
+      "correct": true
+    },
+    {
+      "id": "q108",
+      "band": "add-sub",
+      "answer": 1139,
+      "reply": "636 + 622 = 1258  \n1258 - 119 = 1139  \n\n**1139**",
+      "parsed": 1139,
+      "correct": true
+    },
+    {
+      "id": "q109",
+      "band": "multiply",
+      "answer": 2380,
+      "reply": "2380",
+      "parsed": 2380,
+      "correct": true
+    },
+    {
+      "id": "q110",
+      "band": "mixed",
+      "answer": 1129,
+      "reply": "88 * 3 = 264  \n264 + 894 = 1158  \n1158 - 29 = 1129  \n\n**1129**",
+      "parsed": 1129,
+      "correct": true
+    },
+    {
+      "id": "q111",
+      "band": "nested",
+      "answer": 333,
+      "reply": "(32 + 28) * 10 - 89 * 3  \n= 60 * 10 - 267  \n= 600 - 267  \n= 333\n\n**333**",
+      "parsed": 333,
+      "correct": true
+    },
+    {
+      "id": "q112",
+      "band": "add-sub",
+      "answer": 399,
+      "reply": "399",
+      "parsed": 399,
+      "correct": true
+    },
+    {
+      "id": "q113",
+      "band": "multiply",
+      "answer": 7722,
+      "reply": "7722",
+      "parsed": 7722,
+      "correct": true
+    },
+    {
+      "id": "q114",
+      "band": "mixed",
+      "answer": 1117,
+      "reply": "78 * 7 = 546  \n546 + 594 = 1140  \n1140 - 23 = 1117  \n\n**1117**",
+      "parsed": 1117,
+      "correct": true
+    },
+    {
+      "id": "q115",
+      "band": "nested",
+      "answer": 384,
+      "reply": "(81 + 17) * 6 - 34 * 6  \n= 98 * 6 - 34 * 6  \n= (98 - 34) * 6  \n= 64 * 6  \n= 384\n\n**384**",
+      "parsed": 384,
+      "correct": true
+    },
+    {
+      "id": "q116",
+      "band": "add-sub",
+      "answer": 833,
+      "reply": "833",
+      "parsed": 833,
+      "correct": true
+    },
+    {
+      "id": "q117",
+      "band": "multiply",
+      "answer": 5244,
+      "reply": "5244",
+      "parsed": 5244,
+      "correct": true
+    },
+    {
+      "id": "q118",
+      "band": "mixed",
+      "answer": 1106,
+      "reply": "82 * 3 = 246  \n246 + 878 = 1124  \n1124 - 18 = 1106  \n\n**1106**",
+      "parsed": 1106,
+      "correct": true
+    },
+    {
+      "id": "q119",
+      "band": "nested",
+      "answer": 1034,
+      "reply": "(66 + 51) * 12 - 74 * 5  \n= 117 * 12 - 370  \n= 1404 - 370  \n= 1034\n\n**1034**",
+      "parsed": 1034,
+      "correct": true
+    },
+    {
+      "id": "q120",
+      "band": "add-sub",
+      "answer": 629,
+      "reply": "629",
+      "parsed": 629,
+      "correct": true
+    },
+    {
+      "id": "q121",
+      "band": "multiply",
+      "answer": 6160,
+      "reply": "6160",
+      "parsed": 6160,
+      "correct": true
+    },
+    {
+      "id": "q122",
+      "band": "mixed",
+      "answer": 758,
+      "reply": "72 * 7 = 504  \n504 + 353 = 857  \n857 - 99 = 758  \n\n**758**",
+      "parsed": 758,
+      "correct": true
+    },
+    {
+      "id": "q123",
+      "band": "nested",
+      "answer": 994,
+      "reply": "(76 + 43) * 11 - 35 * 9  \n= 119 * 11 - 315  \n= 1309 - 315  \n= 994\n\n**994**",
+      "parsed": 994,
+      "correct": true
+    },
+    {
+      "id": "q124",
+      "band": "add-sub",
+      "answer": 542,
+      "reply": "542",
+      "parsed": 542,
+      "correct": true
+    },
+    {
+      "id": "q125",
+      "band": "multiply",
+      "answer": 4216,
+      "reply": "4216",
+      "parsed": 4216,
+      "correct": true
+    },
+    {
+      "id": "q126",
+      "band": "mixed",
+      "answer": 900,
+      "reply": "51 * 3 = 153  \n153 + 787 = 940  \n940 - 40 = 900  \n\n**900**",
+      "parsed": 900,
+      "correct": true
+    },
+    {
+      "id": "q127",
+      "band": "nested",
+      "answer": -72,
+      "reply": "(64 + 19) * 6 - 95 * 6  \n= (83) * 6 - 95 * 6  \n= 498 - 570  \n= -72",
+      "parsed": -72,
+      "correct": true
+    },
+    {
+      "id": "q128",
+      "band": "add-sub",
+      "answer": 232,
+      "reply": "902 + 225 = 1127  \n1127 - 895 = 232  \n\n**232**",
+      "parsed": 232,
+      "correct": true
+    },
+    {
+      "id": "q129",
+      "band": "multiply",
+      "answer": 2914,
+      "reply": "2914",
+      "parsed": 2914,
+      "correct": true
+    },
+    {
+      "id": "q130",
+      "band": "mixed",
+      "answer": 679,
+      "reply": "95 * 5 = 475  \n475 + 246 = 721  \n721 - 42 = 679  \n\n**679**",
+      "parsed": 679,
+      "correct": true
+    },
+    {
+      "id": "q131",
+      "band": "nested",
+      "answer": 400,
+      "reply": "(27 + 69) * 6 - 22 * 8  \n= 96 * 6 - 176  \n= 576 - 176  \n= 400\n\n**400**",
+      "parsed": 400,
+      "correct": true
+    },
+    {
+      "id": "q132",
+      "band": "add-sub",
+      "answer": 81,
+      "reply": "598 + 266 = 864  \n864 - 783 = 81  \n\n**81**",
+      "parsed": 81,
+      "correct": true
+    },
+    {
+      "id": "q133",
+      "band": "multiply",
+      "answer": 1280,
+      "reply": "1280",
+      "parsed": 1280,
+      "correct": true
+    },
+    {
+      "id": "q134",
+      "band": "mixed",
+      "answer": 922,
+      "reply": "66 * 7 = 462  \n462 + 513 = 975  \n975 - 53 = 922  \n\n**922**",
+      "parsed": 922,
+      "correct": true
+    },
+    {
+      "id": "q135",
+      "band": "nested",
+      "answer": 634,
+      "reply": "(63 + 35) * 8 - 50 * 3  \n= 98 * 8 - 150  \n= 784 - 150  \n= 634\n\n**634**",
+      "parsed": 634,
+      "correct": true
+    },
+    {
+      "id": "q136",
+      "band": "add-sub",
+      "answer": 1194,
+      "reply": "1200 - 119 = 1081",
+      "parsed": 1081,
+      "correct": false
+    },
+    {
+      "id": "q137",
+      "band": "multiply",
+      "answer": 4510,
+      "reply": "4410",
+      "parsed": 4410,
+      "correct": false
+    },
+    {
+      "id": "q138",
+      "band": "mixed",
+      "answer": 1222,
+      "reply": "69 * 6 = 414  \n414 + 820 = 1234  \n1234 - 12 = 1222  \n\n**1222**",
+      "parsed": 1222,
+      "correct": true
+    },
+    {
+      "id": "q139",
+      "band": "nested",
+      "answer": 687,
+      "reply": "(59 + 52) * 11 - 89 * 6  \n= 111 * 11 - 534  \n= 1221 - 534  \n= 687\n\n**687**",
+      "parsed": 687,
+      "correct": true
+    },
+    {
+      "id": "q140",
+      "band": "add-sub",
+      "answer": 574,
+      "reply": "624 + 165 = 789  \n789 - 215 = 574  \n\n**574**",
+      "parsed": 574,
+      "correct": true
+    },
+    {
+      "id": "q141",
+      "band": "multiply",
+      "answer": 1025,
+      "reply": "1025",
+      "parsed": 1025,
+      "correct": true
+    },
+    {
+      "id": "q142",
+      "band": "mixed",
+      "answer": 468,
+      "reply": "21 * 5 = 105  \n105 + 378 = 483  \n483 - 15 = 468  \n\n**468**",
+      "parsed": 468,
+      "correct": true
+    },
+    {
+      "id": "q143",
+      "band": "nested",
+      "answer": 1,
+      "reply": "(33 + 44) * 5 - 64 * 6  \n= 77 * 5 - 384  \n= 385 - 384  \n= 1",
+      "parsed": 1,
+      "correct": true
+    },
+    {
+      "id": "q144",
+      "band": "add-sub",
+      "answer": 118,
+      "reply": "515 + 252 = 767  \n767 - 649 = 118  \n\n**118**",
+      "parsed": 118,
+      "correct": true
+    },
+    {
+      "id": "q145",
+      "band": "multiply",
+      "answer": 6545,
+      "reply": "6545",
+      "parsed": 6545,
+      "correct": true
+    },
+    {
+      "id": "q146",
+      "band": "mixed",
+      "answer": 1005,
+      "reply": "74 * 8 = 592  \n592 + 434 = 1026  \n1026 - 21 = 1005  \n\n**1005**",
+      "parsed": 1005,
+      "correct": true
+    },
+    {
+      "id": "q147",
+      "band": "nested",
+      "answer": 118,
+      "reply": "(45 + 17) * 5 - 64 * 3  \n= 62 * 5 - 192  \n= 310 - 192  \n= 118\n\n**118**",
+      "parsed": 118,
+      "correct": true
+    },
+    {
+      "id": "q148",
+      "band": "add-sub",
+      "answer": -257,
+      "reply": "-237",
+      "parsed": -237,
+      "correct": false
+    },
+    {
+      "id": "q149",
+      "band": "multiply",
+      "answer": 1035,
+      "reply": "1035",
+      "parsed": 1035,
+      "correct": true
+    },
+    {
+      "id": "q150",
+      "band": "mixed",
+      "answer": 1085,
+      "reply": "21 * 7 = 147  \n147 + 976 = 1123  \n1123 - 38 = 1085  \n\n**1085**",
+      "parsed": 1085,
+      "correct": true
+    },
+    {
+      "id": "q151",
+      "band": "nested",
+      "answer": 108,
+      "reply": "(18 + 43) * 4 - 68 * 2  \n= 61 * 4 - 136  \n= 244 - 136  \n= 108\n\n**108**",
+      "parsed": 108,
+      "correct": true
+    },
+    {
+      "id": "q152",
+      "band": "add-sub",
+      "answer": 586,
+      "reply": "447 + 666 = 1113  \n1113 - 527 = 586  \n\n**586**",
+      "parsed": 586,
+      "correct": true
+    },
+    {
+      "id": "q153",
+      "band": "multiply",
+      "answer": 4186,
+      "reply": "4186",
+      "parsed": 4186,
+      "correct": true
+    },
+    {
+      "id": "q154",
+      "band": "mixed",
+      "answer": 680,
+      "reply": "27 * 3 = 81  \n81 + 639 = 720  \n720 - 40 = 680  \n\n**680**",
+      "parsed": 680,
+      "correct": true
+    },
+    {
+      "id": "q155",
+      "band": "nested",
+      "answer": 314,
+      "reply": "(24 + 30) * 7 - 16 * 4  \n= 54 * 7 - 64  \n= 378 - 64  \n= 314\n\n**314**",
+      "parsed": 314,
+      "correct": true
+    },
+    {
+      "id": "q156",
+      "band": "add-sub",
+      "answer": -18,
+      "reply": "-18",
+      "parsed": -18,
+      "correct": true
+    },
+    {
+      "id": "q157",
+      "band": "multiply",
+      "answer": 4029,
+      "reply": "4029",
+      "parsed": 4029,
+      "correct": true
+    },
+    {
+      "id": "q158",
+      "band": "mixed",
+      "answer": 667,
+      "reply": "37 * 5 = 185  \n185 + 556 = 741  \n741 - 74 = 667  \n\n**667**",
+      "parsed": 667,
+      "correct": true
+    },
+    {
+      "id": "q159",
+      "band": "nested",
+      "answer": 788,
+      "reply": "(96 + 32) * 7 - 54 * 2  \n= 128 * 7 - 108  \n= 896 - 108  \n= 788\n\n**788**",
+      "parsed": 788,
+      "correct": true
+    },
+    {
+      "id": "q160",
+      "band": "add-sub",
+      "answer": 378,
+      "reply": "378",
+      "parsed": 378,
+      "correct": true
+    },
+    {
+      "id": "q161",
+      "band": "multiply",
+      "answer": 1064,
+      "reply": "1064",
+      "parsed": 1064,
+      "correct": true
+    },
+    {
+      "id": "q162",
+      "band": "mixed",
+      "answer": 880,
+      "reply": "81 * 4 = 324  \n324 + 626 = 950  \n950 - 70 = 880  \n\n**880**",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q163",
+      "band": "nested",
+      "answer": -320,
+      "reply": "(41 + 67) * 4 - 94 * 8  \n= 108 * 4 - 752  \n= 432 - 752  \n= -320\n\n**-320**",
+      "parsed": -320,
+      "correct": true
+    },
+    {
+      "id": "q164",
+      "band": "add-sub",
+      "answer": 719,
+      "reply": "719",
+      "parsed": 719,
+      "correct": true
+    },
+    {
+      "id": "q165",
+      "band": "multiply",
+      "answer": 4712,
+      "reply": "4712",
+      "parsed": 4712,
+      "correct": true
+    },
+    {
+      "id": "q166",
+      "band": "mixed",
+      "answer": 681,
+      "reply": "50 * 8 + 320 - 39 = 400 + 320 - 39 = 720 - 39 = 681\n\n681",
+      "parsed": 681,
+      "correct": true
+    },
+    {
+      "id": "q167",
+      "band": "nested",
+      "answer": 13,
+      "reply": "126",
+      "parsed": 126,
+      "correct": false
+    },
+    {
+      "id": "q168",
+      "band": "add-sub",
+      "answer": 880,
+      "reply": "880",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q169",
+      "band": "multiply",
+      "answer": 273,
+      "reply": "273",
+      "parsed": 273,
+      "correct": true
+    },
+    {
+      "id": "q170",
+      "band": "mixed",
+      "answer": 1024,
+      "reply": "91 * 8 = 728  \n728 + 361 = 1089  \n1089 - 65 = 1024  \n\n**1024**",
+      "parsed": 1024,
+      "correct": true
+    },
+    {
+      "id": "q171",
+      "band": "nested",
+      "answer": -572,
+      "reply": "-508",
+      "parsed": -508,
+      "correct": false
+    },
+    {
+      "id": "q172",
+      "band": "add-sub",
+      "answer": 823,
+      "reply": "991 + 618 = 1609  \n1609 - 786 = 823  \n\n**823**",
+      "parsed": 823,
+      "correct": true
+    },
+    {
+      "id": "q173",
+      "band": "multiply",
+      "answer": 4224,
+      "reply": "4224",
+      "parsed": 4224,
+      "correct": true
+    },
+    {
+      "id": "q174",
+      "band": "mixed",
+      "answer": 721,
+      "reply": "42 * 8 = 336  \n336 + 400 = 736  \n736 - 15 = 721  \n\n**721**",
+      "parsed": 721,
+      "correct": true
+    },
+    {
+      "id": "q175",
+      "band": "nested",
+      "answer": 109,
+      "reply": "(68 + 33) * 5 - 44 * 9  \n= 101 * 5 - 396  \n= 505 - 396  \n= 109\n\n**109**",
+      "parsed": 109,
+      "correct": true
+    },
+    {
+      "id": "q176",
+      "band": "add-sub",
+      "answer": 0,
+      "reply": "103 + 369 = 472  \n472 - 472 = 0  \n\n**0**",
+      "parsed": 0,
+      "correct": true
+    },
+    {
+      "id": "q177",
+      "band": "multiply",
+      "answer": 4428,
+      "reply": "4428",
+      "parsed": 4428,
+      "correct": true
+    },
+    {
+      "id": "q178",
+      "band": "mixed",
+      "answer": 294,
+      "reply": "52 * 4 = 208  \n208 + 135 = 343  \n343 - 49 = 294  \n\n**294**",
+      "parsed": 294,
+      "correct": true
+    },
+    {
+      "id": "q179",
+      "band": "nested",
+      "answer": 390,
+      "reply": "(37 + 55) * 5 - 10 * 7  \n= 92 * 5 - 70  \n= 460 - 70  \n= 390\n\n**390**",
+      "parsed": 390,
+      "correct": true
+    },
+    {
+      "id": "q180",
+      "band": "add-sub",
+      "answer": 89,
+      "reply": "490 + 185 = 675  \n675 - 586 = 89  \n\n**89**",
+      "parsed": 89,
+      "correct": true
+    },
+    {
+      "id": "q181",
+      "band": "multiply",
+      "answer": 3572,
+      "reply": "3572",
+      "parsed": 3572,
+      "correct": true
+    },
+    {
+      "id": "q182",
+      "band": "mixed",
+      "answer": 656,
+      "reply": "94 * 4 = 376  \n376 + 354 = 730  \n730 - 74 = 656  \n\n**656**",
+      "parsed": 656,
+      "correct": true
+    },
+    {
+      "id": "q183",
+      "band": "nested",
+      "answer": 133,
+      "reply": "(10 + 21) * 7 - 21 * 4  \n= 31 * 7 - 84  \n= 217 - 84  \n= 133\n\n**133**",
+      "parsed": 133,
+      "correct": true
+    },
+    {
+      "id": "q184",
+      "band": "add-sub",
+      "answer": 1067,
+      "reply": "509 + 700 = 1209  \n1209 - 142 = 1067  \n\n**1067**",
+      "parsed": 1067,
+      "correct": true
+    },
+    {
+      "id": "q185",
+      "band": "multiply",
+      "answer": 868,
+      "reply": "868",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q186",
+      "band": "mixed",
+      "answer": 950,
+      "reply": "49 * 5 = 245  \n245 + 744 = 989  \n989 - 39 = 950  \n\n**950**",
+      "parsed": 950,
+      "correct": true
+    },
+    {
+      "id": "q187",
+      "band": "nested",
+      "answer": 912,
+      "reply": "(20 + 84) * 11 - 29 * 8  \n= 104 * 11 - 232  \n= 1144 - 232  \n= 912\n\n**912**",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q188",
+      "band": "add-sub",
+      "answer": 478,
+      "reply": "882 + 433 = 1315\n\n1315 - 837 = 478\n\n**478**",
+      "parsed": 478,
+      "correct": true
+    },
+    {
+      "id": "q189",
+      "band": "multiply",
+      "answer": 2325,
+      "reply": "2325",
+      "parsed": 2325,
+      "correct": true
+    },
+    {
+      "id": "q190",
+      "band": "mixed",
+      "answer": 1017,
+      "reply": "47 * 8 = 376  \n376 + 733 = 1109  \n1109 - 92 = 1017  \n\n**1017**",
+      "parsed": 1017,
+      "correct": true
+    },
+    {
+      "id": "q191",
+      "band": "nested",
+      "answer": -247,
+      "reply": "(28 + 15) * 11 - 90 * 8  \n= 43 * 11 - 720  \n= 473 - 720  \n= -247\n\n**-247**",
+      "parsed": -247,
+      "correct": true
+    },
+    {
+      "id": "q192",
+      "band": "add-sub",
+      "answer": 737,
+      "reply": "637",
+      "parsed": 637,
+      "correct": false
+    },
+    {
+      "id": "q193",
+      "band": "multiply",
+      "answer": 2204,
+      "reply": "2204",
+      "parsed": 2204,
+      "correct": true
+    },
+    {
+      "id": "q194",
+      "band": "mixed",
+      "answer": 1236,
+      "reply": "78 * 9 = 702  \n702 + 616 = 1318  \n1318 - 82 = 1236  \n\n**1236**",
+      "parsed": 1236,
+      "correct": true
+    },
+    {
+      "id": "q195",
+      "band": "nested",
+      "answer": 823,
+      "reply": "1296",
+      "parsed": 1296,
+      "correct": false
+    },
+    {
+      "id": "q196",
+      "band": "add-sub",
+      "answer": 176,
+      "reply": "176",
+      "parsed": 176,
+      "correct": true
+    },
+    {
+      "id": "q197",
+      "band": "multiply",
+      "answer": 2697,
+      "reply": "2697",
+      "parsed": 2697,
+      "correct": true
+    },
+    {
+      "id": "q198",
+      "band": "mixed",
+      "answer": 589,
+      "reply": "57 * 3 = 171  \n171 + 485 = 656  \n656 - 67 = 589  \n\n**589**",
+      "parsed": 589,
+      "correct": true
+    },
+    {
+      "id": "q199",
+      "band": "nested",
+      "answer": -159,
+      "reply": "(81 + 16) * 3 - 90 * 5  \n= 97 * 3 - 450  \n= 291 - 450  \n= -159\n\n**-159**",
+      "parsed": -159,
+      "correct": true
+    }
+  ]
+}

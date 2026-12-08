@@ -1,0 +1,1641 @@
+{
+  "config": {
+    "name": "qwen3-1.7b-mlx-4bit",
+    "model": "Qwen/Qwen3-1.7B",
+    "quant": "4-bit",
+    "server": "mlx_lm.server",
+    "repo": null,
+    "local": "qwen3-1.7b-mlx-4bit"
+  },
+  "started": "2026-12-08T22:26:11+00:00",
+  "max_tokens": 384,
+  "concurrency": 8,
+  "n": 200,
+  "correct": 163,
+  "accuracy": 0.815,
+  "ci95": [
+    0.7554281794988185,
+    0.8626988367726394
+  ],
+  "by_band": {
+    "add-sub": {
+      "correct": 20,
+      "n": 50
+    },
+    "multiply": {
+      "correct": 43,
+      "n": 50
+    },
+    "mixed": {
+      "correct": 50,
+      "n": 50
+    },
+    "nested": {
+      "correct": 50,
+      "n": 50
+    }
+  },
+  "stage_wall_s": 23.374964999999065,
+  "rows": [
+    {
+      "id": "q000",
+      "band": "add-sub",
+      "answer": 181,
+      "reply": "431 + 254 - 504 = 199\n\nFinal answer: 199",
+      "parsed": 199,
+      "correct": false
+    },
+    {
+      "id": "q001",
+      "band": "multiply",
+      "answer": 1710,
+      "reply": "95 * 18 = 1710\n\nFinal answer: 1710",
+      "parsed": 1710,
+      "correct": true
+    },
+    {
+      "id": "q002",
+      "band": "mixed",
+      "answer": 806,
+      "reply": "20 * 9 + 648 - 22  \n= 180 + 648 - 22  \n= 828 - 22  \n= 806\n\nFinal answer: 806",
+      "parsed": 806,
+      "correct": true
+    },
+    {
+      "id": "q003",
+      "band": "nested",
+      "answer": 50,
+      "reply": "First, compute the expression step by step:\n\n1. $ 56 + 84 = 140 $\n2. $ 140 \\times 3 = 420 $\n3. $ 74 \\times 5 = 370 $\n4. $ 420 - 370 = 50 $\n\nFinal answer: $ \\boxed{50} $",
+      "parsed": 50,
+      "correct": true
+    },
+    {
+      "id": "q004",
+      "band": "add-sub",
+      "answer": -218,
+      "reply": "138 + 188 - 544 = 226 - 544 = -318\n\nFinal answer: -318",
+      "parsed": -318,
+      "correct": false
+    },
+    {
+      "id": "q005",
+      "band": "multiply",
+      "answer": 1300,
+      "reply": "65 * 20 = 1300\n\nFinal answer: 1300",
+      "parsed": 1300,
+      "correct": true
+    },
+    {
+      "id": "q006",
+      "band": "mixed",
+      "answer": 723,
+      "reply": "First, compute step by step:\n\n1. $41 \\times 3 = 123$\n2. $123 + 664 = 787$\n3. $787 - 64 = 723$\n\nFinal answer: $723$",
+      "parsed": 723,
+      "correct": true
+    },
+    {
+      "id": "q007",
+      "band": "nested",
+      "answer": 320,
+      "reply": "First, compute the expression step by step:\n\n1. $17 + 82 = 99$\n2. $99 \\times 4 = 396$\n3. $38 \\times 2 = 76$\n4. $396 - 76 = 320$\n\nFinal answer: $320$",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q008",
+      "band": "add-sub",
+      "answer": 883,
+      "reply": "690 + 699 - 506 = 885\n\nFinal answer: 885",
+      "parsed": 885,
+      "correct": false
+    },
+    {
+      "id": "q009",
+      "band": "multiply",
+      "answer": 720,
+      "reply": "18 * 40 = 720\n\nFinal answer: 720",
+      "parsed": 720,
+      "correct": true
+    },
+    {
+      "id": "q010",
+      "band": "mixed",
+      "answer": 1064,
+      "reply": "16 * 7 = 112  \n112 + 979 = 1091  \n1091 - 27 = 1064  \n\nFinal answer: 1064",
+      "parsed": 1064,
+      "correct": true
+    },
+    {
+      "id": "q011",
+      "band": "nested",
+      "answer": 313,
+      "reply": "First, compute the values inside the parentheses:\n\n- $47 + 63 = 110$\n\nNow substitute back into the expression:\n\n$110 \\times 5 - 79 \\times 3$\n\nCompute each multiplication:\n\n- $110 \\times 5 = 550$\n- $79 \\times 3 = 237$\n\nNow subtract:\n\n$550 - 237 = 313$\n\nFinal answer: $\\boxed{313}$",
+      "parsed": 313,
+      "correct": true
+    },
+    {
+      "id": "q012",
+      "band": "add-sub",
+      "answer": 426,
+      "reply": "684 + 415 - 673 = 426\n\nFinal answer: 426",
+      "parsed": 426,
+      "correct": true
+    },
+    {
+      "id": "q013",
+      "band": "multiply",
+      "answer": 3465,
+      "reply": "99 * 35 = 3465\n\nFinal answer: 3465",
+      "parsed": 3465,
+      "correct": true
+    },
+    {
+      "id": "q014",
+      "band": "mixed",
+      "answer": 761,
+      "reply": "24 * 7 + 684 - 91\n\nFirst, compute each part:\n\n- 24 * 7 = 168  \n- 168 + 684 = 852  \n- 852 - 91 = 761\n\nFinal answer: **761**",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q015",
+      "band": "nested",
+      "answer": 124,
+      "reply": "First, compute the expression step by step:\n\n1. $ 34 + 57 = 91 $\n2. $ 91 \\times 4 = 364 $\n3. $ 80 \\times 3 = 240 $\n4. $ 364 - 240 = 124 $\n\nFinal answer: $ \\boxed{124} $",
+      "parsed": 124,
+      "correct": true
+    },
+    {
+      "id": "q016",
+      "band": "add-sub",
+      "answer": 105,
+      "reply": "677 + 161 - 733 = 269\n\nFinal answer: 269",
+      "parsed": 269,
+      "correct": false
+    },
+    {
+      "id": "q017",
+      "band": "multiply",
+      "answer": 2850,
+      "reply": "38 * 75 = 2850\n\nFinal answer: 2850",
+      "parsed": 2850,
+      "correct": true
+    },
+    {
+      "id": "q018",
+      "band": "mixed",
+      "answer": 1173,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $ 98 \\times 7 = 686 $\n2. $ 686 + 537 = 1223 $\n3. $ 1223 - 50 = 1173 $\n\nFinal answer: $ \\boxed{1173} $",
+      "parsed": 1173,
+      "correct": true
+    },
+    {
+      "id": "q019",
+      "band": "nested",
+      "answer": 1194,
+      "reply": "First, compute the expression step by step:\n\n1. $69 + 84 = 153$\n2. $153 \\times 10 = 1530$\n3. $56 \\times 6 = 336$\n4. $1530 - 336 = 1194$\n\nFinal answer: $\\boxed{1194}$",
+      "parsed": 1194,
+      "correct": true
+    },
+    {
+      "id": "q020",
+      "band": "add-sub",
+      "answer": 983,
+      "reply": "354 + 913 - 284 = 983\n\nFinal answer: 983",
+      "parsed": 983,
+      "correct": true
+    },
+    {
+      "id": "q021",
+      "band": "multiply",
+      "answer": 946,
+      "reply": "43 * 22 = 946\n\nFinal answer: 946",
+      "parsed": 946,
+      "correct": true
+    },
+    {
+      "id": "q022",
+      "band": "mixed",
+      "answer": 984,
+      "reply": "First, compute step by step:\n\n1. $84 \\times 5 = 420$\n2. $420 + 637 = 1057$\n3. $1057 - 73 = 984$\n\nFinal answer: $984$",
+      "parsed": 984,
+      "correct": true
+    },
+    {
+      "id": "q023",
+      "band": "nested",
+      "answer": 579,
+      "reply": "First, compute the values inside the parentheses:\n\n$53 + 67 = 120$\n\nNow substitute back into the expression:\n\n$120 \\times 7 - 87 \\times 3$\n\nCompute each part:\n\n$120 \\times 7 = 840$\n\n$87 \\times 3 = 261$\n\nNow subtract:\n\n$840 - 261 = 579$\n\nFinal answer: $\\boxed{579}$",
+      "parsed": 579,
+      "correct": true
+    },
+    {
+      "id": "q024",
+      "band": "add-sub",
+      "answer": 316,
+      "reply": "220 + 624 - 528 = 326\n\nFinal answer: 326",
+      "parsed": 326,
+      "correct": false
+    },
+    {
+      "id": "q025",
+      "band": "multiply",
+      "answer": 1815,
+      "reply": "33 * 55 = 1815\n\nFinal answer: 1815",
+      "parsed": 1815,
+      "correct": true
+    },
+    {
+      "id": "q026",
+      "band": "mixed",
+      "answer": 696,
+      "reply": "30 * 6 + 531 - 15\n\nFirst, compute step by step:\n\n- $ 30 \\times 6 = 180 $\n- $ 180 + 531 = 711 $\n- $ 711 - 15 = 696 $\n\nFinal answer: $ \\boxed{696} $",
+      "parsed": 696,
+      "correct": true
+    },
+    {
+      "id": "q027",
+      "band": "nested",
+      "answer": 673,
+      "reply": "First, compute the values inside the parentheses:\n\n- $ 95 + 19 = 114 $\n- $ 83 \\times 7 = 581 $\n\nNow substitute and compute:\n\n$$\n114 \\times 11 - 581\n$$\n\nCompute $ 114 \\times 11 $:\n\n- $ 114 \\times 10 = 1140 $\n- $ 114 \\times 1 = 114 $\n- $ 1140 + 114 = 1254 $\n\nNow subtract:\n\n$$\n1254 - 581 = 673\n$$\n\nFinal answer:  \n$$\n\\boxed{673}\n$$",
+      "parsed": 673,
+      "correct": true
+    },
+    {
+      "id": "q028",
+      "band": "add-sub",
+      "answer": 801,
+      "reply": "448 + 811 - 458 = 1101\n\n**Final answer: 1101**",
+      "parsed": 1101,
+      "correct": false
+    },
+    {
+      "id": "q029",
+      "band": "multiply",
+      "answer": 6600,
+      "reply": "88 * 75 = 6600\n\nFinal answer: 6600",
+      "parsed": 6600,
+      "correct": true
+    },
+    {
+      "id": "q030",
+      "band": "mixed",
+      "answer": 1314,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $85 \\times 9 = 765$\n2. $765 + 567 = 1332$\n3. $1332 - 18 = 1314$\n\nFinal answer:  \n$$\n\\boxed{1314}\n$$",
+      "parsed": 1314,
+      "correct": true
+    },
+    {
+      "id": "q031",
+      "band": "nested",
+      "answer": 353,
+      "reply": "First, compute the expression step by step:\n\n1. $21 + 44 = 65$\n2. $65 \\times 10 = 650$\n3. $99 \\times 3 = 297$\n4. $650 - 297 = 353$\n\nFinal answer: $353$",
+      "parsed": 353,
+      "correct": true
+    },
+    {
+      "id": "q032",
+      "band": "add-sub",
+      "answer": 192,
+      "reply": "162 + 848 - 818 = 162 + 848 = 1010; 1010 - 818 = 192\n\nFinal answer: 192",
+      "parsed": 192,
+      "correct": true
+    },
+    {
+      "id": "q033",
+      "band": "multiply",
+      "answer": 4794,
+      "reply": "51 * 94 = 4734\n\nFinal answer: 4734",
+      "parsed": 4734,
+      "correct": false
+    },
+    {
+      "id": "q034",
+      "band": "mixed",
+      "answer": 1546,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $84 \\times 8 = 672$\n2. $672 + 941 = 1613$\n3. $1613 - 67 = 1546$\n\nFinal answer:  \n$$\n\\boxed{1546}\n$$",
+      "parsed": 1546,
+      "correct": true
+    },
+    {
+      "id": "q035",
+      "band": "nested",
+      "answer": 732,
+      "reply": "First, compute the expression step by step:\n\n1. $46 + 59 = 105$\n2. $105 \\times 8 = 840$\n3. $12 \\times 9 = 108$\n4. $840 - 108 = 732$\n\nFinal answer: $\\boxed{732}$",
+      "parsed": 732,
+      "correct": true
+    },
+    {
+      "id": "q036",
+      "band": "add-sub",
+      "answer": 10,
+      "reply": "463 + 272 - 725 = 220\n\n**Final answer: 220**",
+      "parsed": 220,
+      "correct": false
+    },
+    {
+      "id": "q037",
+      "band": "multiply",
+      "answer": 1950,
+      "reply": "26 * 75 = 1950\n\nFinal answer: 1950",
+      "parsed": 1950,
+      "correct": true
+    },
+    {
+      "id": "q038",
+      "band": "mixed",
+      "answer": 912,
+      "reply": "18 * 4 + 886 - 46\n\nFirst, compute step by step:\n\n18 * 4 = 72\n\nNow substitute:\n\n72 + 886 - 46\n\n72 + 886 = 958\n\n958 - 46 = 912\n\nFinal answer: 912",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q039",
+      "band": "nested",
+      "answer": 63,
+      "reply": "First, compute the expression step by step:\n\n1. $26 + 41 = 67$\n2. $67 \\times 9 = 603$\n3. $60 \\times 9 = 540$\n4. $603 - 540 = 63$\n\nFinal answer: $\\boxed{63}$",
+      "parsed": 63,
+      "correct": true
+    },
+    {
+      "id": "q040",
+      "band": "add-sub",
+      "answer": -107,
+      "reply": "182 + 270 - 559 = 352 - 559 = -197\n\nFinal answer: -197",
+      "parsed": -197,
+      "correct": false
+    },
+    {
+      "id": "q041",
+      "band": "multiply",
+      "answer": 5166,
+      "reply": "63 * 82 = 5106\n\nFinal answer: 5106",
+      "parsed": 5106,
+      "correct": false
+    },
+    {
+      "id": "q042",
+      "band": "mixed",
+      "answer": 1057,
+      "reply": "First, compute step by step:\n\n1. $46 \\times 4 = 184$\n2. $184 + 938 = 1122$\n3. $1122 - 65 = 1057$\n\nFinal answer: $1057$",
+      "parsed": 1057,
+      "correct": true
+    },
+    {
+      "id": "q043",
+      "band": "nested",
+      "answer": 685,
+      "reply": "First, compute the expression step by step:\n\n1. $ (80 + 45) = 125 $\n2. $ 125 \\times 9 = 1125 $\n3. $ 55 \\times 8 = 440 $\n4. $ 1125 - 440 = 685 $\n\nFinal answer: $ \\boxed{685} $",
+      "parsed": 685,
+      "correct": true
+    },
+    {
+      "id": "q044",
+      "band": "add-sub",
+      "answer": 406,
+      "reply": "336 + 254 - 184 = 406\n\nFinal answer: 406",
+      "parsed": 406,
+      "correct": true
+    },
+    {
+      "id": "q045",
+      "band": "multiply",
+      "answer": 1054,
+      "reply": "34 * 31 = 1054\n\nFinal answer: 1054",
+      "parsed": 1054,
+      "correct": true
+    },
+    {
+      "id": "q046",
+      "band": "mixed",
+      "answer": 647,
+      "reply": "40 * 8 + 338 - 11\n\nFirst, compute the multiplication:\n40 * 8 = 320\n\nNow substitute:\n320 + 338 - 11\n\nAdd 320 and 338:\n320 + 338 = 658\n\nNow subtract 11:\n658 - 11 = 647\n\nFinal answer: 647",
+      "parsed": 647,
+      "correct": true
+    },
+    {
+      "id": "q047",
+      "band": "nested",
+      "answer": 527,
+      "reply": "First, compute the expression step by step:\n\n1. $72 + 85 = 157$\n2. $157 \\times 5 = 785$\n3. $43 \\times 6 = 258$\n4. $785 - 258 = 527$\n\nFinal answer: $\\boxed{527}$",
+      "parsed": 527,
+      "correct": true
+    },
+    {
+      "id": "q048",
+      "band": "add-sub",
+      "answer": -176,
+      "reply": "104 + 249 - 529 = 104 + 249 = 353; 353 - 529 = -176\n\n-176\n\n**Final Answer:** -176",
+      "parsed": -176,
+      "correct": true
+    },
+    {
+      "id": "q049",
+      "band": "multiply",
+      "answer": 4720,
+      "reply": "80 * 59 = 4720\n\nFinal answer: 4720",
+      "parsed": 4720,
+      "correct": true
+    },
+    {
+      "id": "q050",
+      "band": "mixed",
+      "answer": 1023,
+      "reply": "First, compute step by step:\n\n1. $89 \\times 7 = 623$\n2. $623 + 426 = 1049$\n3. $1049 - 26 = 1023$\n\nFinal answer: $1023$",
+      "parsed": 1023,
+      "correct": true
+    },
+    {
+      "id": "q051",
+      "band": "nested",
+      "answer": 1890,
+      "reply": "First, compute the expression step by step:\n\n1. $ 98 + 75 = 173 $\n2. $ 173 \\times 12 = 2076 $\n3. $ 93 \\times 2 = 186 $\n4. $ 2076 - 186 = 1890 $\n\nFinal answer: $ \\boxed{1890} $",
+      "parsed": 1890,
+      "correct": true
+    },
+    {
+      "id": "q052",
+      "band": "add-sub",
+      "answer": 660,
+      "reply": "567 + 991 - 898 = 860\n\nFinal answer: 860",
+      "parsed": 860,
+      "correct": false
+    },
+    {
+      "id": "q053",
+      "band": "multiply",
+      "answer": 8217,
+      "reply": "99 * 83 = 8217\n\nFinal answer: 8217",
+      "parsed": 8217,
+      "correct": true
+    },
+    {
+      "id": "q054",
+      "band": "mixed",
+      "answer": 814,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $61 \\times 6 = 366$\n2. $366 + 508 = 874$\n3. $874 - 60 = 814$\n\nFinal answer: $814$",
+      "parsed": 814,
+      "correct": true
+    },
+    {
+      "id": "q055",
+      "band": "nested",
+      "answer": 761,
+      "reply": "First, compute the expression step by step:\n\n1. $23 + 71 = 94$\n2. $94 \\times 9 = 846$\n3. $17 \\times 5 = 85$\n4. $846 - 85 = 761$\n\nFinal answer: $\\boxed{761}$",
+      "parsed": 761,
+      "correct": true
+    },
+    {
+      "id": "q056",
+      "band": "add-sub",
+      "answer": -70,
+      "reply": "168 + 313 - 551 = 281\n\nFinal answer: 281",
+      "parsed": 281,
+      "correct": false
+    },
+    {
+      "id": "q057",
+      "band": "multiply",
+      "answer": 832,
+      "reply": "32 * 26 = 832\n\nFinal answer: 832",
+      "parsed": 832,
+      "correct": true
+    },
+    {
+      "id": "q058",
+      "band": "mixed",
+      "answer": 508,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $54 \\times 7 = 378$\n2. $378 + 153 = 531$\n3. $531 - 23 = 508$\n\nFinal answer: $508$",
+      "parsed": 508,
+      "correct": true
+    },
+    {
+      "id": "q059",
+      "band": "nested",
+      "answer": 226,
+      "reply": "First, compute the expression step by step:\n\n1. $ (10 + 82) = 92 $\n2. $ 92 \\times 5 = 460 $\n3. $ 78 \\times 3 = 234 $\n4. $ 460 - 234 = 226 $\n\nFinal answer: $ \\boxed{226} $",
+      "parsed": 226,
+      "correct": true
+    },
+    {
+      "id": "q060",
+      "band": "add-sub",
+      "answer": 1074,
+      "reply": "472 + 728 - 126 = 1200\n\nFinal answer: 1200",
+      "parsed": 1200,
+      "correct": false
+    },
+    {
+      "id": "q061",
+      "band": "multiply",
+      "answer": 798,
+      "reply": "21 * 38 = 818\n\nFinal answer: 818",
+      "parsed": 818,
+      "correct": false
+    },
+    {
+      "id": "q062",
+      "band": "mixed",
+      "answer": 695,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $89 \\times 6 = 534$\n2. $534 + 252 = 786$\n3. $786 - 91 = 695$\n\nFinal answer: $695$",
+      "parsed": 695,
+      "correct": true
+    },
+    {
+      "id": "q063",
+      "band": "nested",
+      "answer": 648,
+      "reply": "First, compute the expression step by step:\n\n1. $ 42 + 54 = 96 $\n2. $ 96 \\times 12 = 1152 $\n3. $ 56 \\times 9 = 504 $\n4. $ 1152 - 504 = 648 $\n\nFinal answer: $ \\boxed{648} $",
+      "parsed": 648,
+      "correct": true
+    },
+    {
+      "id": "q064",
+      "band": "add-sub",
+      "answer": -526,
+      "reply": "225 + 218 = 443  \n443 - 969 = -526  \n\nFinal answer: -526",
+      "parsed": -526,
+      "correct": true
+    },
+    {
+      "id": "q065",
+      "band": "multiply",
+      "answer": 5254,
+      "reply": "74 * 71 = 5254\n\nFinal answer: 5254",
+      "parsed": 5254,
+      "correct": true
+    },
+    {
+      "id": "q066",
+      "band": "mixed",
+      "answer": 831,
+      "reply": "First, compute step by step:\n\n1. $72 \\times 6 = 432$\n2. $432 + 419 = 851$\n3. $851 - 20 = 831$\n\nFinal answer: $831$",
+      "parsed": 831,
+      "correct": true
+    },
+    {
+      "id": "q067",
+      "band": "nested",
+      "answer": 21,
+      "reply": "First, compute the values inside the parentheses:\n\n- $28 + 23 = 51$\n\nNow substitute back into the expression:\n\n$$\n51 \\times 8 - 43 \\times 9\n$$\n\nCompute each multiplication:\n\n- $51 \\times 8 = 408$\n- $43 \\times 9 = 387$\n\nNow subtract:\n\n$$\n408 - 387 = 21\n$$\n\nFinal answer: $\\boxed{21}$",
+      "parsed": 21,
+      "correct": true
+    },
+    {
+      "id": "q068",
+      "band": "add-sub",
+      "answer": 1491,
+      "reply": "948 + 808 - 265 = 1501\n\nFinal answer: 1501",
+      "parsed": 1501,
+      "correct": false
+    },
+    {
+      "id": "q069",
+      "band": "multiply",
+      "answer": 1092,
+      "reply": "78 * 14 = 1092\n\nFinal answer: 1092",
+      "parsed": 1092,
+      "correct": true
+    },
+    {
+      "id": "q070",
+      "band": "mixed",
+      "answer": 701,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $ 37 \\times 7 = 259 $\n2. $ 259 + 470 = 729 $\n3. $ 729 - 28 = 701 $\n\nFinal answer: $ \\boxed{701} $",
+      "parsed": 701,
+      "correct": true
+    },
+    {
+      "id": "q071",
+      "band": "nested",
+      "answer": 69,
+      "reply": "First, compute the expression step by step:\n\n1. $ 98 + 79 = 177 $\n2. $ 177 \\times 3 = 531 $\n3. $ 77 \\times 6 = 462 $\n4. $ 531 - 462 = 69 $\n\nFinal answer: $ \\boxed{69} $",
+      "parsed": 69,
+      "correct": true
+    },
+    {
+      "id": "q072",
+      "band": "add-sub",
+      "answer": 1549,
+      "reply": "758 + 984 - 193 = 8509\n\n**Final answer: 8509**",
+      "parsed": 8509,
+      "correct": false
+    },
+    {
+      "id": "q073",
+      "band": "multiply",
+      "answer": 3510,
+      "reply": "45 * 78 = 3510\n\nFinal answer: 3510",
+      "parsed": 3510,
+      "correct": true
+    },
+    {
+      "id": "q074",
+      "band": "mixed",
+      "answer": 654,
+      "reply": "First, compute step by step:\n\n1. $57 \\times 4 = 228$\n2. $228 + 464 = 692$\n3. $692 - 38 = 654$\n\nFinal answer: $654$",
+      "parsed": 654,
+      "correct": true
+    },
+    {
+      "id": "q075",
+      "band": "nested",
+      "answer": 1467,
+      "reply": "First, compute the expression step by step:\n\n1. $78 + 79 = 157$\n2. $157 \\times 11 = 1727$\n3. $52 \\times 5 = 260$\n4. $1727 - 260 = 1467$\n\nFinal answer: $\\boxed{1467}$",
+      "parsed": 1467,
+      "correct": true
+    },
+    {
+      "id": "q076",
+      "band": "add-sub",
+      "answer": 750,
+      "reply": "727 + 930 - 907 = 850\n\nFinal answer: 850",
+      "parsed": 850,
+      "correct": false
+    },
+    {
+      "id": "q077",
+      "band": "multiply",
+      "answer": 1512,
+      "reply": "36 * 42 = 1512\n\nFinal answer: 1512",
+      "parsed": 1512,
+      "correct": true
+    },
+    {
+      "id": "q078",
+      "band": "mixed",
+      "answer": 1379,
+      "reply": "First, compute step by step:\n\n1. $62 \\times 8 = 496$\n2. $496 + 922 = 1418$\n3. $1418 - 39 = 1379$\n\nFinal answer: $1379$",
+      "parsed": 1379,
+      "correct": true
+    },
+    {
+      "id": "q079",
+      "band": "nested",
+      "answer": 1000,
+      "reply": "First, compute the expression step by step:\n\n1. $ 35 + 76 = 111 $\n2. $ 111 \\times 10 = 1110 $\n3. $ 55 \\times 2 = 110 $\n4. $ 1110 - 110 = 1000 $\n\nFinal answer: $ \\boxed{1000} $",
+      "parsed": 1000,
+      "correct": true
+    },
+    {
+      "id": "q080",
+      "band": "add-sub",
+      "answer": 651,
+      "reply": "128 + 909 - 386 = 641\n\nFinal answer: 641",
+      "parsed": 641,
+      "correct": false
+    },
+    {
+      "id": "q081",
+      "band": "multiply",
+      "answer": 3240,
+      "reply": "72 * 45 = 3240\n\nFinal answer: 3240",
+      "parsed": 3240,
+      "correct": true
+    },
+    {
+      "id": "q082",
+      "band": "mixed",
+      "answer": 945,
+      "reply": "First, compute step by step:\n\n1. $ 35 \\times 8 = 280 $\n2. $ 280 + 719 = 999 $\n3. $ 999 - 54 = 945 $\n\nFinal answer: $ \\boxed{945} $",
+      "parsed": 945,
+      "correct": true
+    },
+    {
+      "id": "q083",
+      "band": "nested",
+      "answer": 868,
+      "reply": "First, compute the expression step by step:\n\n1. $67 + 54 = 121$\n2. $121 \\times 8 = 968$\n3. $20 \\times 5 = 100$\n4. $968 - 100 = 868$\n\nFinal answer: $\\boxed{868}$",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q084",
+      "band": "add-sub",
+      "answer": -45,
+      "reply": "204 + 332 - 581 = 436 - 581 = -145\n\nFinal answer: -145",
+      "parsed": -145,
+      "correct": false
+    },
+    {
+      "id": "q085",
+      "band": "multiply",
+      "answer": 2035,
+      "reply": "37 * 55 = 2035\n\nFinal answer: 2035",
+      "parsed": 2035,
+      "correct": true
+    },
+    {
+      "id": "q086",
+      "band": "mixed",
+      "answer": 873,
+      "reply": "First, compute step by step:\n\n1. $ 37 \\times 6 = 222 $\n2. $ 222 + 739 = 961 $\n3. $ 961 - 88 = 873 $\n\nFinal answer: $ \\boxed{873} $",
+      "parsed": 873,
+      "correct": true
+    },
+    {
+      "id": "q087",
+      "band": "nested",
+      "answer": 372,
+      "reply": "First, compute the expression step by step:\n\n1. $ (10 + 71) = 81 $\n2. $ 81 \\times 8 = 648 $\n3. $ 92 \\times 3 = 276 $\n4. $ 648 - 276 = 372 $\n\nFinal answer: $ \\boxed{372} $",
+      "parsed": 372,
+      "correct": true
+    },
+    {
+      "id": "q088",
+      "band": "add-sub",
+      "answer": 1508,
+      "reply": "954 + 776 = 1730  \n1730 - 222 = 1508  \n\nFinal answer: 1508",
+      "parsed": 1508,
+      "correct": true
+    },
+    {
+      "id": "q089",
+      "band": "multiply",
+      "answer": 2257,
+      "reply": "61 * 37 = 2257\n\nFinal answer: 2257",
+      "parsed": 2257,
+      "correct": true
+    },
+    {
+      "id": "q090",
+      "band": "mixed",
+      "answer": 741,
+      "reply": "First, compute step by step:\n\n1. $72 \\times 4 = 288$\n2. $288 + 544 = 832$\n3. $832 - 91 = 741$\n\nFinal answer: $741$",
+      "parsed": 741,
+      "correct": true
+    },
+    {
+      "id": "q091",
+      "band": "nested",
+      "answer": 105,
+      "reply": "First, compute the expression step by step:\n\n1. $52 + 21 = 73$\n2. $73 \\times 9 = 657$\n3. $69 \\times 8 = 552$\n4. $657 - 552 = 105$\n\nFinal answer: $\\boxed{105}$",
+      "parsed": 105,
+      "correct": true
+    },
+    {
+      "id": "q092",
+      "band": "add-sub",
+      "answer": 205,
+      "reply": "861 + 186 - 842 = 2000 - 842 = 1158\n\nFinal answer: 1158",
+      "parsed": 1158,
+      "correct": false
+    },
+    {
+      "id": "q093",
+      "band": "multiply",
+      "answer": 1056,
+      "reply": "32 * 33 = 1056\n\nFinal answer: 1056",
+      "parsed": 1056,
+      "correct": true
+    },
+    {
+      "id": "q094",
+      "band": "mixed",
+      "answer": 250,
+      "reply": "27 * 3 = 81  \n81 + 254 = 335  \n335 - 85 = 250  \n\nFinal answer: 250",
+      "parsed": 250,
+      "correct": true
+    },
+    {
+      "id": "q095",
+      "band": "nested",
+      "answer": 18,
+      "reply": "First, compute the expression step by step:\n\n1. $69 + 93 = 162$\n2. $162 \\times 5 = 810$\n3. $88 \\times 9 = 792$\n4. $810 - 792 = 18$\n\nFinal answer: $\\boxed{18}$",
+      "parsed": 18,
+      "correct": true
+    },
+    {
+      "id": "q096",
+      "band": "add-sub",
+      "answer": 972,
+      "reply": "773 + 458 - 259 = 972\n\nFinal answer: 972",
+      "parsed": 972,
+      "correct": true
+    },
+    {
+      "id": "q097",
+      "band": "multiply",
+      "answer": 6724,
+      "reply": "82 * 82 = 6724\n\nFinal answer: 6724",
+      "parsed": 6724,
+      "correct": true
+    },
+    {
+      "id": "q098",
+      "band": "mixed",
+      "answer": 102,
+      "reply": "27 * 3 + 114 - 93  \n= 81 + 114 - 93  \n= 195 - 93  \n= 102  \n\nFinal answer: 102",
+      "parsed": 102,
+      "correct": true
+    },
+    {
+      "id": "q099",
+      "band": "nested",
+      "answer": 175,
+      "reply": "First, compute the expression step by step:\n\n1. $23 + 77 = 100$\n2. $100 * 5 = 500$\n3. $65 * 5 = 325$\n4. $500 - 325 = 175$\n\nFinal answer: $175$",
+      "parsed": 175,
+      "correct": true
+    },
+    {
+      "id": "q100",
+      "band": "add-sub",
+      "answer": 1623,
+      "reply": "945 + 994 - 316 = 1623\n\nFinal answer: 1623",
+      "parsed": 1623,
+      "correct": true
+    },
+    {
+      "id": "q101",
+      "band": "multiply",
+      "answer": 660,
+      "reply": "15 * 44 = 660\n\nFinal answer: 660",
+      "parsed": 660,
+      "correct": true
+    },
+    {
+      "id": "q102",
+      "band": "mixed",
+      "answer": 763,
+      "reply": "First, compute step by step:\n\n1. $ 38 \\times 5 = 190 $\n2. $ 190 + 613 = 803 $\n3. $ 803 - 40 = 763 $\n\nFinal answer: $ \\boxed{763} $",
+      "parsed": 763,
+      "correct": true
+    },
+    {
+      "id": "q103",
+      "band": "nested",
+      "answer": 320,
+      "reply": "First, compute the expression step by step:\n\n1. $85 + 51 = 136$\n2. $136 \\times 7 = 952$\n3. $79 \\times 8 = 632$\n4. $952 - 632 = 320$\n\nFinal answer: $\\boxed{320}$",
+      "parsed": 320,
+      "correct": true
+    },
+    {
+      "id": "q104",
+      "band": "add-sub",
+      "answer": 1026,
+      "reply": "954 + 234 - 162 = 1026\n\nFinal answer: 1026",
+      "parsed": 1026,
+      "correct": true
+    },
+    {
+      "id": "q105",
+      "band": "multiply",
+      "answer": 3990,
+      "reply": "57 * 70 = 3990\n\nFinal answer: 3990",
+      "parsed": 3990,
+      "correct": true
+    },
+    {
+      "id": "q106",
+      "band": "mixed",
+      "answer": 1523,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $ 95 \\times 7 = 665 $\n2. $ 665 + 934 = 1599 $\n3. $ 1599 - 76 = 1523 $\n\nFinal answer: $ \\boxed{1523} $",
+      "parsed": 1523,
+      "correct": true
+    },
+    {
+      "id": "q107",
+      "band": "nested",
+      "answer": 373,
+      "reply": "First, compute the expression step by step:\n\n1. $63 + 74 = 137$\n2. $137 \\times 5 = 685$\n3. $78 \\times 4 = 312$\n4. $685 - 312 = 373$\n\nFinal answer: $\\boxed{373}$",
+      "parsed": 373,
+      "correct": true
+    },
+    {
+      "id": "q108",
+      "band": "add-sub",
+      "answer": 1139,
+      "reply": "636 + 622 - 119 = 1149\n\nFinal answer: 1149",
+      "parsed": 1149,
+      "correct": false
+    },
+    {
+      "id": "q109",
+      "band": "multiply",
+      "answer": 2380,
+      "reply": "68 * 35 = 2380\n\nFinal answer: 2380",
+      "parsed": 2380,
+      "correct": true
+    },
+    {
+      "id": "q110",
+      "band": "mixed",
+      "answer": 1129,
+      "reply": "First, compute step by step:\n\n1. $88 \\times 3 = 264$\n2. $264 + 894 = 1158$\n3. $1158 - 29 = 1129$\n\nFinal answer:  \n$\\boxed{1129}$",
+      "parsed": 1129,
+      "correct": true
+    },
+    {
+      "id": "q111",
+      "band": "nested",
+      "answer": 333,
+      "reply": "First, compute the expression step by step:\n\n1. $ (32 + 28) = 60 $\n2. $ 60 \\times 10 = 600 $\n3. $ 89 \\times 3 = 267 $\n4. $ 600 - 267 = 333 $\n\nFinal answer: $ \\boxed{333} $",
+      "parsed": 333,
+      "correct": true
+    },
+    {
+      "id": "q112",
+      "band": "add-sub",
+      "answer": 399,
+      "reply": "669 + 163 - 433 = 400\n\nFinal answer: 400",
+      "parsed": 400,
+      "correct": false
+    },
+    {
+      "id": "q113",
+      "band": "multiply",
+      "answer": 7722,
+      "reply": "99 * 78 = 7722\n\nFinal answer: 7722",
+      "parsed": 7722,
+      "correct": true
+    },
+    {
+      "id": "q114",
+      "band": "mixed",
+      "answer": 1117,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $78 \\times 7 = 546$\n2. $546 + 594 = 1140$\n3. $1140 - 23 = 1117$\n\nFinal answer:  \n$$\n\\boxed{1117}\n$$",
+      "parsed": 1117,
+      "correct": true
+    },
+    {
+      "id": "q115",
+      "band": "nested",
+      "answer": 384,
+      "reply": "First, compute the expression step by step:\n\n1. $81 + 17 = 98$\n2. $98 \\times 6 = 588$\n3. $34 \\times 6 = 204$\n4. $588 - 204 = 384$\n\nFinal answer: $\\boxed{384}$",
+      "parsed": 384,
+      "correct": true
+    },
+    {
+      "id": "q116",
+      "band": "add-sub",
+      "answer": 833,
+      "reply": "143 + 890 - 200 = 833\n\nFinal answer: 833",
+      "parsed": 833,
+      "correct": true
+    },
+    {
+      "id": "q117",
+      "band": "multiply",
+      "answer": 5244,
+      "reply": "76 * 69 = 5124\n\nFinal answer: 5124",
+      "parsed": 5124,
+      "correct": false
+    },
+    {
+      "id": "q118",
+      "band": "mixed",
+      "answer": 1106,
+      "reply": "First, compute step by step:\n\n1. $82 \\times 3 = 246$\n2. $246 + 878 = 1124$\n3. $1124 - 18 = 1106$\n\nFinal answer: $1106$",
+      "parsed": 1106,
+      "correct": true
+    },
+    {
+      "id": "q119",
+      "band": "nested",
+      "answer": 1034,
+      "reply": "First, compute the expression step by step:\n\n1. $66 + 51 = 117$\n2. $117 \\times 12 = 1404$\n3. $74 \\times 5 = 370$\n4. $1404 - 370 = 1034$\n\nFinal answer: $\\boxed{1034}$",
+      "parsed": 1034,
+      "correct": true
+    },
+    {
+      "id": "q120",
+      "band": "add-sub",
+      "answer": 629,
+      "reply": "809 + 383 - 563 = 629\n\nFinal answer: 629",
+      "parsed": 629,
+      "correct": true
+    },
+    {
+      "id": "q121",
+      "band": "multiply",
+      "answer": 6160,
+      "reply": "77 * 80 = 6160\n\nFinal answer: 6160",
+      "parsed": 6160,
+      "correct": true
+    },
+    {
+      "id": "q122",
+      "band": "mixed",
+      "answer": 758,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $72 \\times 7 = 504$\n2. $504 + 353 = 857$\n3. $857 - 99 = 758$\n\nFinal answer: $758$",
+      "parsed": 758,
+      "correct": true
+    },
+    {
+      "id": "q123",
+      "band": "nested",
+      "answer": 994,
+      "reply": "First, compute the values inside the parentheses:\n\n- $76 + 43 = 119$\n\nNow substitute back into the original expression:\n\n$$\n119 \\times 11 - 35 \\times 9\n$$\n\nCompute each term:\n\n- $119 \\times 11 = 1309$\n- $35 \\times 9 = 315$\n\nNow subtract:\n\n$$\n1309 - 315 = 994\n$$\n\nFinal answer: $\\boxed{994}$",
+      "parsed": 994,
+      "correct": true
+    },
+    {
+      "id": "q124",
+      "band": "add-sub",
+      "answer": 542,
+      "reply": "240 + 526 - 224 = 542\n\nFinal answer: 542",
+      "parsed": 542,
+      "correct": true
+    },
+    {
+      "id": "q125",
+      "band": "multiply",
+      "answer": 4216,
+      "reply": "62 * 68 = 4216\n\nFinal answer: 4216",
+      "parsed": 4216,
+      "correct": true
+    },
+    {
+      "id": "q126",
+      "band": "mixed",
+      "answer": 900,
+      "reply": "First, compute step by step:\n\n1. $51 \\times 3 = 153$\n2. $153 + 787 = 940$\n3. $940 - 40 = 900$\n\nFinal answer: $900$",
+      "parsed": 900,
+      "correct": true
+    },
+    {
+      "id": "q127",
+      "band": "nested",
+      "answer": -72,
+      "reply": "First, compute the expression step by step:\n\n1. $64 + 19 = 83$\n2. $83 \\times 6 = 498$\n3. $95 \\times 6 = 570$\n4. $498 - 570 = -72$\n\nFinal answer: $-72$",
+      "parsed": -72,
+      "correct": true
+    },
+    {
+      "id": "q128",
+      "band": "add-sub",
+      "answer": 232,
+      "reply": "902 + 225 - 895 = 292\n\nFinal answer: 292",
+      "parsed": 292,
+      "correct": false
+    },
+    {
+      "id": "q129",
+      "band": "multiply",
+      "answer": 2914,
+      "reply": "31 * 94 = 2914\n\nFinal answer: 2914",
+      "parsed": 2914,
+      "correct": true
+    },
+    {
+      "id": "q130",
+      "band": "mixed",
+      "answer": 679,
+      "reply": "First, compute the expression step by step:\n\n1. $ 95 \\times 5 = 475 $\n2. $ 475 + 246 = 721 $\n3. $ 721 - 42 = 679 $\n\nFinal answer: $ \\boxed{679} $",
+      "parsed": 679,
+      "correct": true
+    },
+    {
+      "id": "q131",
+      "band": "nested",
+      "answer": 400,
+      "reply": "First, compute the expression step by step:\n\n1. $27 + 69 = 96$\n2. $96 \\times 6 = 576$\n3. $22 \\times 8 = 176$\n4. $576 - 176 = 400$\n\nFinal answer: $\\boxed{400}$",
+      "parsed": 400,
+      "correct": true
+    },
+    {
+      "id": "q132",
+      "band": "add-sub",
+      "answer": 81,
+      "reply": "598 + 266 - 783 = 1064 - 783 = 281\n\nFinal answer: 281",
+      "parsed": 281,
+      "correct": false
+    },
+    {
+      "id": "q133",
+      "band": "multiply",
+      "answer": 1280,
+      "reply": "40 * 32 = 1280\n\nFinal answer: 1280",
+      "parsed": 1280,
+      "correct": true
+    },
+    {
+      "id": "q134",
+      "band": "mixed",
+      "answer": 922,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $66 \\times 7 = 462$\n2. $462 + 513 = 975$\n3. $975 - 53 = 922$\n\nFinal answer: $922$",
+      "parsed": 922,
+      "correct": true
+    },
+    {
+      "id": "q135",
+      "band": "nested",
+      "answer": 634,
+      "reply": "First, compute the expression step by step:\n\n1. $63 + 35 = 98$\n2. $98 \\times 8 = 784$\n3. $50 \\times 3 = 150$\n4. $784 - 150 = 634$\n\nFinal answer: $\\boxed{634}$",
+      "parsed": 634,
+      "correct": true
+    },
+    {
+      "id": "q136",
+      "band": "add-sub",
+      "answer": 1194,
+      "reply": "839 + 474 - 119 = 839 + 474 = 1313; 1313 - 119 = 1194\n\nFinal answer: 1194",
+      "parsed": 1194,
+      "correct": true
+    },
+    {
+      "id": "q137",
+      "band": "multiply",
+      "answer": 4510,
+      "reply": "55 * 82 = 4510\n\nFinal answer: 4510",
+      "parsed": 4510,
+      "correct": true
+    },
+    {
+      "id": "q138",
+      "band": "mixed",
+      "answer": 1222,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $69 \\times 6 = 414$\n2. $414 + 820 = 1234$\n3. $1234 - 12 = 1222$\n\nFinal answer: $1222$",
+      "parsed": 1222,
+      "correct": true
+    },
+    {
+      "id": "q139",
+      "band": "nested",
+      "answer": 687,
+      "reply": "First, compute the expression step by step:\n\n1. $59 + 52 = 111$\n2. $111 \\times 11 = 1221$\n3. $89 \\times 6 = 534$\n4. $1221 - 534 = 687$\n\nFinal answer: $687$",
+      "parsed": 687,
+      "correct": true
+    },
+    {
+      "id": "q140",
+      "band": "add-sub",
+      "answer": 574,
+      "reply": "624 + 165 - 215 = 574\n\nFinal answer: 574",
+      "parsed": 574,
+      "correct": true
+    },
+    {
+      "id": "q141",
+      "band": "multiply",
+      "answer": 1025,
+      "reply": "41 * 25 = 1025\n\nFinal answer: 1025",
+      "parsed": 1025,
+      "correct": true
+    },
+    {
+      "id": "q142",
+      "band": "mixed",
+      "answer": 468,
+      "reply": "21 * 5 + 378 - 15  \n= 105 + 378 - 15  \n= 483 - 15  \n= 468  \n\nFinal answer: 468",
+      "parsed": 468,
+      "correct": true
+    },
+    {
+      "id": "q143",
+      "band": "nested",
+      "answer": 1,
+      "reply": "First, compute the expression step by step:\n\n1. $ 33 + 44 = 77 $\n2. $ 77 \\times 5 = 385 $\n3. $ 64 \\times 6 = 384 $\n4. $ 385 - 384 = 1 $\n\nFinal answer: $ \\boxed{1} $",
+      "parsed": 1,
+      "correct": true
+    },
+    {
+      "id": "q144",
+      "band": "add-sub",
+      "answer": 118,
+      "reply": "515 + 252 - 649 = 1067 - 649 = 418\n\nFinal answer: 418",
+      "parsed": 418,
+      "correct": false
+    },
+    {
+      "id": "q145",
+      "band": "multiply",
+      "answer": 6545,
+      "reply": "77 * 85 = 6445\n\nFinal answer: 6445",
+      "parsed": 6445,
+      "correct": false
+    },
+    {
+      "id": "q146",
+      "band": "mixed",
+      "answer": 1005,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $74 \\times 8 = 592$\n2. $592 + 434 = 1026$\n3. $1026 - 21 = 1005$\n\nFinal answer: $1005$",
+      "parsed": 1005,
+      "correct": true
+    },
+    {
+      "id": "q147",
+      "band": "nested",
+      "answer": 118,
+      "reply": "First, compute the expression step by step:\n\n1. $ 45 + 17 = 62 $\n2. $ 62 \\times 5 = 310 $\n3. $ 64 \\times 3 = 192 $\n4. $ 310 - 192 = 118 $\n\nFinal answer: $ \\boxed{118} $",
+      "parsed": 118,
+      "correct": true
+    },
+    {
+      "id": "q148",
+      "band": "add-sub",
+      "answer": -257,
+      "reply": "375 + 117 = 492  \n492 - 749 = -257\n\nFinal answer: -257",
+      "parsed": -257,
+      "correct": true
+    },
+    {
+      "id": "q149",
+      "band": "multiply",
+      "answer": 1035,
+      "reply": "23 * 45 = 1035\n\nFinal answer: 1035",
+      "parsed": 1035,
+      "correct": true
+    },
+    {
+      "id": "q150",
+      "band": "mixed",
+      "answer": 1085,
+      "reply": "21 * 7 = 147  \n147 + 976 = 1123  \n1123 - 38 = 1085  \n\nFinal answer: 1085",
+      "parsed": 1085,
+      "correct": true
+    },
+    {
+      "id": "q151",
+      "band": "nested",
+      "answer": 108,
+      "reply": "First, compute the expression step by step:\n\n1. $ (18 + 43) = 61 $\n2. $ 61 \\times 4 = 244 $\n3. $ 68 \\times 2 = 136 $\n4. $ 244 - 136 = 108 $\n\nFinal answer: $ \\boxed{108} $",
+      "parsed": 108,
+      "correct": true
+    },
+    {
+      "id": "q152",
+      "band": "add-sub",
+      "answer": 586,
+      "reply": "447 + 666 - 527 = 786\n\nFinal answer: 786",
+      "parsed": 786,
+      "correct": false
+    },
+    {
+      "id": "q153",
+      "band": "multiply",
+      "answer": 4186,
+      "reply": "46 * 91 = 4186\n\nFinal answer: 4186",
+      "parsed": 4186,
+      "correct": true
+    },
+    {
+      "id": "q154",
+      "band": "mixed",
+      "answer": 680,
+      "reply": "27 * 3 = 81  \n81 + 639 = 720  \n720 - 40 = 680  \n\nFinal answer: 680",
+      "parsed": 680,
+      "correct": true
+    },
+    {
+      "id": "q155",
+      "band": "nested",
+      "answer": 314,
+      "reply": "First, compute the expression step by step:\n\n1. $ (24 + 30) = 54 $\n2. $ 54 \\times 7 = 378 $\n3. $ 16 \\times 4 = 64 $\n4. $ 378 - 64 = 314 $\n\nFinal answer: $ \\boxed{314} $",
+      "parsed": 314,
+      "correct": true
+    },
+    {
+      "id": "q156",
+      "band": "add-sub",
+      "answer": -18,
+      "reply": "306 + 419 - 743 = 176\n\n**Final answer: 176**",
+      "parsed": 176,
+      "correct": false
+    },
+    {
+      "id": "q157",
+      "band": "multiply",
+      "answer": 4029,
+      "reply": "51 * 79 = 4029\n\nFinal answer: 4029",
+      "parsed": 4029,
+      "correct": true
+    },
+    {
+      "id": "q158",
+      "band": "mixed",
+      "answer": 667,
+      "reply": "First, compute step by step:\n\n1. $ 37 \\times 5 = 185 $\n2. $ 185 + 556 = 741 $\n3. $ 741 - 74 = 667 $\n\nFinal answer: $ \\boxed{667} $",
+      "parsed": 667,
+      "correct": true
+    },
+    {
+      "id": "q159",
+      "band": "nested",
+      "answer": 788,
+      "reply": "First, compute the expression step by step:\n\n1. $ (96 + 32) = 128 $\n2. $ 128 \\times 7 = 896 $\n3. $ 54 \\times 2 = 108 $\n4. $ 896 - 108 = 788 $\n\nFinal answer: $ \\boxed{788} $",
+      "parsed": 788,
+      "correct": true
+    },
+    {
+      "id": "q160",
+      "band": "add-sub",
+      "answer": 378,
+      "reply": "356 + 137 - 115 = 378\n\nFinal answer: 378",
+      "parsed": 378,
+      "correct": true
+    },
+    {
+      "id": "q161",
+      "band": "multiply",
+      "answer": 1064,
+      "reply": "14 * 76 = 1064\n\nFinal answer: 1064",
+      "parsed": 1064,
+      "correct": true
+    },
+    {
+      "id": "q162",
+      "band": "mixed",
+      "answer": 880,
+      "reply": "First, compute step by step:\n\n1. $81 \\times 4 = 324$\n2. $324 + 626 = 950$\n3. $950 - 70 = 880$\n\nFinal answer: $880$",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q163",
+      "band": "nested",
+      "answer": -320,
+      "reply": "First, compute the expression step by step:\n\n1. $ 41 + 67 = 108 $\n2. $ 108 \\times 4 = 432 $\n3. $ 94 \\times 8 = 752 $\n4. $ 432 - 752 = -320 $\n\nFinal answer: $ \\boxed{-320} $",
+      "parsed": -320,
+      "correct": true
+    },
+    {
+      "id": "q164",
+      "band": "add-sub",
+      "answer": 719,
+      "reply": "772 + 606 - 659 = 720\n\nFinal answer: 720",
+      "parsed": 720,
+      "correct": false
+    },
+    {
+      "id": "q165",
+      "band": "multiply",
+      "answer": 4712,
+      "reply": "62 * 76 = 4672\n\nFinal answer: 4672",
+      "parsed": 4672,
+      "correct": false
+    },
+    {
+      "id": "q166",
+      "band": "mixed",
+      "answer": 681,
+      "reply": "First, compute step by step:\n\n1. $50 \\times 8 = 400$\n2. $400 + 320 = 720$\n3. $720 - 39 = 681$\n\nFinal answer: $681$",
+      "parsed": 681,
+      "correct": true
+    },
+    {
+      "id": "q167",
+      "band": "nested",
+      "answer": 13,
+      "reply": "First, compute the expression step by step:\n\n1. $53 + 35 = 88$\n2. $88 \\times 5 = 440$\n3. $61 \\times 7 = 427$\n4. $440 - 427 = 13$\n\nFinal answer: $\\boxed{13}$",
+      "parsed": 13,
+      "correct": true
+    },
+    {
+      "id": "q168",
+      "band": "add-sub",
+      "answer": 880,
+      "reply": "155 + 957 - 232 = 880\n\nFinal answer: 880",
+      "parsed": 880,
+      "correct": true
+    },
+    {
+      "id": "q169",
+      "band": "multiply",
+      "answer": 273,
+      "reply": "13 * 21 = 273\n\nFinal answer: 273",
+      "parsed": 273,
+      "correct": true
+    },
+    {
+      "id": "q170",
+      "band": "mixed",
+      "answer": 1024,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $91 \\times 8 = 728$\n2. $728 + 361 = 1089$\n3. $1089 - 65 = 1024$\n\nFinal answer: $1024$",
+      "parsed": 1024,
+      "correct": true
+    },
+    {
+      "id": "q171",
+      "band": "nested",
+      "answer": -572,
+      "reply": "First, compute the expression step by step:\n\n1. $ (30 + 17) = 47 $\n2. $ 47 \\times 4 = 188 $\n3. $ 95 \\times 8 = 760 $\n4. $ 188 - 760 = -572 $\n\nFinal answer: $ \\boxed{-572} $",
+      "parsed": -572,
+      "correct": true
+    },
+    {
+      "id": "q172",
+      "band": "add-sub",
+      "answer": 823,
+      "reply": "991 + 618 - 786 = 823\n\n**Final answer: 823**",
+      "parsed": 823,
+      "correct": true
+    },
+    {
+      "id": "q173",
+      "band": "multiply",
+      "answer": 4224,
+      "reply": "48 * 88 = 4224\n\nFinal answer: 4224",
+      "parsed": 4224,
+      "correct": true
+    },
+    {
+      "id": "q174",
+      "band": "mixed",
+      "answer": 721,
+      "reply": "First, compute step by step:\n\n1. $42 \\times 8 = 336$\n2. $336 + 400 = 736$\n3. $736 - 15 = 721$\n\nFinal answer: $721$",
+      "parsed": 721,
+      "correct": true
+    },
+    {
+      "id": "q175",
+      "band": "nested",
+      "answer": 109,
+      "reply": "First, compute the expression step by step:\n\n1. $68 + 33 = 101$\n2. $101 \\times 5 = 505$\n3. $44 \\times 9 = 396$\n4. $505 - 396 = 109$\n\nFinal answer: $\\boxed{109}$",
+      "parsed": 109,
+      "correct": true
+    },
+    {
+      "id": "q176",
+      "band": "add-sub",
+      "answer": 0,
+      "reply": "103 + 369 - 472 = 272\n\nFinal answer: 272",
+      "parsed": 272,
+      "correct": false
+    },
+    {
+      "id": "q177",
+      "band": "multiply",
+      "answer": 4428,
+      "reply": "54 * 82 = 4428\n\nFinal answer: 4428",
+      "parsed": 4428,
+      "correct": true
+    },
+    {
+      "id": "q178",
+      "band": "mixed",
+      "answer": 294,
+      "reply": "First, compute step by step:\n\n1. $52 \\times 4 = 208$\n2. $208 + 135 = 343$\n3. $343 - 49 = 294$\n\nFinal answer: $294$",
+      "parsed": 294,
+      "correct": true
+    },
+    {
+      "id": "q179",
+      "band": "nested",
+      "answer": 390,
+      "reply": "First, compute the expression step by step:\n\n1. $ 37 + 55 = 92 $\n2. $ 92 \\times 5 = 460 $\n3. $ 10 \\times 7 = 70 $\n4. $ 460 - 70 = 390 $\n\nFinal answer: $ \\boxed{390} $",
+      "parsed": 390,
+      "correct": true
+    },
+    {
+      "id": "q180",
+      "band": "add-sub",
+      "answer": 89,
+      "reply": "490 + 185 - 586 = 1069 - 586 = 483\n\nFinal answer: 483",
+      "parsed": 483,
+      "correct": false
+    },
+    {
+      "id": "q181",
+      "band": "multiply",
+      "answer": 3572,
+      "reply": "47 * 76 = 3542\n\nFinal answer: 3542",
+      "parsed": 3542,
+      "correct": false
+    },
+    {
+      "id": "q182",
+      "band": "mixed",
+      "answer": 656,
+      "reply": "First, compute step by step:\n\n1. $ 94 \\times 4 = 376 $\n2. $ 376 + 354 = 730 $\n3. $ 730 - 74 = 656 $\n\nFinal answer: $ \\boxed{656} $",
+      "parsed": 656,
+      "correct": true
+    },
+    {
+      "id": "q183",
+      "band": "nested",
+      "answer": 133,
+      "reply": "First, compute the expression step by step:\n\n1. $ (10 + 21) = 31 $\n2. $ 31 \\times 7 = 217 $\n3. $ 21 \\times 4 = 84 $\n4. $ 217 - 84 = 133 $\n\nFinal answer: $ \\boxed{133} $",
+      "parsed": 133,
+      "correct": true
+    },
+    {
+      "id": "q184",
+      "band": "add-sub",
+      "answer": 1067,
+      "reply": "509 + 700 - 142 = 1167\n\nFinal answer: 1167",
+      "parsed": 1167,
+      "correct": false
+    },
+    {
+      "id": "q185",
+      "band": "multiply",
+      "answer": 868,
+      "reply": "62 * 14 = 868\n\nFinal answer: 868",
+      "parsed": 868,
+      "correct": true
+    },
+    {
+      "id": "q186",
+      "band": "mixed",
+      "answer": 950,
+      "reply": "49 * 5 + 744 - 39\n\nFirst, compute each part:\n\n- 49 * 5 = 245\n- 245 + 744 = 989\n- 989 - 39 = 950\n\nFinal answer: 950",
+      "parsed": 950,
+      "correct": true
+    },
+    {
+      "id": "q187",
+      "band": "nested",
+      "answer": 912,
+      "reply": "First, compute the expression step by step:\n\n1. $20 + 84 = 104$\n2. $104 \\times 11 = 1144$\n3. $29 \\times 8 = 232$\n4. $1144 - 232 = 912$\n\nFinal answer: $\\boxed{912}$",
+      "parsed": 912,
+      "correct": true
+    },
+    {
+      "id": "q188",
+      "band": "add-sub",
+      "answer": 478,
+      "reply": "882 + 433 - 837 = 688\n\nFinal answer: 688",
+      "parsed": 688,
+      "correct": false
+    },
+    {
+      "id": "q189",
+      "band": "multiply",
+      "answer": 2325,
+      "reply": "75 * 31 = 2325\n\nFinal answer: 2325",
+      "parsed": 2325,
+      "correct": true
+    },
+    {
+      "id": "q190",
+      "band": "mixed",
+      "answer": 1017,
+      "reply": "First, compute the expression step by step:\n\n1. $ 47 \\times 8 = 376 $\n2. $ 376 + 733 = 1109 $\n3. $ 1109 - 92 = 1017 $\n\nFinal answer: $ \\boxed{1017} $",
+      "parsed": 1017,
+      "correct": true
+    },
+    {
+      "id": "q191",
+      "band": "nested",
+      "answer": -247,
+      "reply": "First, compute the expression step by step:\n\n1. $28 + 15 = 43$\n2. $43 \\times 11 = 473$\n3. $90 \\times 8 = 720$\n4. $473 - 720 = -247$\n\nFinal answer: $-247$",
+      "parsed": -247,
+      "correct": true
+    },
+    {
+      "id": "q192",
+      "band": "add-sub",
+      "answer": 737,
+      "reply": "851 + 817 - 931 = 737\n\nFinal answer: 737",
+      "parsed": 737,
+      "correct": true
+    },
+    {
+      "id": "q193",
+      "band": "multiply",
+      "answer": 2204,
+      "reply": "76 * 29 = 2204\n\nFinal answer: 2204",
+      "parsed": 2204,
+      "correct": true
+    },
+    {
+      "id": "q194",
+      "band": "mixed",
+      "answer": 1236,
+      "reply": "First, compute each part of the expression step by step:\n\n1. $78 \\times 9 = 702$\n2. $702 + 616 = 1318$\n3. $1318 - 82 = 1236$\n\nFinal answer: $1236$",
+      "parsed": 1236,
+      "correct": true
+    },
+    {
+      "id": "q195",
+      "band": "nested",
+      "answer": 823,
+      "reply": "First, compute the expression step by step:\n\n1. $ (12 + 97) = 109 $\n2. $ 109 \\times 12 = 1308 $\n3. $ 97 \\times 5 = 485 $\n4. $ 1308 - 485 = 823 $\n\nFinal answer: $ \\boxed{823} $",
+      "parsed": 823,
+      "correct": true
+    },
+    {
+      "id": "q196",
+      "band": "add-sub",
+      "answer": 176,
+      "reply": "187 + 131 - 142 = 218 - 142 = 76\n\nFinal answer: 76",
+      "parsed": 76,
+      "correct": false
+    },
+    {
+      "id": "q197",
+      "band": "multiply",
+      "answer": 2697,
+      "reply": "29 * 93 = 2697\n\nFinal answer: 2697",
+      "parsed": 2697,
+      "correct": true
+    },
+    {
+      "id": "q198",
+      "band": "mixed",
+      "answer": 589,
+      "reply": "First, compute the expression step by step:\n\n1. $57 \\times 3 = 171$\n2. $171 + 485 = 656$\n3. $656 - 67 = 589$\n\nFinal answer: $589$",
+      "parsed": 589,
+      "correct": true
+    },
+    {
+      "id": "q199",
+      "band": "nested",
+      "answer": -159,
+      "reply": "First, compute the expression step by step:\n\n1. $81 + 16 = 97$\n2. $97 \\times 3 = 291$\n3. $90 \\times 5 = 450$\n4. $291 - 450 = -159$\n\nFinal answer: $-159$",
+      "parsed": -159,
+      "correct": true
+    }
+  ]
+}
