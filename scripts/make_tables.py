@@ -77,6 +77,40 @@ def cost_table(results: Path) -> str:
     return markdown_table(header, rows) + "\n\n" + assumptions
 
 
+def headline(results: Path) -> str:
+    """Measured headline lines, built from the same result files as the tables."""
+    speed = {p.stem[6:]: speed_row(read_json(p)) for p in sorted(results.glob("bench_*.json"))}
+    qual = {p.stem[8:]: read_json(p) for p in sorted(results.glob("quality_*.json"))}
+    cost = {(r["name"], r["concurrency"]): r for r in read_json(results / "cost.json")["rows"]}
+    lines = ["Headline, measured on this laptop:", ""]
+    for r in speed.values():
+        lines.append(
+            f"- {r['model']} {r['quant']} on {r['server']}: first token in {fmt(r['ttft_c1'], 2)} s and "
+            f"{fmt(r['decode_c1'])} tokens/s for one user, {fmt(r['agg'][8])} tokens/s in total for "
+            f"8 users, {fmt(r['peak_gib'], 1)} GiB peak memory."
+        )
+    pairs = [(QUALITY_CONFIGS[0], QUALITY_CONFIGS[1]), (QUALITY_CONFIGS[2], QUALITY_CONFIGS[3])]
+    for low, high in pairs:
+        if low in qual and high in qual and low in speed and high in speed:
+            ql, qh, sl, sh = qual[low], qual[high], speed[low], speed[high]
+            lines.append(
+                f"- Qwen3-1.7B on {sl['server']}, {sl['quant']} against {sh['quant']}: "
+                f"{ql['accuracy']:.1%} against {qh['accuracy']:.1%} exact answers on {ql['n']} items, "
+                f"{fmt(sl['decode_c1'])} against {fmt(sh['decode_c1'])} tokens/s for one user, "
+                f"{fmt(sl['peak_gib'], 2)} against {fmt(sh['peak_gib'], 2)} GiB peak memory."
+            )
+    best = max(speed.values(), key=lambda r: r["agg"][8])
+    c = cost.get((best["name"], 8))
+    if c:
+        u = c["usd_per_million"]
+        lines.append(
+            f"- Cheapest measured output: {best['model']} {best['quant']} on {best['server']} with 8 users "
+            f"costs {float(u['2']):.2f}, {float(u['8']):.2f} and {float(u['24']):.2f} USD per million "
+            f"output tokens at 2, 8 and 24 busy hours a day, under the assumptions below the cost table."
+        )
+    return "\n".join(lines)
+
+
 def run_conditions(results: Path) -> str:
     idle = read_json(results / "idle_check.json")
     last = [a for a in idle["attempts"] if a.get("calibrated")][-1]
@@ -106,6 +140,7 @@ def main() -> None:
     results = RESULTS / "smoke" if args.smoke else RESULTS
     q_table, q_pairs = quality_table(results)
     blocks = {
+        "headline": headline(results),
         "speed-table": speed_table(results),
         "quality-table": q_table + "\n\n" + q_pairs,
         "cost-table": cost_table(results),
