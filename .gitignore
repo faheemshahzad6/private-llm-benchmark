@@ -1,0 +1,16 @@
+# Python and tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Model weights, converter checkout and server logs stay local
+models/
+.cache/
+logs/
+*.gguf
+*.safetensors
+
+# Smoke runs are for checking the pipeline, not results
+results/smoke/

@@ -1,0 +1,18 @@
+{
+  "source_repo": "Qwen/Qwen3-1.7B",
+  "llama_cpp_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "bytes_on_disk": {
+    "qwen3-1.7b-f16.gguf": 4069679552,
+    "qwen3-1.7b-mlx-4bit": 979558869,
+    "qwen3-1.7b-mlx-8bit": 1839785071,
+    "qwen3-1.7b-q4_k_m.gguf": 1282439616,
+    "qwen3-1.7b-q8_0.gguf": 2165039552
+  },
+  "seconds": {
+    "qwen3-1.7b-mlx-4bit": 4.931149457999709,
+    "qwen3-1.7b-mlx-8bit": 4.813076667000132,
+    "qwen3-1.7b-f16.gguf": 11.356335082999067,
+    "qwen3-1.7b-q8_0.gguf": 10.1639577499991,
+    "qwen3-1.7b-q4_k_m.gguf": 9.696750375000192
+  }
+}

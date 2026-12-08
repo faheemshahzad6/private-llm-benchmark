@@ -1,0 +1,101 @@
+"""Build the README tables from results/*.json, so the README cannot drift from the results."""
+
+from __future__ import annotations
+
+from plbench.config import QUALITY_CONFIGS
+from plbench.io import RESULTS, ROOT, read_json
+from plbench.report import fmt, markdown_table, replace_between, speed_row
+from plbench.stats import mcnemar_exact
+
+
+def speed_table() -> str:
+    rows = []
+    for path in sorted(RESULTS.glob("bench_*.json")):
+        r = speed_row(read_json(path))
+        rows.append([
+            r["model"], r["server"], r["quant"], fmt(r["weights_gb"], 2), fmt(r["loaded_gib"], 2),
+            fmt(r["peak_gib"], 2), fmt(r["ttft_c1"], 3), fmt(r["decode_c1"]), fmt(r["agg"][4]),
+            fmt(r["agg"][8]), fmt(r["ttft_c8"], 3), fmt(r["long_ttft"], 2),
+            f"{r['max_round_gap']:.0%}",
+        ])
+    header = ["Model", "Server", "Weights", "Size on disk (GB)", "Memory loaded (GiB)",
+              "Memory peak (GiB)", "Time to first token, 1 user (s)", "Tokens/s, 1 user",
+              "Total tokens/s, 4 users", "Total tokens/s, 8 users", "Time to first token, 8 users (s)",
+              "Time to first token, long prompt (s)", "Gap between the 2 rounds"]
+    return markdown_table(header, rows)
+
+
+def quality_table() -> tuple[str, str]:
+    rows, res = [], {}
+    for path in sorted(RESULTS.glob("quality_*.json")):
+        q = read_json(path)
+        res[q["config"]["name"]] = q
+        bands = q["by_band"]
+        rows.append([
+            q["config"]["model"].split("/")[-1], q["config"]["server"], q["config"]["quant"],
+            f"{q['correct']} of {q['n']}", f"{q['accuracy']:.1%}",
+            f"{q['ci95'][0]:.1%} to {q['ci95'][1]:.1%}",
+            *(f"{bands[b]['correct']}/{bands[b]['n']}" for b in ("add-sub", "multiply", "mixed", "nested")),
+        ])
+    header = ["Model", "Server", "Weights", "Correct", "Accuracy", "95% interval",
+              "Add and subtract", "Multiply", "Mixed", "Brackets"]
+    pairs = []
+    for low, high in ((QUALITY_CONFIGS[0], QUALITY_CONFIGS[1]), (QUALITY_CONFIGS[2], QUALITY_CONFIGS[3])):
+        if low in res and high in res:
+            a = {r["id"]: r["correct"] for r in res[low]["rows"]}
+            b = {r["id"]: r["correct"] for r in res[high]["rows"]}
+            only_high = sum(1 for k in a if b[k] and not a[k])
+            only_low = sum(1 for k in a if a[k] and not b[k])
+            pairs.append(
+                f"- {res[low]['config']['server']}: {res[high]['config']['quant']} got {only_high} items "
+                f"right that {res[low]['config']['quant']} got wrong, and {only_low} the other way "
+                f"round (exact McNemar test p = {mcnemar_exact(only_high, only_low):.3f})."
+            )
+    return markdown_table(header, rows), "\n".join(pairs)
+
+
+def cost_table() -> str:
+    c = read_json(RESULTS / "cost.json")
+    rows = []
+    for r in c["rows"]:
+        users = "1 user" if r["concurrency"] == 1 else f"{r['concurrency']} users"
+        rows.append([r["name"], users, fmt(r["tokens_per_second"]),
+                     f"{r['power_watts']:.0f} ({r['power_source']})",
+                     *(f"{r['usd_per_million'][str(h)]:.2f}" for h in c["busy_hours_per_day"])])
+    header = ["Configuration", "Load", "Total tokens/s", "Power, W",
+              *(f"USD per million tokens at {h} busy hours/day" for h in c["busy_hours_per_day"])]
+    a = c["assumptions"]
+    assumptions = (
+        f"Assumptions: machine price {a['machine_price_usd']:,.0f} USD written off over "
+        f"{a['years_of_life']:g} years, electricity {a['power_price_usd_per_kwh']:.2f} USD per kWh, "
+        f"power is the measured mean draw of the whole machine during that configuration's timed runs "
+        f"(or {a['power_draw_watts']:.0f} W when not measured), and every busy hour is spent generating."
+    )
+    return markdown_table(header, rows) + "\n\n" + assumptions
+
+
+def run_conditions() -> str:
+    idle = read_json(RESULTS / "idle_check.json")
+    last = idle["attempts"][-1]
+    a, b = last["calibration_decode_tps"]
+    state = "quiet" if idle["idle"] else "still shared with other jobs"
+    return (f"Machine state at the timed runs: {state}. Check made {len(idle['attempts'])} time(s); "
+            f"the last one found {len(last['heavy_processes'])} other model or training process(es) "
+            f"above 30% CPU, and two calibration runs measured {a:.1f} and {b:.1f} tokens/s "
+            f"({last['spread']:.1%} apart).")
+
+
+def main() -> None:
+    readme = ROOT / "README.md"
+    text = readme.read_text()
+    text = replace_between(text, "speed-table", speed_table())
+    q_table, q_pairs = quality_table()
+    text = replace_between(text, "quality-table", q_table + "\n\n" + q_pairs)
+    text = replace_between(text, "cost-table", cost_table())
+    text = replace_between(text, "run-conditions", run_conditions())
+    readme.write_text(text)
+    print("README tables updated")
+
+
+if __name__ == "__main__":
+    main()

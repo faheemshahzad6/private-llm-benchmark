@@ -1,0 +1,1205 @@
+{
+  "seed": 7,
+  "items": [
+    {
+      "id": "q000",
+      "band": "add-sub",
+      "expression": "431 + 254 - 504",
+      "answer": 181
+    },
+    {
+      "id": "q001",
+      "band": "multiply",
+      "expression": "95 * 18",
+      "answer": 1710
+    },
+    {
+      "id": "q002",
+      "band": "mixed",
+      "expression": "20 * 9 + 648 - 22",
+      "answer": 806
+    },
+    {
+      "id": "q003",
+      "band": "nested",
+      "expression": "(56 + 84) * 3 - 74 * 5",
+      "answer": 50
+    },
+    {
+      "id": "q004",
+      "band": "add-sub",
+      "expression": "138 + 188 - 544",
+      "answer": -218
+    },
+    {
+      "id": "q005",
+      "band": "multiply",
+      "expression": "65 * 20",
+      "answer": 1300
+    },
+    {
+      "id": "q006",
+      "band": "mixed",
+      "expression": "41 * 3 + 664 - 64",
+      "answer": 723
+    },
+    {
+      "id": "q007",
+      "band": "nested",
+      "expression": "(17 + 82) * 4 - 38 * 2",
+      "answer": 320
+    },
+    {
+      "id": "q008",
+      "band": "add-sub",
+      "expression": "690 + 699 - 506",
+      "answer": 883
+    },
+    {
+      "id": "q009",
+      "band": "multiply",
+      "expression": "18 * 40",
+      "answer": 720
+    },
+    {
+      "id": "q010",
+      "band": "mixed",
+      "expression": "16 * 7 + 979 - 27",
+      "answer": 1064
+    },
+    {
+      "id": "q011",
+      "band": "nested",
+      "expression": "(47 + 63) * 5 - 79 * 3",
+      "answer": 313
+    },
+    {
+      "id": "q012",
+      "band": "add-sub",
+      "expression": "684 + 415 - 673",
+      "answer": 426
+    },
+    {
+      "id": "q013",
+      "band": "multiply",
+      "expression": "99 * 35",
+      "answer": 3465
+    },
+    {
+      "id": "q014",
+      "band": "mixed",
+      "expression": "24 * 7 + 684 - 91",
+      "answer": 761
+    },
+    {
+      "id": "q015",
+      "band": "nested",
+      "expression": "(34 + 57) * 4 - 80 * 3",
+      "answer": 124
+    },
+    {
+      "id": "q016",
+      "band": "add-sub",
+      "expression": "677 + 161 - 733",
+      "answer": 105
+    },
+    {
+      "id": "q017",
+      "band": "multiply",
+      "expression": "38 * 75",
+      "answer": 2850
+    },
+    {
+      "id": "q018",
+      "band": "mixed",
+      "expression": "98 * 7 + 537 - 50",
+      "answer": 1173
+    },
+    {
+      "id": "q019",
+      "band": "nested",
+      "expression": "(69 + 84) * 10 - 56 * 6",
+      "answer": 1194
+    },
+    {
+      "id": "q020",
+      "band": "add-sub",
+      "expression": "354 + 913 - 284",
+      "answer": 983
+    },
+    {
+      "id": "q021",
+      "band": "multiply",
+      "expression": "43 * 22",
+      "answer": 946
+    },
+    {
+      "id": "q022",
+      "band": "mixed",
+      "expression": "84 * 5 + 637 - 73",
+      "answer": 984
+    },
+    {
+      "id": "q023",
+      "band": "nested",
+      "expression": "(53 + 67) * 7 - 87 * 3",
+      "answer": 579
+    },
+    {
+      "id": "q024",
+      "band": "add-sub",
+      "expression": "220 + 624 - 528",
+      "answer": 316
+    },
+    {
+      "id": "q025",
+      "band": "multiply",
+      "expression": "33 * 55",
+      "answer": 1815
+    },
+    {
+      "id": "q026",
+      "band": "mixed",
+      "expression": "30 * 6 + 531 - 15",
+      "answer": 696
+    },
+    {
+      "id": "q027",
+      "band": "nested",
+      "expression": "(95 + 19) * 11 - 83 * 7",
+      "answer": 673
+    },
+    {
+      "id": "q028",
+      "band": "add-sub",
+      "expression": "448 + 811 - 458",
+      "answer": 801
+    },
+    {
+      "id": "q029",
+      "band": "multiply",
+      "expression": "88 * 75",
+      "answer": 6600
+    },
+    {
+      "id": "q030",
+      "band": "mixed",
+      "expression": "85 * 9 + 567 - 18",
+      "answer": 1314
+    },
+    {
+      "id": "q031",
+      "band": "nested",
+      "expression": "(21 + 44) * 10 - 99 * 3",
+      "answer": 353
+    },
+    {
+      "id": "q032",
+      "band": "add-sub",
+      "expression": "162 + 848 - 818",
+      "answer": 192
+    },
+    {
+      "id": "q033",
+      "band": "multiply",
+      "expression": "51 * 94",
+      "answer": 4794
+    },
+    {
+      "id": "q034",
+      "band": "mixed",
+      "expression": "84 * 8 + 941 - 67",
+      "answer": 1546
+    },
+    {
+      "id": "q035",
+      "band": "nested",
+      "expression": "(46 + 59) * 8 - 12 * 9",
+      "answer": 732
+    },
+    {
+      "id": "q036",
+      "band": "add-sub",
+      "expression": "463 + 272 - 725",
+      "answer": 10
+    },
+    {
+      "id": "q037",
+      "band": "multiply",
+      "expression": "26 * 75",
+      "answer": 1950
+    },
+    {
+      "id": "q038",
+      "band": "mixed",
+      "expression": "18 * 4 + 886 - 46",
+      "answer": 912
+    },
+    {
+      "id": "q039",
+      "band": "nested",
+      "expression": "(26 + 41) * 9 - 60 * 9",
+      "answer": 63
+    },
+    {
+      "id": "q040",
+      "band": "add-sub",
+      "expression": "182 + 270 - 559",
+      "answer": -107
+    },
+    {
+      "id": "q041",
+      "band": "multiply",
+      "expression": "63 * 82",
+      "answer": 5166
+    },
+    {
+      "id": "q042",
+      "band": "mixed",
+      "expression": "46 * 4 + 938 - 65",
+      "answer": 1057
+    },
+    {
+      "id": "q043",
+      "band": "nested",
+      "expression": "(80 + 45) * 9 - 55 * 8",
+      "answer": 685
+    },
+    {
+      "id": "q044",
+      "band": "add-sub",
+      "expression": "336 + 254 - 184",
+      "answer": 406
+    },
+    {
+      "id": "q045",
+      "band": "multiply",
+      "expression": "34 * 31",
+      "answer": 1054
+    },
+    {
+      "id": "q046",
+      "band": "mixed",
+      "expression": "40 * 8 + 338 - 11",
+      "answer": 647
+    },
+    {
+      "id": "q047",
+      "band": "nested",
+      "expression": "(72 + 85) * 5 - 43 * 6",
+      "answer": 527
+    },
+    {
+      "id": "q048",
+      "band": "add-sub",
+      "expression": "104 + 249 - 529",
+      "answer": -176
+    },
+    {
+      "id": "q049",
+      "band": "multiply",
+      "expression": "80 * 59",
+      "answer": 4720
+    },
+    {
+      "id": "q050",
+      "band": "mixed",
+      "expression": "89 * 7 + 426 - 26",
+      "answer": 1023
+    },
+    {
+      "id": "q051",
+      "band": "nested",
+      "expression": "(98 + 75) * 12 - 93 * 2",
+      "answer": 1890
+    },
+    {
+      "id": "q052",
+      "band": "add-sub",
+      "expression": "567 + 991 - 898",
+      "answer": 660
+    },
+    {
+      "id": "q053",
+      "band": "multiply",
+      "expression": "99 * 83",
+      "answer": 8217
+    },
+    {
+      "id": "q054",
+      "band": "mixed",
+      "expression": "61 * 6 + 508 - 60",
+      "answer": 814
+    },
+    {
+      "id": "q055",
+      "band": "nested",
+      "expression": "(23 + 71) * 9 - 17 * 5",
+      "answer": 761
+    },
+    {
+      "id": "q056",
+      "band": "add-sub",
+      "expression": "168 + 313 - 551",
+      "answer": -70
+    },
+    {
+      "id": "q057",
+      "band": "multiply",
+      "expression": "32 * 26",
+      "answer": 832
+    },
+    {
+      "id": "q058",
+      "band": "mixed",
+      "expression": "54 * 7 + 153 - 23",
+      "answer": 508
+    },
+    {
+      "id": "q059",
+      "band": "nested",
+      "expression": "(10 + 82) * 5 - 78 * 3",
+      "answer": 226
+    },
+    {
+      "id": "q060",
+      "band": "add-sub",
+      "expression": "472 + 728 - 126",
+      "answer": 1074
+    },
+    {
+      "id": "q061",
+      "band": "multiply",
+      "expression": "21 * 38",
+      "answer": 798
+    },
+    {
+      "id": "q062",
+      "band": "mixed",
+      "expression": "89 * 6 + 252 - 91",
+      "answer": 695
+    },
+    {
+      "id": "q063",
+      "band": "nested",
+      "expression": "(42 + 54) * 12 - 56 * 9",
+      "answer": 648
+    },
+    {
+      "id": "q064",
+      "band": "add-sub",
+      "expression": "225 + 218 - 969",
+      "answer": -526
+    },
+    {
+      "id": "q065",
+      "band": "multiply",
+      "expression": "74 * 71",
+      "answer": 5254
+    },
+    {
+      "id": "q066",
+      "band": "mixed",
+      "expression": "72 * 6 + 419 - 20",
+      "answer": 831
+    },
+    {
+      "id": "q067",
+      "band": "nested",
+      "expression": "(28 + 23) * 8 - 43 * 9",
+      "answer": 21
+    },
+    {
+      "id": "q068",
+      "band": "add-sub",
+      "expression": "948 + 808 - 265",
+      "answer": 1491
+    },
+    {
+      "id": "q069",
+      "band": "multiply",
+      "expression": "78 * 14",
+      "answer": 1092
+    },
+    {
+      "id": "q070",
+      "band": "mixed",
+      "expression": "37 * 7 + 470 - 28",
+      "answer": 701
+    },
+    {
+      "id": "q071",
+      "band": "nested",
+      "expression": "(98 + 79) * 3 - 77 * 6",
+      "answer": 69
+    },
+    {
+      "id": "q072",
+      "band": "add-sub",
+      "expression": "758 + 984 - 193",
+      "answer": 1549
+    },
+    {
+      "id": "q073",
+      "band": "multiply",
+      "expression": "45 * 78",
+      "answer": 3510
+    },
+    {
+      "id": "q074",
+      "band": "mixed",
+      "expression": "57 * 4 + 464 - 38",
+      "answer": 654
+    },
+    {
+      "id": "q075",
+      "band": "nested",
+      "expression": "(78 + 79) * 11 - 52 * 5",
+      "answer": 1467
+    },
+    {
+      "id": "q076",
+      "band": "add-sub",
+      "expression": "727 + 930 - 907",
+      "answer": 750
+    },
+    {
+      "id": "q077",
+      "band": "multiply",
+      "expression": "36 * 42",
+      "answer": 1512
+    },
+    {
+      "id": "q078",
+      "band": "mixed",
+      "expression": "62 * 8 + 922 - 39",
+      "answer": 1379
+    },
+    {
+      "id": "q079",
+      "band": "nested",
+      "expression": "(35 + 76) * 10 - 55 * 2",
+      "answer": 1000
+    },
+    {
+      "id": "q080",
+      "band": "add-sub",
+      "expression": "128 + 909 - 386",
+      "answer": 651
+    },
+    {
+      "id": "q081",
+      "band": "multiply",
+      "expression": "72 * 45",
+      "answer": 3240
+    },
+    {
+      "id": "q082",
+      "band": "mixed",
+      "expression": "35 * 8 + 719 - 54",
+      "answer": 945
+    },
+    {
+      "id": "q083",
+      "band": "nested",
+      "expression": "(67 + 54) * 8 - 20 * 5",
+      "answer": 868
+    },
+    {
+      "id": "q084",
+      "band": "add-sub",
+      "expression": "204 + 332 - 581",
+      "answer": -45
+    },
+    {
+      "id": "q085",
+      "band": "multiply",
+      "expression": "37 * 55",
+      "answer": 2035
+    },
+    {
+      "id": "q086",
+      "band": "mixed",
+      "expression": "37 * 6 + 739 - 88",
+      "answer": 873
+    },
+    {
+      "id": "q087",
+      "band": "nested",
+      "expression": "(10 + 71) * 8 - 92 * 3",
+      "answer": 372
+    },
+    {
+      "id": "q088",
+      "band": "add-sub",
+      "expression": "954 + 776 - 222",
+      "answer": 1508
+    },
+    {
+      "id": "q089",
+      "band": "multiply",
+      "expression": "61 * 37",
+      "answer": 2257
+    },
+    {
+      "id": "q090",
+      "band": "mixed",
+      "expression": "72 * 4 + 544 - 91",
+      "answer": 741
+    },
+    {
+      "id": "q091",
+      "band": "nested",
+      "expression": "(52 + 21) * 9 - 69 * 8",
+      "answer": 105
+    },
+    {
+      "id": "q092",
+      "band": "add-sub",
+      "expression": "861 + 186 - 842",
+      "answer": 205
+    },
+    {
+      "id": "q093",
+      "band": "multiply",
+      "expression": "32 * 33",
+      "answer": 1056
+    },
+    {
+      "id": "q094",
+      "band": "mixed",
+      "expression": "27 * 3 + 254 - 85",
+      "answer": 250
+    },
+    {
+      "id": "q095",
+      "band": "nested",
+      "expression": "(69 + 93) * 5 - 88 * 9",
+      "answer": 18
+    },
+    {
+      "id": "q096",
+      "band": "add-sub",
+      "expression": "773 + 458 - 259",
+      "answer": 972
+    },
+    {
+      "id": "q097",
+      "band": "multiply",
+      "expression": "82 * 82",
+      "answer": 6724
+    },
+    {
+      "id": "q098",
+      "band": "mixed",
+      "expression": "27 * 3 + 114 - 93",
+      "answer": 102
+    },
+    {
+      "id": "q099",
+      "band": "nested",
+      "expression": "(23 + 77) * 5 - 65 * 5",
+      "answer": 175
+    },
+    {
+      "id": "q100",
+      "band": "add-sub",
+      "expression": "945 + 994 - 316",
+      "answer": 1623
+    },
+    {
+      "id": "q101",
+      "band": "multiply",
+      "expression": "15 * 44",
+      "answer": 660
+    },
+    {
+      "id": "q102",
+      "band": "mixed",
+      "expression": "38 * 5 + 613 - 40",
+      "answer": 763
+    },
+    {
+      "id": "q103",
+      "band": "nested",
+      "expression": "(85 + 51) * 7 - 79 * 8",
+      "answer": 320
+    },
+    {
+      "id": "q104",
+      "band": "add-sub",
+      "expression": "954 + 234 - 162",
+      "answer": 1026
+    },
+    {
+      "id": "q105",
+      "band": "multiply",
+      "expression": "57 * 70",
+      "answer": 3990
+    },
+    {
+      "id": "q106",
+      "band": "mixed",
+      "expression": "95 * 7 + 934 - 76",
+      "answer": 1523
+    },
+    {
+      "id": "q107",
+      "band": "nested",
+      "expression": "(63 + 74) * 5 - 78 * 4",
+      "answer": 373
+    },
+    {
+      "id": "q108",
+      "band": "add-sub",
+      "expression": "636 + 622 - 119",
+      "answer": 1139
+    },
+    {
+      "id": "q109",
+      "band": "multiply",
+      "expression": "68 * 35",
+      "answer": 2380
+    },
+    {
+      "id": "q110",
+      "band": "mixed",
+      "expression": "88 * 3 + 894 - 29",
+      "answer": 1129
+    },
+    {
+      "id": "q111",
+      "band": "nested",
+      "expression": "(32 + 28) * 10 - 89 * 3",
+      "answer": 333
+    },
+    {
+      "id": "q112",
+      "band": "add-sub",
+      "expression": "669 + 163 - 433",
+      "answer": 399
+    },
+    {
+      "id": "q113",
+      "band": "multiply",
+      "expression": "99 * 78",
+      "answer": 7722
+    },
+    {
+      "id": "q114",
+      "band": "mixed",
+      "expression": "78 * 7 + 594 - 23",
+      "answer": 1117
+    },
+    {
+      "id": "q115",
+      "band": "nested",
+      "expression": "(81 + 17) * 6 - 34 * 6",
+      "answer": 384
+    },
+    {
+      "id": "q116",
+      "band": "add-sub",
+      "expression": "143 + 890 - 200",
+      "answer": 833
+    },
+    {
+      "id": "q117",
+      "band": "multiply",
+      "expression": "76 * 69",
+      "answer": 5244
+    },
+    {
+      "id": "q118",
+      "band": "mixed",
+      "expression": "82 * 3 + 878 - 18",
+      "answer": 1106
+    },
+    {
+      "id": "q119",
+      "band": "nested",
+      "expression": "(66 + 51) * 12 - 74 * 5",
+      "answer": 1034
+    },
+    {
+      "id": "q120",
+      "band": "add-sub",
+      "expression": "809 + 383 - 563",
+      "answer": 629
+    },
+    {
+      "id": "q121",
+      "band": "multiply",
+      "expression": "77 * 80",
+      "answer": 6160
+    },
+    {
+      "id": "q122",
+      "band": "mixed",
+      "expression": "72 * 7 + 353 - 99",
+      "answer": 758
+    },
+    {
+      "id": "q123",
+      "band": "nested",
+      "expression": "(76 + 43) * 11 - 35 * 9",
+      "answer": 994
+    },
+    {
+      "id": "q124",
+      "band": "add-sub",
+      "expression": "240 + 526 - 224",
+      "answer": 542
+    },
+    {
+      "id": "q125",
+      "band": "multiply",
+      "expression": "62 * 68",
+      "answer": 4216
+    },
+    {
+      "id": "q126",
+      "band": "mixed",
+      "expression": "51 * 3 + 787 - 40",
+      "answer": 900
+    },
+    {
+      "id": "q127",
+      "band": "nested",
+      "expression": "(64 + 19) * 6 - 95 * 6",
+      "answer": -72
+    },
+    {
+      "id": "q128",
+      "band": "add-sub",
+      "expression": "902 + 225 - 895",
+      "answer": 232
+    },
+    {
+      "id": "q129",
+      "band": "multiply",
+      "expression": "31 * 94",
+      "answer": 2914
+    },
+    {
+      "id": "q130",
+      "band": "mixed",
+      "expression": "95 * 5 + 246 - 42",
+      "answer": 679
+    },
+    {
+      "id": "q131",
+      "band": "nested",
+      "expression": "(27 + 69) * 6 - 22 * 8",
+      "answer": 400
+    },
+    {
+      "id": "q132",
+      "band": "add-sub",
+      "expression": "598 + 266 - 783",
+      "answer": 81
+    },
+    {
+      "id": "q133",
+      "band": "multiply",
+      "expression": "40 * 32",
+      "answer": 1280
+    },
+    {
+      "id": "q134",
+      "band": "mixed",
+      "expression": "66 * 7 + 513 - 53",
+      "answer": 922
+    },
+    {
+      "id": "q135",
+      "band": "nested",
+      "expression": "(63 + 35) * 8 - 50 * 3",
+      "answer": 634
+    },
+    {
+      "id": "q136",
+      "band": "add-sub",
+      "expression": "839 + 474 - 119",
+      "answer": 1194
+    },
+    {
+      "id": "q137",
+      "band": "multiply",
+      "expression": "55 * 82",
+      "answer": 4510
+    },
+    {
+      "id": "q138",
+      "band": "mixed",
+      "expression": "69 * 6 + 820 - 12",
+      "answer": 1222
+    },
+    {
+      "id": "q139",
+      "band": "nested",
+      "expression": "(59 + 52) * 11 - 89 * 6",
+      "answer": 687
+    },
+    {
+      "id": "q140",
+      "band": "add-sub",
+      "expression": "624 + 165 - 215",
+      "answer": 574
+    },
+    {
+      "id": "q141",
+      "band": "multiply",
+      "expression": "41 * 25",
+      "answer": 1025
+    },
+    {
+      "id": "q142",
+      "band": "mixed",
+      "expression": "21 * 5 + 378 - 15",
+      "answer": 468
+    },
+    {
+      "id": "q143",
+      "band": "nested",
+      "expression": "(33 + 44) * 5 - 64 * 6",
+      "answer": 1
+    },
+    {
+      "id": "q144",
+      "band": "add-sub",
+      "expression": "515 + 252 - 649",
+      "answer": 118
+    },
+    {
+      "id": "q145",
+      "band": "multiply",
+      "expression": "77 * 85",
+      "answer": 6545
+    },
+    {
+      "id": "q146",
+      "band": "mixed",
+      "expression": "74 * 8 + 434 - 21",
+      "answer": 1005
+    },
+    {
+      "id": "q147",
+      "band": "nested",
+      "expression": "(45 + 17) * 5 - 64 * 3",
+      "answer": 118
+    },
+    {
+      "id": "q148",
+      "band": "add-sub",
+      "expression": "375 + 117 - 749",
+      "answer": -257
+    },
+    {
+      "id": "q149",
+      "band": "multiply",
+      "expression": "23 * 45",
+      "answer": 1035
+    },
+    {
+      "id": "q150",
+      "band": "mixed",
+      "expression": "21 * 7 + 976 - 38",
+      "answer": 1085
+    },
+    {
+      "id": "q151",
+      "band": "nested",
+      "expression": "(18 + 43) * 4 - 68 * 2",
+      "answer": 108
+    },
+    {
+      "id": "q152",
+      "band": "add-sub",
+      "expression": "447 + 666 - 527",
+      "answer": 586
+    },
+    {
+      "id": "q153",
+      "band": "multiply",
+      "expression": "46 * 91",
+      "answer": 4186
+    },
+    {
+      "id": "q154",
+      "band": "mixed",
+      "expression": "27 * 3 + 639 - 40",
+      "answer": 680
+    },
+    {
+      "id": "q155",
+      "band": "nested",
+      "expression": "(24 + 30) * 7 - 16 * 4",
+      "answer": 314
+    },
+    {
+      "id": "q156",
+      "band": "add-sub",
+      "expression": "306 + 419 - 743",
+      "answer": -18
+    },
+    {
+      "id": "q157",
+      "band": "multiply",
+      "expression": "51 * 79",
+      "answer": 4029
+    },
+    {
+      "id": "q158",
+      "band": "mixed",
+      "expression": "37 * 5 + 556 - 74",
+      "answer": 667
+    },
+    {
+      "id": "q159",
+      "band": "nested",
+      "expression": "(96 + 32) * 7 - 54 * 2",
+      "answer": 788
+    },
+    {
+      "id": "q160",
+      "band": "add-sub",
+      "expression": "356 + 137 - 115",
+      "answer": 378
+    },
+    {
+      "id": "q161",
+      "band": "multiply",
+      "expression": "14 * 76",
+      "answer": 1064
+    },
+    {
+      "id": "q162",
+      "band": "mixed",
+      "expression": "81 * 4 + 626 - 70",
+      "answer": 880
+    },
+    {
+      "id": "q163",
+      "band": "nested",
+      "expression": "(41 + 67) * 4 - 94 * 8",
+      "answer": -320
+    },
+    {
+      "id": "q164",
+      "band": "add-sub",
+      "expression": "772 + 606 - 659",
+      "answer": 719
+    },
+    {
+      "id": "q165",
+      "band": "multiply",
+      "expression": "62 * 76",
+      "answer": 4712
+    },
+    {
+      "id": "q166",
+      "band": "mixed",
+      "expression": "50 * 8 + 320 - 39",
+      "answer": 681
+    },
+    {
+      "id": "q167",
+      "band": "nested",
+      "expression": "(53 + 35) * 5 - 61 * 7",
+      "answer": 13
+    },
+    {
+      "id": "q168",
+      "band": "add-sub",
+      "expression": "155 + 957 - 232",
+      "answer": 880
+    },
+    {
+      "id": "q169",
+      "band": "multiply",
+      "expression": "13 * 21",
+      "answer": 273
+    },
+    {
+      "id": "q170",
+      "band": "mixed",
+      "expression": "91 * 8 + 361 - 65",
+      "answer": 1024
+    },
+    {
+      "id": "q171",
+      "band": "nested",
+      "expression": "(30 + 17) * 4 - 95 * 8",
+      "answer": -572
+    },
+    {
+      "id": "q172",
+      "band": "add-sub",
+      "expression": "991 + 618 - 786",
+      "answer": 823
+    },
+    {
+      "id": "q173",
+      "band": "multiply",
+      "expression": "48 * 88",
+      "answer": 4224
+    },
+    {
+      "id": "q174",
+      "band": "mixed",
+      "expression": "42 * 8 + 400 - 15",
+      "answer": 721
+    },
+    {
+      "id": "q175",
+      "band": "nested",
+      "expression": "(68 + 33) * 5 - 44 * 9",
+      "answer": 109
+    },
+    {
+      "id": "q176",
+      "band": "add-sub",
+      "expression": "103 + 369 - 472",
+      "answer": 0
+    },
+    {
+      "id": "q177",
+      "band": "multiply",
+      "expression": "54 * 82",
+      "answer": 4428
+    },
+    {
+      "id": "q178",
+      "band": "mixed",
+      "expression": "52 * 4 + 135 - 49",
+      "answer": 294
+    },
+    {
+      "id": "q179",
+      "band": "nested",
+      "expression": "(37 + 55) * 5 - 10 * 7",
+      "answer": 390
+    },
+    {
+      "id": "q180",
+      "band": "add-sub",
+      "expression": "490 + 185 - 586",
+      "answer": 89
+    },
+    {
+      "id": "q181",
+      "band": "multiply",
+      "expression": "47 * 76",
+      "answer": 3572
+    },
+    {
+      "id": "q182",
+      "band": "mixed",
+      "expression": "94 * 4 + 354 - 74",
+      "answer": 656
+    },
+    {
+      "id": "q183",
+      "band": "nested",
+      "expression": "(10 + 21) * 7 - 21 * 4",
+      "answer": 133
+    },
+    {
+      "id": "q184",
+      "band": "add-sub",
+      "expression": "509 + 700 - 142",
+      "answer": 1067
+    },
+    {
+      "id": "q185",
+      "band": "multiply",
+      "expression": "62 * 14",
+      "answer": 868
+    },
+    {
+      "id": "q186",
+      "band": "mixed",
+      "expression": "49 * 5 + 744 - 39",
+      "answer": 950
+    },
+    {
+      "id": "q187",
+      "band": "nested",
+      "expression": "(20 + 84) * 11 - 29 * 8",
+      "answer": 912
+    },
+    {
+      "id": "q188",
+      "band": "add-sub",
+      "expression": "882 + 433 - 837",
+      "answer": 478
+    },
+    {
+      "id": "q189",
+      "band": "multiply",
+      "expression": "75 * 31",
+      "answer": 2325
+    },
+    {
+      "id": "q190",
+      "band": "mixed",
+      "expression": "47 * 8 + 733 - 92",
+      "answer": 1017
+    },
+    {
+      "id": "q191",
+      "band": "nested",
+      "expression": "(28 + 15) * 11 - 90 * 8",
+      "answer": -247
+    },
+    {
+      "id": "q192",
+      "band": "add-sub",
+      "expression": "851 + 817 - 931",
+      "answer": 737
+    },
+    {
+      "id": "q193",
+      "band": "multiply",
+      "expression": "76 * 29",
+      "answer": 2204
+    },
+    {
+      "id": "q194",
+      "band": "mixed",
+      "expression": "78 * 9 + 616 - 82",
+      "answer": 1236
+    },
+    {
+      "id": "q195",
+      "band": "nested",
+      "expression": "(12 + 97) * 12 - 97 * 5",
+      "answer": 823
+    },
+    {
+      "id": "q196",
+      "band": "add-sub",
+      "expression": "187 + 131 - 142",
+      "answer": 176
+    },
+    {
+      "id": "q197",
+      "band": "multiply",
+      "expression": "29 * 93",
+      "answer": 2697
+    },
+    {
+      "id": "q198",
+      "band": "mixed",
+      "expression": "57 * 3 + 485 - 67",
+      "answer": 589
+    },
+    {
+      "id": "q199",
+      "band": "nested",
+      "expression": "(81 + 16) * 3 - 90 * 5",
+      "answer": -159
+    }
+  ]
+}
