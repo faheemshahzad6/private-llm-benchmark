@@ -18,12 +18,14 @@ def main() -> None:
     ap.add_argument("--years", type=float, default=CostAssumptions.years_of_life)
     ap.add_argument("--power-price", type=float, default=CostAssumptions.power_price_usd_per_kwh)
     ap.add_argument("--fallback-watts", type=float, default=CostAssumptions.power_draw_watts)
+    ap.add_argument("--smoke", action="store_true", help="read and write results/smoke")
     args = ap.parse_args()
+    results = RESULTS / "smoke" if args.smoke else RESULTS
     base = CostAssumptions(machine_price_usd=args.machine_price, years_of_life=args.years,
                            power_price_usd_per_kwh=args.power_price,
                            power_draw_watts=args.fallback_watts)
     rows = []
-    for path in sorted(RESULTS.glob("bench_*.json")):
+    for path in sorted(results.glob("bench_*.json")):
         row = speed_row(read_json(path))
         power = row["power"]
         watts = power["mean_watts"] if power else base.power_draw_watts
@@ -35,7 +37,7 @@ def main() -> None:
                 "power_watts": watts, "power_source": "measured" if power else "assumed",
                 "usd_per_million": {str(h): cost_per_million_tokens(tps, h, a) for h in BUSY_HOURS},
             })
-    write_json(RESULTS / "cost.json", {
+    write_json(results / "cost.json", {
         "computed": now_iso(), "assumptions": base.to_dict(), "busy_hours_per_day": BUSY_HOURS,
         "note": "power_draw_watts is replaced per row by the measured whole-machine mean when available",
         "rows": rows,

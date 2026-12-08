@@ -2,15 +2,18 @@
 
 from __future__ import annotations
 
+import argparse
+from pathlib import Path
+
 from plbench.config import QUALITY_CONFIGS
 from plbench.io import RESULTS, ROOT, read_json
 from plbench.report import fmt, markdown_table, replace_between, speed_row
 from plbench.stats import mcnemar_exact
 
 
-def speed_table() -> str:
+def speed_table(results: Path) -> str:
     rows = []
-    for path in sorted(RESULTS.glob("bench_*.json")):
+    for path in sorted(results.glob("bench_*.json")):
         r = speed_row(read_json(path))
         rows.append([
             r["model"], r["server"], r["quant"], fmt(r["weights_gb"], 2), fmt(r["loaded_gib"], 2),
@@ -25,9 +28,9 @@ def speed_table() -> str:
     return markdown_table(header, rows)
 
 
-def quality_table() -> tuple[str, str]:
+def quality_table(results: Path) -> tuple[str, str]:
     rows, res = [], {}
-    for path in sorted(RESULTS.glob("quality_*.json")):
+    for path in sorted(results.glob("quality_*.json")):
         q = read_json(path)
         res[q["config"]["name"]] = q
         bands = q["by_band"]
@@ -54,8 +57,8 @@ def quality_table() -> tuple[str, str]:
     return markdown_table(header, rows), "\n".join(pairs)
 
 
-def cost_table() -> str:
-    c = read_json(RESULTS / "cost.json")
+def cost_table(results: Path) -> str:
+    c = read_json(results / "cost.json")
     rows = []
     for r in c["rows"]:
         users = "1 user" if r["concurrency"] == 1 else f"{r['concurrency']} users"
@@ -74,8 +77,8 @@ def cost_table() -> str:
     return markdown_table(header, rows) + "\n\n" + assumptions
 
 
-def run_conditions() -> str:
-    idle = read_json(RESULTS / "idle_check.json")
+def run_conditions(results: Path) -> str:
+    idle = read_json(results / "idle_check.json")
     last = idle["attempts"][-1]
     a, b = last["calibration_decode_tps"]
     state = "quiet" if idle["idle"] else "still shared with other jobs"
@@ -86,13 +89,25 @@ def run_conditions() -> str:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--smoke", action="store_true", help="print tables from results/smoke instead")
+    args = ap.parse_args()
+    results = RESULTS / "smoke" if args.smoke else RESULTS
+    q_table, q_pairs = quality_table(results)
+    blocks = {
+        "speed-table": speed_table(results),
+        "quality-table": q_table + "\n\n" + q_pairs,
+        "cost-table": cost_table(results),
+        "run-conditions": run_conditions(results) if (results / "idle_check.json").exists() else "",
+    }
+    if args.smoke:
+        for k, v in blocks.items():
+            print(f"## {k}\n{v}\n")
+        return
     readme = ROOT / "README.md"
     text = readme.read_text()
-    text = replace_between(text, "speed-table", speed_table())
-    q_table, q_pairs = quality_table()
-    text = replace_between(text, "quality-table", q_table + "\n\n" + q_pairs)
-    text = replace_between(text, "cost-table", cost_table())
-    text = replace_between(text, "run-conditions", run_conditions())
+    for marker, body in blocks.items():
+        text = replace_between(text, marker, body)
     readme.write_text(text)
     print("README tables updated")
 

@@ -59,6 +59,10 @@ def build_command(cfg: ServeConfig, model_path: str, port: int) -> list[str]:
             "-ngl", "999",
             "-c", "16384",
             "-np", "8",
+            "--kv-unified",
+            # Read weights into memory instead of mapping the file, so the footprint counter sees them
+            # the same way it sees MLX's weights.
+            "--load-mode", "none",
             "--reasoning-budget", "0",
             "--chat-template-kwargs", '{"enable_thinking": false}',
         ]
