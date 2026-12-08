@@ -79,13 +79,24 @@ def cost_table(results: Path) -> str:
 
 def run_conditions(results: Path) -> str:
     idle = read_json(results / "idle_check.json")
-    last = idle["attempts"][-1]
+    last = [a for a in idle["attempts"] if a.get("calibrated")][-1]
     a, b = last["calibration_decode_tps"]
     state = "quiet" if idle["idle"] else "still shared with other jobs"
     return (f"Machine state at the timed runs: {state}. Check made {len(idle['attempts'])} time(s); "
-            f"the last one found {len(last['heavy_processes'])} other model or training process(es) "
+            f"before timing the GPU was {last['gpu_utilisation_percent']:.0f}% busy, "
+            f"{len(last['heavy_processes'])} other model or training process(es) were "
             f"above 30% CPU, and two calibration runs measured {a:.1f} and {b:.1f} tokens/s "
-            f"({last['spread']:.1%} apart).")
+            f"({last['spread']:.1%} apart). GPU use by other jobs just before each configuration "
+            f"started: {gpu_before(results)}.")
+
+
+def gpu_before(results: Path) -> str:
+    parts = []
+    for path in sorted(results.glob("bench_*.json")):
+        b = read_json(path)
+        g = b.get("gpu_busy_before_start_percent")
+        parts.append(f"{b['config']['name']} {g:.0f}%" if g is not None else f"{b['config']['name']} n/a")
+    return ", ".join(parts)
 
 
 def main() -> None:

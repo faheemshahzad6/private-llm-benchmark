@@ -21,7 +21,7 @@ from plbench.io import (
     write_json,
 )
 from plbench.memory import MemorySampler, footprint_bytes
-from plbench.power import PowerWindow
+from plbench.power import PowerWindow, gpu_utilisation_percent
 from plbench.prompts import with_nonce
 from plbench.servers import request_model_name, start_server
 
@@ -36,6 +36,7 @@ def requests_for(concurrency: int, smoke: bool) -> int:
 
 def bench_config(cfg, prompts: dict, rounds: int, max_tokens: int, long_tokens: int, smoke: bool):
     t_start = time.perf_counter()
+    gpu_before = gpu_utilisation_percent()  # other jobs' GPU use, measured before our server starts
     server = start_server(cfg, LOGS)
     model = request_model_name(cfg)
     try:
@@ -71,6 +72,7 @@ def bench_config(cfg, prompts: dict, rounds: int, max_tokens: int, long_tokens: 
             "config": cfg.__dict__,
             "command": [server.command[0].split("/")[-1], *server.command[1:]],
             "started": now_iso(),
+            "gpu_busy_before_start_percent": gpu_before,
             "weights_gb": round(server.weights_bytes / 1e9, 3),
             "warmup_s": warmup_s,
             "loaded_footprint_gib": loaded_gib,

@@ -64,3 +64,22 @@ def idle_power(seconds: float = 130.0) -> dict | None:
     with PowerWindow() as pw:
         time.sleep(seconds)
     return pw.result()
+
+
+_GPU = re.compile(r'"Device Utilization %"=(\d+)')
+
+
+def gpu_utilisation_percent(samples: int = 10, interval_s: float = 0.5) -> float | None:
+    """Mean whole-GPU utilisation over a few seconds, as reported by the GPU driver."""
+    vals = []
+    for _ in range(samples):
+        try:
+            out = subprocess.run(["ioreg", "-r", "-c", "IOAccelerator", "-d", "1"], capture_output=True,
+                                 text=True, timeout=5, check=False).stdout
+        except (OSError, subprocess.TimeoutExpired):
+            return None
+        m = _GPU.search(out)
+        if m:
+            vals.append(int(m.group(1)))
+        time.sleep(interval_s)
+    return sum(vals) / len(vals) if vals else None

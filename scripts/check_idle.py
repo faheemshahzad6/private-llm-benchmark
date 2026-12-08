@@ -1,5 +1,5 @@
-"""Wait until the machine is quiet enough to time: no heavy foreign processes, and two short
-calibration runs that agree within 5%. Gives up after --max-wait-min and records that it did."""
+"""Wait until the machine is quiet enough to time: GPU idle, no heavy foreign processes, and two
+short calibration runs that agree within 5%. Gives up after --max-wait-min and records that it did."""
 
 from __future__ import annotations
 
@@ -13,11 +13,13 @@ import psutil
 from plbench.bench import run_level
 from plbench.config import CHAT_EXTRA, by_name
 from plbench.io import DATA, LOGS, RESULTS, now_iso, read_json, write_json
+from plbench.power import gpu_utilisation_percent
 from plbench.servers import request_model_name, start_server
 
 CALIBRATION_CONFIG = "qwen3-1.7b-mlx-4bit"
 HEAVY_CPU_PERCENT = 30.0
 HEAVY_NAMES = ("python", "llama", "mlx", "ollama", "torch")
+GPU_BUSY_PERCENT = 20.0
 
 
 def heavy_processes() -> list[dict]:
@@ -59,6 +61,14 @@ def main() -> None:
     idle = False
     while True:
         heavy = heavy_processes()
+        gpu = gpu_utilisation_percent()
+        gpu_busy = gpu is not None and gpu > GPU_BUSY_PERCENT
+        if gpu_busy and time.time() + args.retry_every_min * 60 <= deadline:
+            print(f"{now_iso()}: GPU {gpu:.0f}% busy before we start; waiting", flush=True)
+            attempts.append({"at": now_iso(), "gpu_utilisation_percent": gpu, "heavy_processes": heavy,
+                             "calibrated": False})
+            time.sleep(args.retry_every_min * 60)
+            continue
         server = start_server(cfg, LOGS)
         try:
             calibrate(server.base_url, request_model_name(cfg), prompts)  # warm-up
@@ -68,12 +78,13 @@ def main() -> None:
             server.stop()
         spread = abs(a - b) / max(a, b)
         load1, load5, _ = os.getloadavg()
-        attempt = {"at": now_iso(), "heavy_processes": heavy, "calibration_decode_tps": [a, b],
+        attempt = {"at": now_iso(), "gpu_utilisation_percent": gpu, "heavy_processes": heavy,
+                   "calibrated": True, "calibration_decode_tps": [a, b],
                    "spread": spread, "loadavg_1m": load1, "loadavg_5m": load5}
         attempts.append(attempt)
-        print(f"{attempt['at']}: {len(heavy)} heavy processes, calibration {a:.1f} / {b:.1f} tok/s "
-              f"(spread {spread:.1%}), load {load1:.1f}", flush=True)
-        if not heavy and spread <= 0.05:
+        print(f"{attempt['at']}: GPU {gpu}%, {len(heavy)} heavy processes, "
+              f"calibration {a:.1f} / {b:.1f} tok/s (spread {spread:.1%}), load {load1:.1f}", flush=True)
+        if not heavy and not gpu_busy and spread <= 0.05:
             idle = True
             break
         if time.time() + args.retry_every_min * 60 > deadline:
@@ -81,7 +92,8 @@ def main() -> None:
         time.sleep(args.retry_every_min * 60)
     write_json(RESULTS / "idle_check.json", {
         "calibration_config": CALIBRATION_CONFIG, "idle": idle,
-        "rule": "no foreign model/training process above 30% CPU, two calibration runs within 5%",
+        "rule": "GPU under 20% busy before starting, no foreign model or training process above 30% CPU, "
+                "two calibration runs within 5%",
         "attempts": attempts,
     })
     print("machine idle" if idle else "machine still busy; timing anyway and recording that", flush=True)
