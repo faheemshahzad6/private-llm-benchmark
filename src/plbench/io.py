@@ -16,7 +16,9 @@ LOGS = ROOT / "logs"
 
 def write_json(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=2) + "\n")
+    # Local folders are written relative to the repository or the home folder, so results name no user.
+    text = json.dumps(obj, indent=2).replace(str(ROOT), ".").replace(str(Path.home()), "~")
+    path.write_text(text + "\n")
 
 
 def read_json(path: Path):
