@@ -1,5 +1,7 @@
 # private-llm-benchmark
 
+Built and measured by [Coreferent](https://www.coreferent.com): speed, memory, answer quality and cost of serving open models privately on one laptop. Write-up: [coreferent.com/work/private-llm-benchmark](https://www.coreferent.com/work/private-llm-benchmark). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository measures what it takes to run open-weight language models privately on one
 machine. It starts an OpenAI-compatible server in front of a local model, sends it a fixed, seeded
 set of streaming chat requests at 1, 4 and 8 users at once, and records time to first token,
